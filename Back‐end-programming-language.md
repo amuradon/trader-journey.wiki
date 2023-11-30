@@ -1,4 +1,4 @@
-Java
+**Java**
 * Pros
   * No learning curve
   * Known ecosystem - libraries, build tools

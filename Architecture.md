@@ -5,6 +5,9 @@ Lambda
   * Billing per usage
   * Cheaper for little used apps
   * Multiple languages
+  * Built-in high availability
+  * Built-in resiliency
+  * Built-in automatic scaling
 * Cons
   * Complicated local development ?
   * More expensive for big loads

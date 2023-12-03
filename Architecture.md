@@ -1,4 +1,12 @@
-Lambda
+**Requirements**
+  * **MUST** Rapid development / delivery
+  * **MUST** Cost effective
+  * **MUST** Simple to use and learn
+  * **MUST** Great documentation
+  * **SHOULD** Big enough community
+  * **SHOULD** Built-in HA, resiliency and scaling
+
+Serverless
 * Pros
   * Little infra maintenance
   * Rapid setup

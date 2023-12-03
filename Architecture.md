@@ -8,6 +8,7 @@ Lambda
   * Built-in high availability
   * Built-in resiliency
   * Built-in automatic scaling
+  * Oriented on fast development / deliveries
 * Cons
   * Complicated local development ?
   * More expensive for big loads

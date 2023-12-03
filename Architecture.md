@@ -3,6 +3,8 @@
   * **MUST** Cost effective
   * **MUST** Simple to use and learn
   * **MUST** Great documentation
+  * **MUST** Easy and light-fast to spawn an environment
+  * **MUST** Isolation of testing environments
   * **SHOULD** Big enough community
   * **SHOULD** Built-in HA, resiliency and scaling
 

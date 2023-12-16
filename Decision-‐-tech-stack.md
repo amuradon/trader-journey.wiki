@@ -1,14 +1,15 @@
 # Requirements
-* Great CPU performance
-* Great memory performance
+* Excellent networking performance
+* Good CPU and memory performance
 * Exchanges connection libraries available (e.g. ccxt)
-* Technical indicators libraries available (e.g. ta-lib)
-* Data analysis libraries available
-* AI/ML libraries available
-* Well supported among cloud providers (functions?)
 * Big community
 * Easy to learn
+* Mature ecosystem
+* Big community
 * Great multithreading model
+
+Inherited from overall architecture and tech stack(?)
+* No vendor lock-in
 
 # Options
 ### Java
@@ -16,21 +17,18 @@
   * (+) good performance on GraalVM but not compatible with all libs (?)
 * (+) Exchanges connection libraries available
   * open source [XChange](https://github.com/knowm/XChange)
-* (+) Technical indicators libraries available
-  * open source [ta4j](https://github.com/ta4j/ta4j)
 * (+) Known
 
-### Python
-* (-) bad performance
+
 
 ### Go
-* (+) great CPU performance
-* (+) great memory performance
+* (+) great CPU and memory performance
 
 ### Rust
-* (+) excellent CPU performance
-* (+) excellent memory performance
-* 
+* (+) excellent CPU and memory performance
 
 ### Node.js (JavaScript / TypeScript)
+* (-) bad performance
+
+### Python
 * (-) bad performance

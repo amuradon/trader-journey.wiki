@@ -14,7 +14,7 @@ Inherited from overall architecture and tech stack(?)
 * No vendor lock-in
 
 # Options
-### Java
+**Java**
 * (+) Excellent networking performance
 * (+) good enough CPU and memory performance
   * (+) good performance on GraalVM but not compatible with all libs (?)
@@ -33,20 +33,20 @@ Inherited from overall architecture and tech stack(?)
 * (+) Good IDE support
   * I can stay with eclipse
 
-### Go
+~~Go~~
 * (+) great CPU and memory performance
 * (-) small community
 * (-) no exchanges connection libraries available
   * I would end up to maintain a lot of stuff myself
 
-### Rust
+~~Rust~~
 * (+) excellent CPU and memory performance
 * (-) small community
 * (-) no exchanges connection libraries available
   * I would end up to maintain a lot of stuff myself
 
-### Node.js (JavaScript / TypeScript)
+~~Node.js (JavaScript / TypeScript)~~
 * (-) bad performance
 
-### Python
+~~Python~~
 * (-) bad performance

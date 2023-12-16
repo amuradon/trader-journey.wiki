@@ -1,0 +1,10 @@
+| Name | Circle | Date |
+|------|--------|------|
+| [GraalVM](https://www.thoughtworks.com/radar/platforms/graalvm) | Assess | Nov 2019 |
+| [Reactive architectures](https://www.thoughtworks.com/radar/techniques/reactive-architectures) | Trial | Nov 2016 |
+| [Quarkus](https://www.thoughtworks.com/radar/languages-and-frameworks/quarkus) | Trial | Oct 2021 |
+| [Micronaut](https://www.thoughtworks.com/radar/languages-and-frameworks/micronaut) | Trial | Nov 2019 |
+| [ReactiveX](https://www.thoughtworks.com/radar/languages-and-frameworks/reactivex) | Adopt | Mar 2017 |
+| [Reactor](https://thoughtworks.com/radar/languages-and-frameworks/reactor) | Trial | Apr 2019 |
+| [Single threaded servers with asynchronous I/O](https://www.thoughtworks.com/radar/platforms/single-threaded-servers-with-asynchronous-i-o) | Trial | Oct 2012 |
+| [Java 17](https://www.thoughtworks.com/radar/languages-and-frameworks/java-17) | Assess | Mar 2022 |

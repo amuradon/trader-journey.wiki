@@ -19,8 +19,7 @@ Inherited from overall architecture and tech stack(?)
 * (+) good enough CPU and memory performance
   * (+) good performance on GraalVM but not compatible with all libs (?)
 * (+) Exchanges connection libraries available
-  * ~~open source [XChange](https://github.com/knowm/XChange)~~
-    * Cannot change URL to test instance, URL hard-coded
+  * open source [XChange](https://github.com/knowm/XChange)
   * potentially easy bridging to CCXT - JS or Python on GraalVM
 * (+) Easy to learn
   * Already known world, only new domains

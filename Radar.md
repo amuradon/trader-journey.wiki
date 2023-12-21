@@ -9,3 +9,6 @@
 | [Vert.x](https://www.thoughtworks.com/radar/platforms/vert-x) | Assess | Oct 2012 |
 | [Single threaded servers with asynchronous I/O](https://www.thoughtworks.com/radar/platforms/single-threaded-servers-with-asynchronous-i-o) | Trial | Oct 2012 |
 | [Java 17](https://www.thoughtworks.com/radar/languages-and-frameworks/java-17) | Assess | Mar 2022 |
+| [OpenTelemetry](https://www.thoughtworks.com/en-us/radar/languages-and-frameworks/opentelemetry) | Trial | Sep 2023 |
+| [Micrometer](https://www.thoughtworks.com/en-us/radar/tools/micrometer) | Trial | Mar 2022 |
+

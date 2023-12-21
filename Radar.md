@@ -21,6 +21,16 @@
 | [HashiCorp Vault](https://www.thoughtworks.com/en-us/radar/tools/hashicorp-vault) | Trial | Mar 2017 | Secrets manager |
 | [Talisman](https://www.thoughtworks.com/en-us/radar/tools/talisman) | Trial | Mar 2017 | Git prepush hook looking for secrets |
 | [Gitrob](https://www.thoughtworks.com/en-us/radar/tools/gitrob) | Assess | Apr 2016 | GitHub repo secrets scanner |
+| [Secrets as a service](https://www.thoughtworks.com/en-us/radar/techniques/secrets-as-a-service) | Adopt | Apr 2019 | Secrets management technique |
+| [SPIFFE](https://www.thoughtworks.com/en-us/radar/platforms/spiffe) | Assess | Apr 2019 | service identity standard, reference impl SPIRE, used by Istio |
+| [Decoupling secret management from source code](https://www.thoughtworks.com/en-us/radar/techniques/decoupling-secret-management-from-source-code) | Trial | Nov 2017 | secret management technique |
+| [Blackbox](https://www.thoughtworks.com/en-us/radar/tools/blackbox) | Assess | May 2015 | file encryption in Git, alternatives git-crypt, Trousseau, Mozilla SOPS (1) |
+| [Mozilla SOPS](https://www.thoughtworks.com/en-us/radar/tools/mozilla-sops) | Trial | Apr 2023 | file encryption in Git, alternatives git-crypt, Trousseau, BlackBox (1) |
+
+(1) The recommended way is to use secrets manager. However there might be cases it can't be used or those tools might be used to just encrypt configuration without secrets.
+
+
+
 
 
 

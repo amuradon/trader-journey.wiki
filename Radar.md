@@ -38,6 +38,7 @@
 # Tooling
 | Name | Circle | Date | Notes |
 |------|--------|------|-------|
+| [Distributed version control](https://www.thoughtworks.com/en-us/radar/tools/distributed-version-control) | Trial | Apr 2010 | |
 | [Git](https://www.thoughtworks.com/en-us/radar/tools/git) | Adopt | Mar 2012 | VCS |
 | [GitHub](https://www.thoughtworks.com/en-us/radar/tools/github) | Adopt | Mar 2012 | not only repo |
 | [GitHub Actions](https://www.thoughtworks.com/en-us/radar/platforms/github-actions) | Adopt | Apr 2023 | CI\CD |

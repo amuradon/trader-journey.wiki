@@ -43,6 +43,7 @@
 | [GitHub](https://www.thoughtworks.com/en-us/radar/tools/github) | Adopt | Mar 2012 | not only repo |
 | [GitHub Actions](https://www.thoughtworks.com/en-us/radar/platforms/github-actions) | Adopt | Apr 2023 | CI\CD |
 | [OIDC for GitHub Actions](https://www.thoughtworks.com/en-us/radar/techniques/oidc-for-github-actions) | Trial | Sep 2023 | a way to implement zero trust security for CI\CD for Actions |
+| [Reusable workflows in Github Actions](https://www.thoughtworks.com/en-us/radar/platforms/reusable-workflows-in-github-actions) | Trial | Mar 2022 | CI\CD composition |
 | ~~[GitHub merge queue](https://www.thoughtworks.com/en-us/radar/tools/github-merge-queue)~~ | Assess | Sep 2023 | emulate trunk-based dev on long-lived feature branches approach, not useful when I am alone |
 | [GitHub Copilot](https://www.thoughtworks.com/en-us/radar/tools/github-copilot) | Trial | Sep 2023 | AI pair programmer, assistant |
 | ~~[GitHub Codespaces](https://www.thoughtworks.com/en-us/radar/tools/github-codespaces)~~ | Assess | Mar 2022 | dev environment in GitHub cloud, not useful when I am alone |

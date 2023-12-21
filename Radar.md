@@ -17,7 +17,7 @@
 # Security
 | Name | Circle | Date | Notes |
 |------|--------|------|-------|
-| [Zero trust security for CI/CD](https://www.thoughtworks.com/en-us/radar/techniques/zero-trust-security-for-ci-cd) | Trial | Sep 2023 | CI/CD |
+| [Zero trust security for CI/CD](https://www.thoughtworks.com/en-us/radar/techniques/zero-trust-security-for-ci-cd) | Trial | Sep 2023 | Minimal possible rights for accounts used in CI/CD and no segreggation of duties, no God account |
 | [HashiCorp Vault](https://www.thoughtworks.com/en-us/radar/tools/hashicorp-vault) | Trial | Mar 2017 | Secrets manager |
 | [Talisman](https://www.thoughtworks.com/en-us/radar/tools/talisman) | Trial | Mar 2017 | Git prepush hook looking for secrets |
 | [Gitrob](https://www.thoughtworks.com/en-us/radar/tools/gitrob) | Assess | Apr 2016 | GitHub repo secrets scanner |

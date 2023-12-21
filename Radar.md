@@ -68,6 +68,16 @@
 | Name | Circle | Date | Notes |
 |------|--------|------|-------|
 | [GitOps](https://www.thoughtworks.com/en-us/radar/techniques/gitops) | Assess | Sep 2023 | IaC, CaC in Git principles |
+| [Ansible](https://www.thoughtworks.com/en-us/radar/tools/ansible) | **Adopt** | Jul 2014 | IaC - server configuration, alt Chef, Puppet |
+| [Puppet](https://www.thoughtworks.com/en-us/radar/tools/puppet) | Trial | Aug 2010 | IaC - server configuration, probably choosing Ansible |
+| [Terraform](https://www.thoughtworks.com/en-us/radar/tools/terraform) | **Adopt** | Apr 2019 | IaC (server instantiation by Ansible) - environment provisioning |
+| [Infrastructure as code](https://www.thoughtworks.com/en-us/radar/techniques/infrastructure-as-code) | **Adopt** | May 2020 | |
+| [Pipelines for infrastructure as code](https://www.thoughtworks.com/en-us/radar/techniques/pipelines-for-infrastructure-as-code) | **Adopt** | Nov 2019 | |
+| [Testinfra](https://www.thoughtworks.com/en-us/radar/tools/testinfra) | Assess | Mar 2017 | server configuration testing |
+| [Serverspec](https://www.thoughtworks.com/en-us/radar/tools/serverspec) | Trial | Nov 2016 | server configuration testing |
+| [Kubernetes](https://www.thoughtworks.com/en-us/radar/platforms/kubernetes) | **Adopt** | May 2018 | container orchestration |
+| [Kubernetes Operators](https://www.thoughtworks.com/en-us/radar/tools/kubernetes-operators) | Assess | Apr 2019 | |
+| [Crossplane](https://www.thoughtworks.com/en-us/radar/tools/crossplane) | Assess | Oct 2021 | 
 
 # Other
 | Name | Circle | Date | Notes |

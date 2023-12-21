@@ -18,16 +18,36 @@
 | Name | Circle | Date | Notes |
 |------|--------|------|-------|
 | [Zero trust security for CI/CD](https://www.thoughtworks.com/en-us/radar/techniques/zero-trust-security-for-ci-cd) | Trial | Sep 2023 | Minimal possible rights for accounts used in CI/CD and no segreggation of duties, no God account |
-| [HashiCorp Vault](https://www.thoughtworks.com/en-us/radar/tools/hashicorp-vault) | Trial | Mar 2017 | Secrets manager |
+| [HashiCorp Vault](https://www.thoughtworks.com/en-us/radar/tools/hashicorp-vault) | Trial | Mar 2017 | Secrets manager - vault |
 | [Talisman](https://www.thoughtworks.com/en-us/radar/tools/talisman) | Trial | Mar 2017 | Git prepush hook looking for secrets |
+| [GitHub push protection](https://www.thoughtworks.com/en-us/radar/techniques/github-push-protection) | Assess | Oct 2022 | GitHub's solution to prevent pushing secrets |
 | [Gitrob](https://www.thoughtworks.com/en-us/radar/tools/gitrob) | Assess | Apr 2016 | GitHub repo secrets scanner |
+| [Gitleaks](https://www.thoughtworks.com/en-us/radar/tools/gitleaks) | Trial | Apr 2023 | Git pre-commit hook looking for secrets or in pipeline, alternative to the two above? |
+| [git-secrets](https://www.thoughtworks.com/en-us/radar/tools/git-secrets) | Trial | Nov 2018 | Git repo secrets scanner, pre-commit hook |
+| [Yelp detect-secrets](https://www.thoughtworks.com/en-us/radar/tools/yelp-detect-secrets) | Assess | Apr 2021 | Git repo secrets scanner, pre-commit hook |
 | [Secrets as a service](https://www.thoughtworks.com/en-us/radar/techniques/secrets-as-a-service) | Adopt | Apr 2019 | Secrets management technique |
 | [SPIFFE](https://www.thoughtworks.com/en-us/radar/platforms/spiffe) | Assess | Apr 2019 | service identity standard, reference impl SPIRE, used by Istio |
 | [Decoupling secret management from source code](https://www.thoughtworks.com/en-us/radar/techniques/decoupling-secret-management-from-source-code) | Trial | Nov 2017 | secret management technique |
 | [Blackbox](https://www.thoughtworks.com/en-us/radar/tools/blackbox) | Assess | May 2015 | file encryption in Git, alternatives git-crypt, Trousseau, Mozilla SOPS (1) |
 | [Mozilla SOPS](https://www.thoughtworks.com/en-us/radar/tools/mozilla-sops) | Trial | Apr 2023 | file encryption in Git, alternatives git-crypt, Trousseau, BlackBox (1) |
+| [Teller](https://www.thoughtworks.com/en-us/radar/tools/teller) | Assess | Oct 2022 | secret manager connecting to 3rd party vaults like Vault or cloud solutions |
+| [LGTM](https://www.thoughtworks.com/en-us/radar/tools/lgtm) | Assess | Oct 2020 | SAST, integrated to GitHub as its Security Scanning using CodeQL |
 
 (1) The recommended way is to use secrets manager. However there might be cases it can't be used or those tools might be used to just encrypt configuration without secrets.
+
+# Tooling
+| Name | Circle | Date | Notes |
+|------|--------|------|-------|
+| [Git](https://www.thoughtworks.com/en-us/radar/tools/git) | Adopt | Mar 2012 | VCS |
+| [GitHub](https://www.thoughtworks.com/en-us/radar/tools/github) | Adopt | Mar 2012 | not only repo |
+| [GitHub Actions](https://www.thoughtworks.com/en-us/radar/platforms/github-actions) | Adopt | Apr 2023 | CI\CD |
+| [OIDC for GitHub Actions](https://www.thoughtworks.com/en-us/radar/techniques/oidc-for-github-actions) | Trial | Sep 2023 | a way to implement zero trust security for CI\CD for Actions |
+| ~~[GitHub merge queue](https://www.thoughtworks.com/en-us/radar/tools/github-merge-queue)~~ | Assess | Sep 2023 | emulate trunk-based dev on long-lived feature branches approach, not useful when I am alone |
+| [GitHub Copilot](https://www.thoughtworks.com/en-us/radar/tools/github-copilot) | Trial | Sep 2023 | AI pair programmer, assistant |
+| ~~[GitHub Codespaces](https://www.thoughtworks.com/en-us/radar/tools/github-codespaces)~~ | Assess | Mar 2022 | dev environment in GitHub cloud, not useful when I am alone |
+
+
+
 
 
 

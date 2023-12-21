@@ -13,6 +13,17 @@
 | [OpenTelemetry](https://www.thoughtworks.com/en-us/radar/languages-and-frameworks/opentelemetry) | Trial | Sep 2023 |
 | [Micrometer](https://www.thoughtworks.com/en-us/radar/tools/micrometer) | Trial | Mar 2022 |
 | [Akka](https://www.thoughtworks.com/en-us/radar/platforms/akka) | Assess | Jan 2014 |
+| [Long-lived branches with Gitflow](https://www.thoughtworks.com/en-us/radar/techniques/long-lived-branches-with-gitflow) | Hold | May 2020 | |
+
+
+# IDE Tooling
+| Name | Circle | Date | Notes |
+|------|--------|------|-------|
+| [Open-source LLMs for coding](https://www.thoughtworks.com/en-us/radar/tools/open-source-llms-for-coding) | Assess | Sep 2023 | |
+| [Codeium](https://www.thoughtworks.com/en-us/radar/tools/codeium) | Assess | Sep 2023 | AI coding assistant, free for one (?) |
+| [Tabnine](https://www.thoughtworks.com/en-us/radar/tools/tabnine) | Assess | Sep 2023 | AI coding assistant, free for one (?) |
+| [GitHub Copilot](https://www.thoughtworks.com/en-us/radar/tools/github-copilot) | Trial | Sep 2023 | AI coding assistant |
+| [Visual Studio Code](https://www.thoughtworks.com/en-us/radar/tools/visual-studio-code) | Trial | Nov 2018 | |
 
 # Security
 | Name | Circle | Date | Notes |
@@ -33,6 +44,7 @@
 | [Teller](https://www.thoughtworks.com/en-us/radar/tools/teller) | Assess | Oct 2022 | secret manager connecting to 3rd party vaults like Vault or cloud solutions |
 | [LGTM](https://www.thoughtworks.com/en-us/radar/tools/lgtm) | Assess | Oct 2020 | SAST, integrated to GitHub as its Security Scanning using CodeQL |
 | [TruffleHog](https://www.thoughtworks.com/en-us/radar/tools/trufflehog) | Trial | Apr 2023 | SAST |
+| [Dependency health checks to counter package hallucinations](https://www.thoughtworks.com/en-us/radar/techniques/dependency-health-checks-to-counter-package-hallucinations) | Assess | Sep 2023 | |
 
 (1) The recommended way is to use secrets manager. However there might be cases it can't be used or those tools might be used to just encrypt configuration without secrets.
 
@@ -46,8 +58,15 @@
 | [OIDC for GitHub Actions](https://www.thoughtworks.com/en-us/radar/techniques/oidc-for-github-actions) | Trial | Sep 2023 | a way to implement zero trust security for CI\CD for Actions |
 | [Reusable workflows in Github Actions](https://www.thoughtworks.com/en-us/radar/platforms/reusable-workflows-in-github-actions) | Trial | Mar 2022 | CI\CD composition |
 | ~~[GitHub merge queue](https://www.thoughtworks.com/en-us/radar/tools/github-merge-queue)~~ | Assess | Sep 2023 | emulate trunk-based dev on long-lived feature branches approach, not useful when I am alone |
-| [GitHub Copilot](https://www.thoughtworks.com/en-us/radar/tools/github-copilot) | Trial | Sep 2023 | AI pair programmer, assistant |
 | ~~[GitHub Codespaces](https://www.thoughtworks.com/en-us/radar/tools/github-codespaces)~~ | Assess | Mar 2022 | dev environment in GitHub cloud, not useful when I am alone |
+| [CI\CD infrastructure as a service](https://www.thoughtworks.com/en-us/radar/techniques/ci-cd-infrastructure-as-a-service) | Adopt | Apr 2023 | |
+| [Dependabot](https://www.thoughtworks.com/en-us/radar/tools/dependabot) | Adopt | Oct 2020 | automatic dependency upgrades |
+| [Cosign](https://www.thoughtworks.com/en-us/radar/tools/cosign) | Assess | Oct 2021 | signing OCI, important part of Software supply chain security, part of sigstore |
+| [Development environments in the cloud](https://www.thoughtworks.com/en-us/radar/techniques/development-environments-in-the-cloud) | Trial | Jul 2014 | |
+
+# Ops
+| Name | Circle | Date | Notes |
+|------|--------|------|-------|
 | [GitOps](https://www.thoughtworks.com/en-us/radar/techniques/gitops) | Assess | Sep 2023 | IaC, CaC in Git principles |
 
 # Other

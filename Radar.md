@@ -32,10 +32,11 @@
 | [Mozilla SOPS](https://www.thoughtworks.com/en-us/radar/tools/mozilla-sops) | Trial | Apr 2023 | file encryption in Git, alternatives git-crypt, Trousseau, BlackBox (1) |
 | [Teller](https://www.thoughtworks.com/en-us/radar/tools/teller) | Assess | Oct 2022 | secret manager connecting to 3rd party vaults like Vault or cloud solutions |
 | [LGTM](https://www.thoughtworks.com/en-us/radar/tools/lgtm) | Assess | Oct 2020 | SAST, integrated to GitHub as its Security Scanning using CodeQL |
+| [TruffleHog](https://www.thoughtworks.com/en-us/radar/tools/trufflehog) | Trial | Apr 2023 | SAST |
 
 (1) The recommended way is to use secrets manager. However there might be cases it can't be used or those tools might be used to just encrypt configuration without secrets.
 
-# Tooling
+# CI\CD
 | Name | Circle | Date | Notes |
 |------|--------|------|-------|
 | [Distributed version control](https://www.thoughtworks.com/en-us/radar/tools/distributed-version-control) | Trial | Apr 2010 | |
@@ -47,7 +48,12 @@
 | ~~[GitHub merge queue](https://www.thoughtworks.com/en-us/radar/tools/github-merge-queue)~~ | Assess | Sep 2023 | emulate trunk-based dev on long-lived feature branches approach, not useful when I am alone |
 | [GitHub Copilot](https://www.thoughtworks.com/en-us/radar/tools/github-copilot) | Trial | Sep 2023 | AI pair programmer, assistant |
 | ~~[GitHub Codespaces](https://www.thoughtworks.com/en-us/radar/tools/github-codespaces)~~ | Assess | Mar 2022 | dev environment in GitHub cloud, not useful when I am alone |
+| [GitOps](https://www.thoughtworks.com/en-us/radar/techniques/gitops) | Assess | Sep 2023 | IaC, CaC in Git principles |
 
+# Other
+| Name | Circle | Date | Notes |
+|------|--------|------|-------|
+| [Git based CMS/Git for non-code](https://www.thoughtworks.com/en-us/radar/techniques/git-based-cms-git-for-non-code) | Assess | May 2015 | non-code content, e.g. CMS, articles, blogs in Git |
 
 
 

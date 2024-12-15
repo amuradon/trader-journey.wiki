@@ -1,11 +1,16 @@
-# Požadavky
+# Background
+Za poslední měsíc a půl (dnes 15. 12. 2024) jsem těch instrumentů prozkoumal a vyzkoušel spousty a myslím si, že může udělat informované závěry a tím se rozhodnout, jakou cestou půjdu, protože na všechny najednou se soustředit nemůžu. Musím si zvolit jednu, max dvě. 
 
+# Požadavky
 * Snadno automatizovatelné
 * Realizovatelné do 2 týdnů
 * Vydělá $2000 měsíčně
 * Spolehlivost
 * Backtesting
 * Forwardtesting
+
+# Rozhodnutí
+Rozhodl jsem se HODLovat BTC a ISO 20022 tokeny, ale zároveň využívat signály, které minimálně v případě Wolfx mám ověřené, že fungují a dokážou generovat celkem zajímavé zisky. Našel jsem i https://digileak.org/ , které Johannes z PumpBot ukradl a sprostě je přeprodává https://pump-bot.com/premium-crypto-signals-leaked-crypto-telegram/. To, co jsem chtěl dělat já 😄 A zároveň s tím se učit Futures trading.
 
 # Možnosti
 
@@ -48,7 +53,8 @@ Nevím, jestli vůbec existuje nějaký tooling na Options trading. V drtivé v�
 * (+) Spolehlivé
 * (+) Backtesting
 * (+) Forwardtesting
-* (+) Dostatečné pokrytí tokenů 
+* (+) Dostatečné pokrytí tokenů
+* (+) Snadno real-time (AI) analýza a přizpůsobení
 
 ## ~~Spot trading~~
 * (+) Automatizovatelné (existují boti)
@@ -57,7 +63,8 @@ Nevím, jestli vůbec existuje nějaký tooling na Options trading. V drtivé v�
 * (-) Nespolehlivé
 * (+) Backtesting
 * (+) Forwardtesting
-* (+) Největší pokrytí tokenů 
+* (+) Největší pokrytí tokenů
+* (+) Snadno real-time (AI) analýza a přizpůsobení
 
 ## Signals
 * (+) Snadno automatizovatelné (existují boti)
@@ -66,7 +73,8 @@ Nevím, jestli vůbec existuje nějaký tooling na Options trading. V drtivé v�
 * (+) Spolehlivé
 * (+) Backtesting
 * (+) Forwardtesting
-* (+) Dostatečné pokrytí tokenů 
+* (+) Dostatečné pokrytí tokenů
+* (-) Nelze snadno real-time (AI) analýza a přizpůsobení
 
 ## ~~Copy trading~~
 * (+) Snadno automatizovatelné (existují boti)

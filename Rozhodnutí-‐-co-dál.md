@@ -12,6 +12,7 @@ Za poslední měsíc a půl (dnes 15. 12. 2024) jsem těch instrumentů prozkoum
 # Rozhodnutí
 Rozhodl jsem se HODLovat BTC a ISO 20022 tokeny, ale zároveň využívat signály, které minimálně v případě Wolfx mám ověřené, že fungují a dokážou generovat celkem zajímavé zisky. Našel jsem i https://digileak.org/ , které Johannes z PumpBot ukradl a sprostě je přeprodává https://pump-bot.com/premium-crypto-signals-leaked-crypto-telegram/. To, co jsem chtěl dělat já 😄 A zároveň s tím se učit Futures trading.
 
+
 # Možnosti
 
 ## ~~Dual Investment~~
@@ -99,3 +100,16 @@ V porovnání se Signály to má obrovské nevýhody, ale prakticky žádné vý
 * (+) Není třeba backtestovat
 * (+) Není třeba forwardtestovat
 * (+) Dostatečné pokrytí tokenů 
+
+## ~~Price betting~~
+* (-) Asi nelze automatizovat - subgraph je čte data, předvídat trh
+* (-) Nerealizovatelné do 2 týdnů
+* (+) Měsíční ROI cca 60%, může to vydělat $2000
+* (-) Spolehlivé
+* (-) Nelze Backtesting
+* (-) Nelze Forwardtesting
+* (-) Nedostatečné pokrytí tokenů
+* (-) Nelze snadno real-time (AI) analýza a přizpůsobení
+* (-) Neefektivní risk management
+
+V porovnání s Futures trading je to absolutní nesmysl. Má to několik nevýhod navíc a tím i rizik, která nejde efektivně manažovat, např. lock-in prostředků na 5 - 10 minut, nelze reagovat hned, žádný stop-loss, take-profit, R okolo 1 spíše 0,7.

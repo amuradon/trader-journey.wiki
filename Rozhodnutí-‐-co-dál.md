@@ -8,6 +8,7 @@ Za poslední měsíc a půl (dnes 15. 12. 2024) jsem těch instrumentů prozkoum
 * Spolehlivost
 * Backtesting
 * Forwardtesting
+* Efektivní risk management (hedging)
 
 # Rozhodnutí
 Rozhodl jsem se HODLovat BTC a ISO 20022 tokeny, ale zároveň využívat signály, které minimálně v případě Wolfx mám ověřené, že fungují a dokážou generovat celkem zajímavé zisky. Našel jsem i https://digileak.org/ , které Johannes z PumpBot ukradl a sprostě je přeprodává https://pump-bot.com/premium-crypto-signals-leaked-crypto-telegram/. To, co jsem chtěl dělat já 😄 A zároveň s tím se učit Futures trading.
@@ -22,19 +23,21 @@ Rozhodl jsem se HODLovat BTC a ISO 20022 tokeny, ale zároveň využívat signá
 * (-) Nespolehlivé
 * (-) Nelze backtesting - nejsou historická data
 * (-) Složitý forwardtesting - implementovat sám
+* (-) Neefektivní risk management (není REST API, spot, futures bot, HODL)
 
-Problém je tady testování. Backtesting nelze vůbec, forwardtesting při nízkých částkách jedině. Navíc tady narážím na problém s automatizací, ten bot by prakticky musel umět tradovat. Ale pak už se otevírá otázka, proč se Dual Investmentem potom vůbec zabývat. Obsahuje větší riziko, které nejsou snadno řešitelná, např. úplná absence REST API na ByBit, který má největší rates.
+Problém je tady testování. Backtesting nelze vůbec, forwardtesting při nízkých částkách jedině. Navíc tady narážím na problém s automatizací, ten bot by prakticky musel umět tradovat. Ale pak už se otevírá otázka, proč se Dual Investmentem potom vůbec zabývat. Obsahuje větší riziko, které nejsou snadno řešitelná, např. úplná absence REST API na ByBit, který má největší rates. Například jako risk management mě napadl spot nebo futures bot, který otevírá, zavírá pozice okolo Target Price, ale tam je reálné velké riziko oscilace okolo Target Price, což prakticky vymlátí veškeré výdělky na poplatcích. A i tak hodnota oproti HODL je diskutabilní. Pak je otázka, jestli by nešlo vhodně nakombinovat s Options, ale je spíš Dual Investment hedging k Options, respektive arbitráž.
 
 ## ~~Liquidity mining / yield farming~~
-* (-) Sice automatizovatelné, ale logika složitá (přelévání tokenů podle pohybu trhu, předvídat trh)
+* (+) Automatizovatelné (přelévání tokenů podle pohybu trhu)
 * (-) Nerealizovatelné do 2 týdnů
 * (+) Měsíční ROI cca 60%, může to vydělat $2000
-* (-) Nespolehlivé
+* (+) Může být spolehlivé
 * (-) Nelze backtesting - nejsou historická data
 * (-) Složitý forwardtesting - implementovat sám
-* (-) Impermanent loss
+* (+) Možné implementovat efektivní risk management
 
 Dost podobné DI. Problém je tady testování a impermanent loss. Backtesting nelze vůbec, forwardtesting při nízkých částkách jedině. Navíc tady narážím na problém s automatizací, ten bot by prakticky musel umět tradovat. Ale pak už se otevírá otázka, proč se tím potom vůbec zabývat. Obsahuje větší riziko, které nejsou snadno řešitelná a všechno bych si asi musel naprogramovat sám.
+Myslel jsem si, že impermanent loss je větší vliv. Hodil jsem si to do kalkulátoru a při pohybu token A 50% a token B -50% je impermanent loss 13,4%, což je částka, kterou u vysokých APY cca 1000% mám vydělanou za 5 dní a ne často se stane, že to tolik uletí, i když u malých tokenů je to možné. Určitě by bylo vhodnější mít bota, který hlídá pohyby a tokeny vyndá při nějaké threshold. V pokročilejší fázi předvídat trh.
 
 ## ~~Options trading (straddle)~~
 * (-) Sice automatizovatelné, ale potřeba implementovat sám a předvídat trh
@@ -44,18 +47,20 @@ Dost podobné DI. Problém je tady testování a impermanent loss. Backtesting n
 * (-) Složitý backtesting - historická data jsou, ale asi implementovat sám
 * (-) Možný forwardtesting - implementovat sám, ByBit demo trading
 * (-) Malé pokrytí tokenů
+* (?) Efektivní risk management (hedging pomocí dual investment?)
 
 Nevím, jestli vůbec existuje nějaký tooling na Options trading. V drtivé většině jsem viděl spot a futures, tudíž všechno bych si musel naimplementovat sám, s tím, že by ten bot musel umět předvídat trh, tzn. tradovat. Takže opět, proč se tím zabývat.
 
 ## Futures trading
 * (+) Automatizovatelné (existují boti)
-* (+) Realizovatelné do 2 týdnů
+* (-) Nerealizovatelné do 2 týdnů (strmá učící křivka tradování)
 * (+) Měsíční ROI cca 60%, může to vydělat $2000
 * (+) Spolehlivé
 * (+) Backtesting
 * (+) Forwardtesting
 * (+) Dostatečné pokrytí tokenů
 * (+) Snadno real-time (AI) analýza a přizpůsobení
+* (+) Efektivní risk management (stop loss, bot + indicators)
 
 ## ~~Spot trading~~
 * (+) Automatizovatelné (existují boti)
@@ -66,6 +71,7 @@ Nevím, jestli vůbec existuje nějaký tooling na Options trading. V drtivé v�
 * (+) Forwardtesting
 * (+) Největší pokrytí tokenů
 * (+) Snadno real-time (AI) analýza a přizpůsobení
+* (+) Efektivní risk management (stop loss, bot + indicators)
 
 ## Signals
 * (+) Snadno automatizovatelné (existují boti)
@@ -76,6 +82,7 @@ Nevím, jestli vůbec existuje nějaký tooling na Options trading. V drtivé v�
 * (+) Forwardtesting
 * (+) Dostatečné pokrytí tokenů
 * (-) Nelze snadno real-time (AI) analýza a přizpůsobení
+* (-) Omezený risk management (jen stop loss)
 
 ## ~~Copy trading~~
 * (+) Snadno automatizovatelné (existují boti)
@@ -89,6 +96,7 @@ Nevím, jestli vůbec existuje nějaký tooling na Options trading. V drtivé v�
 * (-) Nelze forwardtesting vlastní nastavení
 * (+) Dostatečné pokrytí tokenů
 * (-) Poplatek z každého tradu
+* (+) Efektivní risk management (stop loss, bot + indicators)
 
 V porovnání se Signály to má obrovské nevýhody, ale prakticky žádné výhody, ani větší ROI. Takže nevidím důvod proč se tím vůbec zabývat.
 
@@ -99,7 +107,10 @@ V porovnání se Signály to má obrovské nevýhody, ale prakticky žádné vý
 * (+) Spolehlivé
 * (+) Není třeba backtestovat
 * (+) Není třeba forwardtestovat
-* (+) Dostatečné pokrytí tokenů 
+* (+) Dostatečné pokrytí tokenů
+* (?) Risk management není třeba (víra v dané tokeny, rebalancing)
+
+No, s tím risk management to je teda otázka. Pro BTC to platí, v ten věřím, ještě XRP, ale co ten zbytek. Jsou to projekty a firmy jako každý jiný, v podstatě akcie, která může kdykoliv padnout. Na základě toho přemýšlím, jestli nerebalancovat svoje investice převážně do BTC.
 
 ## ~~Price betting~~
 * (-) Asi nelze automatizovat - subgraph je čte data, předvídat trh
@@ -113,3 +124,11 @@ V porovnání se Signály to má obrovské nevýhody, ale prakticky žádné vý
 * (-) Neefektivní risk management
 
 V porovnání s Futures trading je to absolutní nesmysl. Má to několik nevýhod navíc a tím i rizik, která nejde efektivně manažovat, např. lock-in prostředků na 5 - 10 minut, nelze reagovat hned, žádný stop-loss, take-profit, R okolo 1 spíše 0,7.
+
+## Arbitrage
+
+## Memecoin pump
+
+## New coin listing pump
+
+## Vlastní memecoin

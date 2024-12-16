@@ -27,7 +27,7 @@ Rozhodl jsem se HODLovat BTC a ISO 20022 tokeny, ale zároveň využívat signá
 
 Problém je tady testování. Backtesting nelze vůbec, forwardtesting při nízkých částkách jedině. Navíc tady narážím na problém s automatizací, ten bot by prakticky musel umět tradovat. Ale pak už se otevírá otázka, proč se Dual Investmentem potom vůbec zabývat. Obsahuje větší riziko, které nejsou snadno řešitelná, např. úplná absence REST API na ByBit, který má největší rates. Například jako risk management mě napadl spot nebo futures bot, který otevírá, zavírá pozice okolo Target Price, ale tam je reálné velké riziko oscilace okolo Target Price, což prakticky vymlátí veškeré výdělky na poplatcích. A i tak hodnota oproti HODL je diskutabilní. Pak je otázka, jestli by nešlo vhodně nakombinovat s Options, ale je spíš Dual Investment hedging k Options, respektive arbitráž.
 
-## ~~Liquidity mining / yield farming~~
+## Liquidity mining / yield farming
 * (+) Automatizovatelné (přelévání tokenů podle pohybu trhu)
 * (-) Nerealizovatelné do 2 týdnů
 * (+) Měsíční ROI cca 60%, může to vydělat $2000

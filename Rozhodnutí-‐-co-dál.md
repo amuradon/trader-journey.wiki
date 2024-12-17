@@ -132,3 +132,8 @@ V porovnání s Futures trading je to absolutní nesmysl. Má to několik nevýh
 ## New coin listing pump
 
 ## Vlastní memecoin
+
+## ~~Masternodes~~
+* (-) Nelze risk management, R záporné
+
+APY to nemá vyšší než liquidity mining, dual investment, arbitráž či signal trading, ale rizika jsou několika násobně vyšší vzhledem k tomu, že se jedná o naprosto neznámé tokeny a vstupní investice tam nejsou malé.

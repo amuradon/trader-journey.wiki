@@ -9,6 +9,8 @@ Za poslední měsíc a půl (dnes 15. 12. 2024) jsem těch instrumentů prozkoum
 * Backtesting
 * Forwardtesting
 * Efektivní risk management (hedging)
+* Real-time reakce
+* Škálovatelné
 
 # Rozhodnutí
 Rozhodl jsem se HODLovat BTC a ISO 20022 tokeny, ale zároveň využívat signály, které minimálně v případě Wolfx mám ověřené, že fungují a dokážou generovat celkem zajímavé zisky. Našel jsem i https://digileak.org/ , které Johannes z PumpBot ukradl a sprostě je přeprodává https://pump-bot.com/premium-crypto-signals-leaked-crypto-telegram/. To, co jsem chtěl dělat já 😄 A zároveň s tím se učit Futures trading.
@@ -24,6 +26,8 @@ Rozhodl jsem se HODLovat BTC a ISO 20022 tokeny, ale zároveň využívat signá
 * (-) Nelze backtesting - nejsou historická data
 * (-) Složitý forwardtesting - implementovat sám
 * (-) Neefektivní risk management (není REST API, spot, futures bot, HODL)
+* (-) Nelze real-time reakce
+* (-) Škálovat pouze investovanou částkou
 
 Problém je tady testování. Backtesting nelze vůbec, forwardtesting při nízkých částkách jedině. Navíc tady narážím na problém s automatizací, ten bot by prakticky musel umět tradovat. Ale pak už se otevírá otázka, proč se Dual Investmentem potom vůbec zabývat. Obsahuje větší riziko, které nejsou snadno řešitelná, např. úplná absence REST API na ByBit, který má největší rates. Například jako risk management mě napadl spot nebo futures bot, který otevírá, zavírá pozice okolo Target Price, ale tam je reálné velké riziko oscilace okolo Target Price, což prakticky vymlátí veškeré výdělky na poplatcích. A i tak hodnota oproti HODL je diskutabilní. Pak je otázka, jestli by nešlo vhodně nakombinovat s Options, ale je spíš Dual Investment hedging k Options, respektive arbitráž.
 
@@ -35,6 +39,8 @@ Problém je tady testování. Backtesting nelze vůbec, forwardtesting při níz
 * (-) Nelze backtesting - nejsou historická data
 * (-) Složitý forwardtesting - implementovat sám
 * (+) Možné implementovat efektivní risk management
+* (+) Lze real-time reakce
+* (-) Škálovat pouze investovanou částkou
 
 Dost podobné DI. Problém je tady testování a impermanent loss. Backtesting nelze vůbec, forwardtesting při nízkých částkách jedině. Navíc tady narážím na problém s automatizací, ten bot by prakticky musel umět tradovat. Ale pak už se otevírá otázka, proč se tím potom vůbec zabývat. Obsahuje větší riziko, které nejsou snadno řešitelná a všechno bych si asi musel naprogramovat sám.
 Myslel jsem si, že impermanent loss je větší vliv. Hodil jsem si to do kalkulátoru a při pohybu token A 50% a token B -50% je impermanent loss 13,4%, což je částka, kterou u vysokých APY cca 1000% mám vydělanou za 5 dní a ne často se stane, že to tolik uletí, i když u malých tokenů je to možné. Určitě by bylo vhodnější mít bota, který hlídá pohyby a tokeny vyndá při nějaké threshold. V pokročilejší fázi předvídat trh. Plus ještě se dá implementovat volatility hedging ve formě options, pokud aspoň jeden z tokenů má někde options (BTC, ETH, SOL, BNB, XRP, TON, NEAR...). Další riziko jsou poměrně vysoké poplatky za swapy a ještě poplatky za transakce samotné (obzvlášť ETH, při přesunu 50 USDT mě transakce stála USDT, na BNB 1 USDT !)
@@ -59,8 +65,9 @@ Nevím, jestli vůbec existuje nějaký tooling na Options trading. V drtivé v�
 * (+) Backtesting
 * (+) Forwardtesting
 * (+) Dostatečné pokrytí tokenů
-* (+) Snadno real-time (AI) analýza a přizpůsobení
+* (+) Snadno real-time (AI) analýza a reakce
 * (+) Efektivní risk management (stop loss, bot + indicators)
+* (+) Škálovat investovanou částkou, leverage, prodávat copy trading a signals
 
 ## ~~Spot trading~~
 * (+) Automatizovatelné (existují boti)
@@ -72,6 +79,7 @@ Nevím, jestli vůbec existuje nějaký tooling na Options trading. V drtivé v�
 * (+) Největší pokrytí tokenů
 * (+) Snadno real-time (AI) analýza a přizpůsobení
 * (+) Efektivní risk management (stop loss, bot + indicators)
+* (+) Škálovat investovanou částkou, prodávat copy trading a signals
 
 ## Signals
 * (+) Snadno automatizovatelné (existují boti)
@@ -83,6 +91,7 @@ Nevím, jestli vůbec existuje nějaký tooling na Options trading. V drtivé v�
 * (+) Dostatečné pokrytí tokenů
 * (-) Nelze snadno real-time (AI) analýza a přizpůsobení
 * (-) Omezený risk management (jen stop loss)
+* (+) Škálovat investovanou částkou, leverage, prodávat copy trading a signals (přeprodat)
 
 Telegram signály jsou příliš statické, nemají real-time vyhodnocování situace na trhu.
 
@@ -99,6 +108,8 @@ Telegram signály jsou příliš statické, nemají real-time vyhodnocování si
 * (+) Dostatečné pokrytí tokenů
 * (-) Poplatek z každého tradu
 * (+) Efektivní risk management (stop loss, bot + indicators)
+* (-) Ne úplně snadno real-time (AI) analýza a přizpůsobení
+* (+) Škálovat investovanou částkou, leverage, prodávat copy trading a signals
 
 V porovnání se Signály má výhodu real-time reakce tradera, kdežto signály jsou statické.
 
@@ -111,6 +122,8 @@ V porovnání se Signály má výhodu real-time reakce tradera, kdežto signály
 * (+) Není třeba forwardtestovat
 * (+) Dostatečné pokrytí tokenů
 * (?) Risk management není třeba (víra v dané tokeny, rebalancing)
+* (+) Snadno real-time (AI) reakce
+* (-) Škálovat pouze investovanou částkou, loans, margin
 
 No, s tím risk management to je teda otázka. Pro BTC to platí, v ten věřím, ještě XRP, ale co ten zbytek. Jsou to projekty a firmy jako každý jiný, v podstatě akcie, která může kdykoliv padnout. Na základě toho přemýšlím, jestli nerebalancovat svoje investice převážně do BTC.
 
@@ -150,5 +163,6 @@ APY to nemá vyšší než liquidity mining, dual investment, arbitráž či sig
 * (X) Dostatečné pokrytí tokenů
 * (X) Nelze snadno real-time (AI) analýza a přizpůsobení
 * (-) Neefektivní risk management
+* (-) Drahé škálování (investování)
 
 Nezdá se být dostatečně výdělečný jako zdroj příjmu. Maximálně přivýdělek. Navíc u většiny projektů se jedná o nemalé vstupní investice do tokenu nebo HW, který ještě mnohokrát specializovaný pro daný projekt a poměrně drahý. V případě, že ten projekt selže, HW je k ničemu.

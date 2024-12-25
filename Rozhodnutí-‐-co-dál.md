@@ -37,7 +37,7 @@ Problém je tady testování. Backtesting nelze vůbec, forwardtesting při níz
 * (+) Možné implementovat efektivní risk management
 
 Dost podobné DI. Problém je tady testování a impermanent loss. Backtesting nelze vůbec, forwardtesting při nízkých částkách jedině. Navíc tady narážím na problém s automatizací, ten bot by prakticky musel umět tradovat. Ale pak už se otevírá otázka, proč se tím potom vůbec zabývat. Obsahuje větší riziko, které nejsou snadno řešitelná a všechno bych si asi musel naprogramovat sám.
-Myslel jsem si, že impermanent loss je větší vliv. Hodil jsem si to do kalkulátoru a při pohybu token A 50% a token B -50% je impermanent loss 13,4%, což je částka, kterou u vysokých APY cca 1000% mám vydělanou za 5 dní a ne často se stane, že to tolik uletí, i když u malých tokenů je to možné. Určitě by bylo vhodnější mít bota, který hlídá pohyby a tokeny vyndá při nějaké threshold. V pokročilejší fázi předvídat trh. Plus ještě se dá implementovat volatility hedging ve formě options, pokud aspoň jeden z tokenů má někde options (BTC, ETH, SOL, BNB, XRP, TON, NEAR...)
+Myslel jsem si, že impermanent loss je větší vliv. Hodil jsem si to do kalkulátoru a při pohybu token A 50% a token B -50% je impermanent loss 13,4%, což je částka, kterou u vysokých APY cca 1000% mám vydělanou za 5 dní a ne často se stane, že to tolik uletí, i když u malých tokenů je to možné. Určitě by bylo vhodnější mít bota, který hlídá pohyby a tokeny vyndá při nějaké threshold. V pokročilejší fázi předvídat trh. Plus ještě se dá implementovat volatility hedging ve formě options, pokud aspoň jeden z tokenů má někde options (BTC, ETH, SOL, BNB, XRP, TON, NEAR...). Další riziko jsou poměrně vysoké poplatky za swapy a ještě poplatky za transakce samotné (obzvlášť ETH, při přesunu 50 USDT mě transakce stála USDT, na BNB 1 USDT !)
 
 ## ~~Options trading (straddle)~~
 * (-) Sice automatizovatelné, ale potřeba implementovat sám a předvídat trh
@@ -140,5 +140,15 @@ V porovnání s Futures trading je to absolutní nesmysl. Má to několik nevýh
 
 APY to nemá vyšší než liquidity mining, dual investment, arbitráž či signal trading, ale rizika jsou několika násobně vyšší vzhledem k tomu, že se jedná o naprosto neznámé tokeny a vstupní investice tam nejsou malé.
 
-## DePIN
-Nezdá se být dostatečně výdělečný jako zdroj příjmu. Maximálně přivýdělek.
+## ~~DePIN~~
+* (-) Nelze snadno automatizovat, nutné provozovat
+* (-) Nerealizovatelné do 2 týdnů
+* (-) Měsíční těžko vydělá $2000
+* (-) Riskantní (fluktuace ceny tokeny, funkčnost projektu)
+* (+) Lze Backtesting (lze spočítat historické výdělky, někdy)
+* (+) Lze Forwardtesting (lze spočítat projekci výdelků, někdy)
+* (X) Dostatečné pokrytí tokenů
+* (X) Nelze snadno real-time (AI) analýza a přizpůsobení
+* (-) Neefektivní risk management
+
+Nezdá se být dostatečně výdělečný jako zdroj příjmu. Maximálně přivýdělek. Navíc u většiny projektů se jedná o nemalé vstupní investice do tokenu nebo HW, který ještě mnohokrát specializovaný pro daný projekt a poměrně drahý. V případě, že ten projekt selže, HW je k ničemu.

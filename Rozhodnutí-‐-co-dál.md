@@ -137,6 +137,7 @@ No, s tím risk management to je teda otázka. Pro BTC to platí, v ten věřím
 * (-) Nedostatečné pokrytí tokenů
 * (-) Nelze snadno real-time (AI) analýza a přizpůsobení
 * (-) Neefektivní risk management
+* (-) Škálovat pouze investovanou částkou
 
 V porovnání s Futures trading je to absolutní nesmysl. Má to několik nevýhod navíc a tím i rizik, která nejde efektivně manažovat, např. lock-in prostředků na 5 - 10 minut, nelze reagovat hned, žádný stop-loss, take-profit, R okolo 1 spíše 0,7.
 

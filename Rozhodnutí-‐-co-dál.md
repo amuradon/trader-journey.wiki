@@ -77,28 +77,30 @@ Nevím, jestli vůbec existuje nějaký tooling na Options trading. V drtivé v�
 * (+) Snadno automatizovatelné (existují boti)
 * (+) Realizovatelné do 2 týdnů
 * (+) Měsíční ROI cca 60%, může to vydělat $2000
-* (+) Spolehlivé
+* (-) Nespolehlivé (nemá real-time vyhodnocení)
 * (+) Backtesting
 * (+) Forwardtesting
 * (+) Dostatečné pokrytí tokenů
 * (-) Nelze snadno real-time (AI) analýza a přizpůsobení
 * (-) Omezený risk management (jen stop loss)
 
-## ~~Copy trading~~
-* (+) Snadno automatizovatelné (existují boti)
-* (+) Realizovatelné do 2 týdnů
+Telegram signály jsou příliš statické, nemají real-time vyhodnocování situace na trhu.
+
+## Copy trading
+* (+) Automatizované
+* (+) Ihned
 * (+) Měsíční ROI cca 60%, může to vydělat $2000
-* (-) Může být spolehlivé - nutno vybrat spolehlivého mastera
+* (+) Může být spolehlivé - nutno vybrat spolehlivého mastera
 * (-) Velké riziko
 ** často nepoužívají stop loss
 ** důvěřovat jim, že nezmění strategii
-* (-) Nelze backtestovat vlastní nastavení
-* (-) Nelze forwardtesting vlastní nastavení
+* (?) Nelze backtestovat vlastní nastavení
+* (-) Nelze forwardtesting vlastní nastavení - s malou částkou?
 * (+) Dostatečné pokrytí tokenů
 * (-) Poplatek z každého tradu
 * (+) Efektivní risk management (stop loss, bot + indicators)
 
-V porovnání se Signály to má obrovské nevýhody, ale prakticky žádné výhody, ani větší ROI. Takže nevidím důvod proč se tím vůbec zabývat.
+V porovnání se Signály má výhodu real-time reakce tradera, kdežto signály jsou statické.
 
 ## HODL
 * (+) Není třeba automatizovat, případně DCA či Grid bot

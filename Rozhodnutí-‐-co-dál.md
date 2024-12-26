@@ -154,9 +154,33 @@ V porovnání s Futures trading je to absolutní nesmysl. Má to několik nevýh
 
 ## Arbitrage
 
-## Memecoin pump
+## Pump Dump
+* (+) Automatizovatelné
+* (+) Realizovatelné do 2 týdnů (manuálně pomocí PumpBot)
+* (+) Měsíční ROI cca 60%, může to vydělat $2000
+* (+) Spolehlivé
+* (+) Backtesting možný
+* (-) Forwardtesting vlastní
+* (X) Dostatečné pokrytí tokenů
+* (+) Snadno real-time (AI) analýza a reakce
+* (+) Efektivní risk management (stop loss, bot + indicators)
+* (-) Škálovat pouze investovanou částkou, margin
+
+Má to jednu obrovskou výhodu oproti trading, díky pump group je tam vždy skok ceny nahoru, tudíž win rate je podstatně větší.
 
 ## New coin listing pump
+* (+) Automatizovatelné
+* (+) Realizovatelné do 2 týdnů (manuálně pomocí PumpBot)
+* (+) Měsíční ROI cca 60%, může to vydělat $2000
+* (+) Spolehlivé
+* (+) Backtesting možný
+* (-) Forwardtesting vlastní
+* (X) Dostatečné pokrytí tokenů
+* (+) Snadno real-time (AI) analýza a reakce
+* (+) Efektivní risk management (stop loss, bot + indicators)
+* (-) Škálovat pouze investovanou částkou, margin
+
+Má to jednu obrovskou výhodu oproti trading, díky typickému pump po listingu je tam vždy skok ceny nahoru, tudíž win rate je podstatně větší.
 
 ## ~~Vlastní memecoin~~
 (-) Nelze automatizovat

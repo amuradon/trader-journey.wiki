@@ -158,7 +158,12 @@ V porovnání s Futures trading je to absolutní nesmysl. Má to několik nevýh
 
 ## New coin listing pump
 
-## Vlastní memecoin
+## ~~Vlastní memecoin~~
+(-) Nelze automatizovat
+(-) Nelze realizovat do 2 týdnů
+(-) Výsledek je nejistý
+
+Vytvoření vlastního memecoinu je otázka pár minut (PancakeSwap SpringBoard), ale ta práce okolo - webové stránky, nějaký účel, credibility, marketing, exchange listing. Je to spousta práce, papírování, jednání a závazků, před čímž vlastně utíkám, resp. se chci zbavit. A hlavně pak taky udržování toho memecoinu. Je to trade, contract. Pokud něco slíbím, že ten memecoin bude dělat, tak musím to splnit. Navíc existuje hrozba žalob, i neoprávněných. 
 
 ## ~~Masternodes~~
 * (-) Nelze risk management, R záporné

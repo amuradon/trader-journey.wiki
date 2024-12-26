@@ -183,3 +183,4 @@ APY to nemá vyšší než liquidity mining, dual investment, arbitráž či sig
 * (-) Drahé škálování (investování)
 
 Nezdá se být dostatečně výdělečný jako zdroj příjmu. Maximálně přivýdělek. Navíc u většiny projektů se jedná o nemalé vstupní investice do tokenu nebo HW, který ještě mnohokrát specializovaný pro daný projekt a poměrně drahý. V případě, že ten projekt selže, HW je k ničemu.
+Působí to jako taková geekovina, hračičkování. Láká mě to, ale pragmaticky to je teď (prosinec 2024) blbost. Je to HW, OS Linux, Docker, Raspberry Pi atd. Vím, že se tam něco vysere a budu to muset řešit a ladit i několik týdnů! To se za těch drobných nevyplatí. Navíc u některých je složitá automatizace.

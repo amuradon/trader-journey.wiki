@@ -5,7 +5,7 @@ Za poslední měsíc a půl (dnes 15. 12. 2024) jsem těch instrumentů prozkoum
 * Snadno automatizovatelné
 * Realizovatelné do 2 týdnů
 * Vydělá $2000 měsíčně
-* Spolehlivost
+* Spolehlivý příjem
 * Backtesting
 * Forwardtesting
 * Efektivní risk management (hedging)
@@ -56,7 +56,7 @@ Myslel jsem si, že impermanent loss je větší vliv. Hodil jsem si to do kalku
 * (+) Lze real-time reakce
 * (-) Škálovat pouze investovanou částkou
 
-## ~~Options trading (straddle)~~
+## Options trading (straddle)
 * (-) Sice automatizovatelné, ale potřeba implementovat sám a předvídat trh
 * (-) Nerealizovatelné do 2 týdnů
 * (+) Měsíční ROI cca 60% ?, může to vydělat $2000
@@ -92,37 +92,37 @@ Nevím, jestli vůbec existuje nějaký tooling na Options trading. V drtivé v�
 * (+) Efektivní risk management (stop loss, bot + indicators)
 * (+) Škálovat investovanou částkou, prodávat copy trading a signals
 
-## Signals
+## ~~Signals~~
 * (+) Snadno automatizovatelné (existují boti)
 * (+) Realizovatelné do 2 týdnů
-* (+) Měsíční ROI cca 60%, může to vydělat $2000
+* (?) Měsíční ROI cca 60%, může to vydělat $2000
 * (-) Nespolehlivé (nemá real-time vyhodnocení)
 * (+) Backtesting
 * (+) Forwardtesting
-* (+) Dostatečné pokrytí tokenů
+* (-) Nelze volit tokeny
 * (-) Nelze snadno real-time (AI) analýza a přizpůsobení
 * (-) Omezený risk management (jen stop loss)
 * (+) Škálovat investovanou částkou, leverage, prodávat copy trading a signals (přeprodat)
 
-Telegram signály jsou příliš statické, nemají real-time vyhodnocování situace na trhu.
+Telegram signály jsou příliš statické, nemají real-time vyhodnocování situace na trhu. Nicméně je to hodně o důvěře v někoho jiného, což já nemám a vím proč. Mám k tomu objektivní důvody a důkazy.
 
-## Copy trading
+## ~~Copy trading~~
 * (+) Automatizované
 * (+) Ihned
-* (+) Měsíční ROI cca 60%, může to vydělat $2000
+* (?) Měsíční ROI cca 60%, může to vydělat $2000
 * (+) Může být spolehlivé - nutno vybrat spolehlivého mastera
 * (-) Velké riziko
 ** často nepoužívají stop loss
 ** důvěřovat jim, že nezmění strategii
 * (?) Nelze backtestovat vlastní nastavení
 * (-) Nelze forwardtesting vlastní nastavení - s malou částkou?
-* (+) Dostatečné pokrytí tokenů
+* (-) Nelze volit tokeny
 * (-) Poplatek z každého tradu
-* (+) Efektivní risk management (stop loss, bot + indicators)
+* (-) Omezený risk management (stop loss)
 * (-) Ne úplně snadno real-time (AI) analýza a přizpůsobení
 * (+) Škálovat investovanou částkou, leverage, prodávat copy trading a signals
 
-V porovnání se Signály má výhodu real-time reakce tradera, kdežto signály jsou statické.
+V porovnání se Signály má výhodu real-time reakce tradera, kdežto signály jsou statické. Nicméně je to hodně o důvěře v někoho jiného, což já nemám a vím proč. Mám k tomu objektivní důvody a důkazy.
 
 ## HODL
 * (+) Není třeba automatizovat, případně DCA či Grid bot

@@ -209,15 +209,15 @@ APY to nemá vyšší než liquidity mining, dual investment, arbitráž či sig
 Nezdá se být dostatečně výdělečný jako zdroj příjmu. Maximálně přivýdělek. Navíc u většiny projektů se jedná o nemalé vstupní investice do tokenu nebo HW, který ještě mnohokrát specializovaný pro daný projekt a poměrně drahý. V případě, že ten projekt selže, HW je k ničemu.
 Působí to jako taková geekovina, hračičkování. Láká mě to, ale pragmaticky to je teď (prosinec 2024) blbost. Je to HW, OS Linux, Docker, Raspberry Pi atd. Vím, že se tam něco vysere a budu to muset řešit a ladit i několik týdnů! To se za těch drobných nevyplatí. Navíc u některých je složitá automatizace.
 
-|Cesta                   |Cena|Impl|Nauč|Prvz|Výns|Rizk|
-|------------------------|----|----|----|----|----|----|
-|Futures trading - bot   | 1  | 1  | 8  | 1  | 2  | 1  |
-|Futures trading - manual| 0  | 0  | 7  | 10 | 2  | 4  |
-|Options trading - bot   | 1  | 8  | 6  | 1  | 6  | 1  | 
-|Options trading - manual| 0  | 0  | 4  | 6  | 6  | 3  |
-|CEX liquid min  - bot   | 1  | 1  | 1  | 1  | 7  | 1  |
-|DEX liquid min  - bot   | 1  | 10 | 4  | 1  | 7  | 1  |
-|DEX liquid min  - manual| 0  | 0  | 2  | 7  | 7  | 8  |
+|Cesta                   |Cena|Impl|Nauč|Prvz|Výns|Rizk|Celk|
+|------------------------|----|----|----|----|----|----|----|
+|Futures trading - bot   | 1  | 1  | 8  | 1  | 2  | 1  | 14 |
+|Futures trading - manual| 0  | 0  | 7  | 10 | 2  | 4  | 21 |
+|Options trading - bot   | 1  | 8  | 6  | 1  | 6  | 1  | 23 |
+|Options trading - manual| 0  | 0  | 4  | 6  | 6  | 3  | 19 |
+|CEX liquid min  - bot   | 1  | 1  | 1  | 1  | 7  | 1  | 12 |
+|DEX liquid min  - bot   | 1  | 10 | 4  | 1  | 7  | 1  | 24 |
+|DEX liquid min  - manual| 0  | 0  | 2  | 7  | 7  | 8  | 24 |
 |Arbitrage       - bot   | 0  | 0  | 4  | 6  | 4  | 
 |Arbitrage       - manual| 0  | 0  | 4  | 6  | 4  | 
 |Pump bot - vlastní      | 0  | 0  | 4  | 6  | 4  |

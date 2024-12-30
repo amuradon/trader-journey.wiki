@@ -209,18 +209,18 @@ APY to nemá vyšší než liquidity mining, dual investment, arbitráž či sig
 Nezdá se být dostatečně výdělečný jako zdroj příjmu. Maximálně přivýdělek. Navíc u většiny projektů se jedná o nemalé vstupní investice do tokenu nebo HW, který ještě mnohokrát specializovaný pro daný projekt a poměrně drahý. V případě, že ten projekt selže, HW je k ničemu.
 Působí to jako taková geekovina, hračičkování. Láká mě to, ale pragmaticky to je teď (prosinec 2024) blbost. Je to HW, OS Linux, Docker, Raspberry Pi atd. Vím, že se tam něco vysere a budu to muset řešit a ladit i několik týdnů! To se za těch drobných nevyplatí. Navíc u některých je složitá automatizace.
 
-|Cesta                   |Cena|Impl|Nauč|Prvz|Výns|Rizk|Celk|
-|------------------------|----|----|----|----|----|----|----|
-|Futures trading - bot   | 1  | 1  | 8  | 1  | 2  | 1  | 14 |
-|Futures trading - manual| 0  | 0  | 7  | 10 | 2  | 4  | 21 |
-|Options trading - bot   | 1  | 8  | 6  | 1  | 6  | 1  | 23 |
-|Options trading - manual| 0  | 0  | 4  | 6  | 6  | 3  | 19 |
-|CEX liquid min  - bot   | 1  | 1  | 1  | 1  | 7  | 1  | 12 |
-|DEX liquid min  - bot   | 1  | 10 | 4  | 1  | 7  | 1  | 24 |
-|DEX liquid min  - manual| 0  | 0  | 2  | 7  | 7  | 8  | 24 |
-|Arbitrage       - bot   | 0  | 0  | 4  | 6  | 4  | 
-|Arbitrage       - manual| 0  | 0  | 4  | 6  | 4  | 
-|Pump bot - vlastní      | 0  | 0  | 4  | 6  | 4  |
-|Pump bot - PumpBot      | 0  | 0  | 4  | 6  | 4  |
-|Coin list bot - vlastní | 0  | 0  | 4  | 6  | 4  |
-|Coin list bot - PumpBot | 0  | 0  | 4  | 6  | 4  |
+|Cesta                   |Cena|Impl|Nauč|Prvz|Výns|Rizk|Škál|Celk|
+|------------------------|----|----|----|----|----|----|----|----|
+|Futures trading - bot   | 1  | 1  | 9  | 1  | 1  | 4  | 0  | 17 |
+|Futures trading - manual| 0  | 0  | 7  | 8  | 2  | 4  | 2  | 23 |
+|Options trading - bot   | 7  | 1  | 9? | 1  | 5  | 4? | 5  | 32?|
+|Options trading - manual| 0  | 0  | 7? | 5  | 6  | 4? | 5  | 27?|
+|CEX liquid min  - bot   | 1  | 1  | 2  | 1  | 7  | 1  | 8  | 21 |
+|DEX liquid min  - bot   | 1  | 10?| 6? | 1  | 7  | 6  | 7  | 38?|
+|DEX liquid min  - manual| 0  | 0  | 4  | 6  | 7  | 10 | 7  | 34 |
+|Arbitrage       - bot   | 1  | 1  | 3  | 1  | 5  | 1  | 5  | 17 |
+|Arbitrage       - manual| 0  | 0  | 2  | 10 | 10 | 10 | 10 | 42 |
+|Pump bot - vlastní      | 1  | 7  | 3  | 1  | 1  | 0  | 2  | 15 |
+|Pump bot - PumpBot      | 10 | 0  | 3  | 5  | 1  | 5  | 8  | 32 |
+|Coin list bot - vlastní | 1  | 7  | 3  | 1  | 1  | 0  | 2  | 15 |
+|Coin list bot - PumpBot | 10 | 0  | 3  | 5  | 1  | 5  | 8  | 32 |

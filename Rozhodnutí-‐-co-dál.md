@@ -224,3 +224,7 @@ Působí to jako taková geekovina, hračičkování. Láká mě to, ale pragmat
 |Pump bot - PumpBot      | 10 | 0  | 3  | 5  | 1  | 5  | 8  | 32 |
 |Coin list bot - vlastní | 1  | 7  | 3  | 1  | 1  | 0  | 2  | 15 |
 |Coin list bot - PumpBot | 10 | 0  | 3  | 5  | 1  | 5  | 8  | 32 |
+
+## Další
+DEX Sniper bot
+DEX MEV bot

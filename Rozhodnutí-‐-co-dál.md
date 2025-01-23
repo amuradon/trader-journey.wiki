@@ -215,7 +215,7 @@ Působí to jako taková geekovina, hračičkování. Láká mě to, ale pragmat
 |Futures trading - manual| 0  | 0  | 7  | 8  | 2  | 4  | 2  | 23 |
 |Options trading - bot   | 7  | 1  | 9? | 1  | 5  | 4? | 5  | 32?|
 |Options trading - manual| 0  | 0  | 7? | 5  | 6  | 4? | 5  | 27?|
-|CEX liquid min  - bot   | 1  | 1  | 2  | 1  | 7  | 1  | 8  | 21 |
+|CEX liquid min  - bot HB| 1  | 1  | 2  | 1  | 7  | 1  | 8  | 21 |
 |DEX liquid min  - bot   | 1  | 10?| 6? | 1  | 7  | 6  | 7  | 38?|
 |DEX liquid min  - manual| 0  | 0  | 4  | 6  | 7  | 10 | 7  | 34 |
 |Arbitrage       - bot   | 1  | 1  | 3  | 1  | 5  | 1  | 5  | 17 |
@@ -224,8 +224,8 @@ Působí to jako taková geekovina, hračičkování. Láká mě to, ale pragmat
 |Pump bot - PumpBot      | 10 | 0  | 3  | 5  | 10 | 5  | 8  | 41 |
 |Coin list bot - vlastní | 1  | 7  | 3  | 1  | 1  | 0  | 2  | 15 |
 |Coin list bot - PumpBot | 10 | 0  | 3  | 5  | 1  | 5  | 8  | 32 |
+|Market making - bot HB  | 1  | 1  | 2  | 1  | 7  | 4  | 2  | 18 |
 
 ## Další
 * DEX Sniper bot
 * DEX MEV bot
-* Market making

@@ -220,8 +220,8 @@ Působí to jako taková geekovina, hračičkování. Láká mě to, ale pragmat
 |DEX liquid min  - manual| 0  | 0  | 4  | 6  | 7  | 10 | 7  | 34 |
 |Arbitrage       - bot   | 1  | 1  | 3  | 1  | 5  | 1  | 5  | 17 |
 |Arbitrage       - manual| 0  | 0  | 2  | 10 | 10 | 10 | 10 | 42 |
-|Pump bot - vlastní      | 1  | 7  | 3  | 1  | 1? | 0  | 2  | 15?|
-|Pump bot - PumpBot      | 10 | 0  | 3  | 5  | 1? | 5  | 8  | 32?|
+|Pump bot - vlastní      | 1  | 7  | 10 | 1  | 1? | 10 | 2  | 32?|
+|Pump bot - PumpBot      | 10 | 0  | 3  | 5  | 10 | 5  | 8  | 41 |
 |Coin list bot - vlastní | 1  | 7  | 3  | 1  | 1  | 0  | 2  | 15 |
 |Coin list bot - PumpBot | 10 | 0  | 3  | 5  | 1  | 5  | 8  | 32 |
 

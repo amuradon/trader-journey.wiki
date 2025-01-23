@@ -155,10 +155,10 @@ V porovnání s Futures trading je to absolutní nesmysl. Má to několik nevýh
 ## Arbitrage
 
 ## Pump Dump
-* (-) Nelze plně automatizovat nebo hůře
+* (+) Automatizovatelné
 * (+) Realizovatelné do 2 týdnů (manuálně pomocí PumpBot)
-* (+) Měsíční ROI cca 60%, může to vydělat $2000
-* (+) Spolehlivé
+* (-) Měsíční ROI malé
+* (-) Nespolehlivé (příliš málo signálů)
 * (+) Backtesting možný
 * (-) Forwardtesting vlastní
 * (X) Dostatečné pokrytí tokenů
@@ -166,7 +166,7 @@ V porovnání s Futures trading je to absolutní nesmysl. Má to několik nevýh
 * (+) Efektivní risk management (stop loss, bot + indicators)
 * (-) Škálovat pouze investovanou částkou, margin
 
-Má to jednu obrovskou výhodu oproti trading, díky pump group je tam vždy skok ceny nahoru, tudíž win rate je podstatně větší. Ale nevýhoda je, že to nelze plně automatizovat, neboť na těch
+Má to jednu obrovskou výhodu oproti trading, díky pump group je tam vždy skok ceny nahoru, tudíž win rate je podstatně větší. Nicméně po průzkumu Pump group spousta z nich je neaktivních nebo již nesdílejí pump signály. Z cca 20 skupin jich funguje 2-3 a sdílejí 1 signál za 2 měsíce. Je možné, že existují i jiné, které nejsou na PumpBot.
 
 ## New coin listing pump
 * (+) Automatizovatelné
@@ -220,11 +220,12 @@ Působí to jako taková geekovina, hračičkování. Láká mě to, ale pragmat
 |DEX liquid min  - manual| 0  | 0  | 4  | 6  | 7  | 10 | 7  | 34 |
 |Arbitrage       - bot   | 1  | 1  | 3  | 1  | 5  | 1  | 5  | 17 |
 |Arbitrage       - manual| 0  | 0  | 2  | 10 | 10 | 10 | 10 | 42 |
-|Pump bot - vlastní      | 1  | 7  | 3  | 1  | 1  | 0  | 2  | 15 |
-|Pump bot - PumpBot      | 10 | 0  | 3  | 5  | 1  | 5  | 8  | 32 |
+|Pump bot - vlastní      | 1  | 7  | 3  | 1  | 1? | 0  | 2  | 15?|
+|Pump bot - PumpBot      | 10 | 0  | 3  | 5  | 1? | 5  | 8  | 32?|
 |Coin list bot - vlastní | 1  | 7  | 3  | 1  | 1  | 0  | 2  | 15 |
 |Coin list bot - PumpBot | 10 | 0  | 3  | 5  | 1  | 5  | 8  | 32 |
 
 ## Další
-DEX Sniper bot
-DEX MEV bot
+* DEX Sniper bot
+* DEX MEV bot
+* Market making

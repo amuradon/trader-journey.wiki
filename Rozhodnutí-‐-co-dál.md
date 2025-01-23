@@ -155,7 +155,7 @@ V porovnání s Futures trading je to absolutní nesmysl. Má to několik nevýh
 ## Arbitrage
 
 ## Pump Dump
-* (+) Automatizovatelné
+* (-) Nelze plně automatizovat nebo hůře
 * (+) Realizovatelné do 2 týdnů (manuálně pomocí PumpBot)
 * (+) Měsíční ROI cca 60%, může to vydělat $2000
 * (+) Spolehlivé
@@ -166,7 +166,7 @@ V porovnání s Futures trading je to absolutní nesmysl. Má to několik nevýh
 * (+) Efektivní risk management (stop loss, bot + indicators)
 * (-) Škálovat pouze investovanou částkou, margin
 
-Má to jednu obrovskou výhodu oproti trading, díky pump group je tam vždy skok ceny nahoru, tudíž win rate je podstatně větší.
+Má to jednu obrovskou výhodu oproti trading, díky pump group je tam vždy skok ceny nahoru, tudíž win rate je podstatně větší. Ale nevýhoda je, že to nelze plně automatizovat, neboť na těch
 
 ## New coin listing pump
 * (+) Automatizovatelné

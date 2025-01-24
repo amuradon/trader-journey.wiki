@@ -181,7 +181,8 @@ V rámci tohoto uvažuji pouze CEX pump'n'dump, protože DEX je příliš nebezp
 * (+) Efektivní risk management (stop loss, bot + indicators)
 * (-) Škálovat pouze investovanou částkou, margin, omezené likviditou
 
-Má to jednu obrovskou výhodu oproti trading, díky typickému pump po listingu je tam vždy skok ceny nahoru, tudíž win rate je podstatně větší. Prověřil jsem frekvenci coin listing, která je slušná, několik denně - jen na MEXC 9 dnes (24.1.2025), včera 14 https://www.mexc.com/cs-CZ/newlisting
+Má to jednu obrovskou výhodu oproti trading, díky typickému pump po listingu je tam vždy skok ceny nahoru, tudíž win rate je podstatně větší.
+Dnes prakticky už jen jako arbitráž mezi CEX <> DEX, neboť většina coinů už je tradována na DEX před CEX listingem.
 
 ## ~~Vlastní memecoin~~
 (-) Nelze automatizovat

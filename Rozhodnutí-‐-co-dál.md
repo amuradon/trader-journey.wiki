@@ -154,19 +154,20 @@ V porovnání s Futures trading je to absolutní nesmysl. Má to několik nevýh
 
 ## Arbitrage
 
-## Pump Dump
+## ~~Pump Dump~~
 * (+) Automatizovatelné
 * (+) Realizovatelné do 2 týdnů (manuálně pomocí PumpBot)
 * (-) Měsíční ROI malé
-* (-) Nespolehlivé (příliš málo signálů)
+* (-) Nespolehlivé (příliš málo signálů, málo TG a D group)
 * (+) Backtesting možný
 * (-) Forwardtesting vlastní
 * (X) Dostatečné pokrytí tokenů
 * (+) Snadno real-time (AI) analýza a reakce
 * (+) Efektivní risk management (stop loss, bot + indicators)
-* (-) Škálovat pouze investovanou částkou, margin
+* (-) Škálovat pouze investovanou částkou, margin, omezené likviditou
 
 Má to jednu obrovskou výhodu oproti trading, díky pump group je tam vždy skok ceny nahoru, tudíž win rate je podstatně větší. Nicméně po průzkumu Pump group spousta z nich je neaktivních nebo již nesdílejí pump signály. Z cca 20 skupin jich funguje 2-3 a sdílejí 1 signál za 2 měsíce. Je možné, že existují i jiné, které nejsou na PumpBot.
+V rámci tohoto uvažuji pouze CEX pump'n'dump, protože DEX je příliš nebezpečný - token nelze prodat, 100% tax / fee, rug pull
 
 ## New coin listing pump
 * (+) Automatizovatelné
@@ -178,9 +179,9 @@ Má to jednu obrovskou výhodu oproti trading, díky pump group je tam vždy sko
 * (X) Dostatečné pokrytí tokenů
 * (+) Snadno real-time (AI) analýza a reakce
 * (+) Efektivní risk management (stop loss, bot + indicators)
-* (-) Škálovat pouze investovanou částkou, margin
+* (-) Škálovat pouze investovanou částkou, margin, omezené likviditou
 
-Má to jednu obrovskou výhodu oproti trading, díky typickému pump po listingu je tam vždy skok ceny nahoru, tudíž win rate je podstatně větší.
+Má to jednu obrovskou výhodu oproti trading, díky typickému pump po listingu je tam vždy skok ceny nahoru, tudíž win rate je podstatně větší. Prověřil jsem frekvenci coin listing, která je slušná, několik denně - jen na MEXC 9 dnes (24.1.2025), včera 14 https://www.mexc.com/cs-CZ/newlisting
 
 ## ~~Vlastní memecoin~~
 (-) Nelze automatizovat

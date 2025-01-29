@@ -31,14 +31,14 @@ Rozhodl jsem se HODLovat BTC a ISO 20022 tokeny, ale zároveň využívat signá
 
 Problém je tady testování. Backtesting nelze vůbec, forwardtesting při nízkých částkách jedině. Navíc tady narážím na problém s automatizací, ten bot by prakticky musel umět tradovat. Ale pak už se otevírá otázka, proč se Dual Investmentem potom vůbec zabývat. Obsahuje větší riziko, které nejsou snadno řešitelná, např. úplná absence REST API na ByBit, který má největší rates. Například jako risk management mě napadl spot nebo futures bot, který otevírá, zavírá pozice okolo Target Price, ale tam je reálné velké riziko oscilace okolo Target Price, což prakticky vymlátí veškeré výdělky na poplatcích. A i tak hodnota oproti HODL je diskutabilní. Pak je otázka, jestli by nešlo vhodně nakombinovat s Options, ale je spíš Dual Investment hedging k Options, respektive arbitráž.
 
-## DEX Liquidity mining / yield farming
+## ~~DEX Liquidity mining / yield farming~~
 * (+) Automatizovatelné (přelévání tokenů podle pohybu trhu)
-* (-) Nerealizovatelné do 2 týdnů
-* (+) Měsíční ROI cca 60%, může to vydělat $2000
+* (-) Nerealizovatelné do 2 týdnů, těžko automatizovatelné
+* (?) Měsíční ROI cca 60%, může to vydělat $2000, mohou být drahé poplatky za swapy / přesuny
 * (+) Může být spolehlivé
 * (-) Nelze backtesting - nejsou historická data
 * (-) Složitý forwardtesting - implementovat sám
-* (+) Možné implementovat efektivní risk management
+* (?) Možné implementovat efektivní risk management, ale složité
 * (+) Lze real-time reakce
 * (-) Škálovat pouze investovanou částkou
 
@@ -154,20 +154,21 @@ V porovnání s Futures trading je to absolutní nesmysl. Má to několik nevýh
 
 ## Arbitrage
 
-## ~~Pump Dump~~
+## Pump Dump
 * (+) Automatizovatelné
 * (+) Realizovatelné do 2 týdnů (manuálně pomocí PumpBot)
-* (-) Měsíční ROI malé
-* (-) Nespolehlivé (příliš málo signálů, málo TG a D group)
+* (+) Měsíční ROI cca 60%, může to vydělat $2000
+* (+) Spolehlivé
 * (+) Backtesting možný
-* (-) Forwardtesting vlastní
+* (-) Forwardtesting vlastní, ale jednoduchý
 * (X) Dostatečné pokrytí tokenů
 * (+) Snadno real-time (AI) analýza a reakce
 * (+) Efektivní risk management (stop loss, bot + indicators)
-* (-) Škálovat pouze investovanou částkou, margin, omezené likviditou
+* (+) Škálovat investovanou částkou, margin, omezené likviditou, pump real-time monitoring
 
-Má to jednu obrovskou výhodu oproti trading, díky pump group je tam vždy skok ceny nahoru, tudíž win rate je podstatně větší. Nicméně po průzkumu Pump group spousta z nich je neaktivních nebo již nesdílejí pump signály. Z cca 20 skupin jich funguje 2-3 a sdílejí 1 signál za 2 měsíce. Je možné, že existují i jiné, které nejsou na PumpBot.
-V rámci tohoto uvažuji pouze CEX pump'n'dump, protože DEX je příliš nebezpečný - token nelze prodat, 100% tax / fee, rug pull
+Má to jednu obrovskou výhodu oproti trading, díky pump group je tam vždy skok ceny nahoru, tudíž win rate je podstatně větší. Spousty pump group z pump-bot.com už je neaktivních, ale existují jiné, např XT a Poloniex. Sice pumpy jsou třeba cca 3 týdně, ale dají se tam udělat dost dobré profity. Zároveň implementace takového bota je celkem triviální. Díky botu se dají rizika výrazně zredukovat.
+V rámci tohoto uvažuji pouze CEX pump'n'dump, protože DEX je příliš nebezpečný - token nelze prodat, 100% tax / fee, rug pull.
+Boty z pump-bot.com kupovat nebudu. Je to triviální implementace za tu cenu. Navíc vlastní bot si můžu vylepšovat, jak chci.
 
 ## New coin listing pump
 * (+) Automatizovatelné
@@ -175,14 +176,15 @@ V rámci tohoto uvažuji pouze CEX pump'n'dump, protože DEX je příliš nebezp
 * (+) Měsíční ROI cca 60%, může to vydělat $2000
 * (+) Spolehlivé
 * (+) Backtesting možný
-* (-) Forwardtesting vlastní
+* (-) Forwardtesting vlastní, ale jednoduchý
 * (X) Dostatečné pokrytí tokenů
 * (+) Snadno real-time (AI) analýza a reakce
 * (+) Efektivní risk management (stop loss, bot + indicators)
-* (-) Škálovat pouze investovanou částkou, margin, omezené likviditou
+* (+) Škálovat investovanou částkou, margin, omezené likviditou, pokrytí exchanges
 
-Má to jednu obrovskou výhodu oproti trading, díky typickému pump po listingu je tam vždy skok ceny nahoru, tudíž win rate je podstatně větší.
-Dnes prakticky už jen jako arbitráž mezi CEX <> DEX, neboť většina coinů už je tradována na DEX před CEX listingem.
+Má to jednu obrovskou výhodu oproti trading, díky typickému pump po listingu je tam vždy skok ceny nahoru, tudíž win rate je podstatně větší. Díky botu se dají rizika výrazně zredukovat.
+V rámci tohoto uvažuji pouze CEX, protože DEX je příliš nebezpečný - token nelze prodat, 100% tax / fee, rug pull.
+Boty z pump-bot.com kupovat nebudu. Je to triviální implementace za tu cenu. Navíc vlastní bot si můžu vylepšovat, jak chci.
 
 ## ~~Vlastní memecoin~~
 (-) Nelze automatizovat
@@ -217,17 +219,19 @@ Působí to jako taková geekovina, hračičkování. Láká mě to, ale pragmat
 |Futures trading - manual| 0  | 0  | 7  | 8  | 2  | 4  | 2  | 23 |
 |Options trading - bot   | 7  | 1  | 9? | 1  | 5  | 4? | 5  | 32?|
 |Options trading - manual| 0  | 0  | 7? | 5  | 6  | 4? | 5  | 27?|
-|CEX liquid min  - bot HB| 1  | 1  | 2  | 1  | 7  | 1  | 8  | 21 |
-|DEX liquid min  - bot   | 1  | 10?| 6? | 1  | 7  | 6  | 7  | 38?|
-|DEX liquid min  - manual| 0  | 0  | 4  | 6  | 7  | 10 | 7  | 34 |
+|CEX liquid min  - bot HB| 1  | 1  | 5  | 1  | 7  | 4  | 8  | 24 |
+|DEX liquid min  - bot   | 1  | 10 | 10 | 1  | 7  | 6  | 7  | 42 |
+|DEX liquid min  - manual| 0  | 0  | 7  | 8  | 10 | 10 | 10 | 45 |
 |Arbitrage       - bot   | 1  | 1  | 3  | 1  | 5  | 1  | 5  | 17 |
 |Arbitrage       - manual| 0  | 0  | 2  | 10 | 10 | 10 | 10 | 42 |
-|Pump bot - vlastní      | 1  | 7  | 10 | 1  | 1? | 10 | 2  | 32?|
-|Pump bot - PumpBot      | 10 | 0  | 3  | 5  | 10 | 5  | 8  | 41 |
-|Coin list bot - vlastní | 1  | 7  | 3  | 1  | 1  | 0  | 2  | 15 |
+|Pump bot - vlastní      | 1  | 5  | 4  | 1  | 1  | 2  | 2  | 14 |
+|Pump bot - PumpBot      | 10 | 0  | 3  | 5  | 1  | 5  | 8  | 32 |
+|Coin list bot - vlastní | 1  | 5  | 4  | 1  | 1  | 2  | 2  | 14 |
 |Coin list bot - PumpBot | 10 | 0  | 3  | 5  | 1  | 5  | 8  | 32 |
 |Market making - bot HB  | 1  | 1  | 2  | 1  | 7  | 4  | 2  | 18 |
 
 ## Další
 * DEX Sniper bot
+* SOL meme sniper bot
 * DEX MEV bot
+* Vlastní scalping bot monitorující mini-pumpy

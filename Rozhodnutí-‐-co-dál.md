@@ -48,13 +48,15 @@ Myslel jsem si, že impermanent loss je větší vliv. Hodil jsem si to do kalku
 ## CEX Liquidity mining (Hummingbot miner)
 * (+) Automatizované (Hummingbot miner) / automatizovatelné
 * (+) Realizovatelné do 2 týdnů (Hummingbot miner)
-* (+) Měsíční ROI cca 60%, může to vydělat $2000
+* (?) Měsíční ROI cca 60%, může to vydělat $2000, omezené dostupnými týdenními prostředky
 * (+) Spolehlivé
 * (X) Nelze backtesting - nejsou historická data
 * (X) Složitý forwardtesting - implementovat sám
 * (+) Možné implementovat efektivní risk management
 * (+) Lze real-time reakce
-* (-) Škálovat pouze investovanou částkou
+* (-) Velmi málo škálovatelné - pouze investovanou částkou, omezené dostupnými týdenními prostředky
+
+Výnosy jsou velmi omezené
 
 ## Options trading (straddle)
 * (-) Sice automatizovatelné, ale potřeba implementovat sám a předvídat trh

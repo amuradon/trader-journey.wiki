@@ -234,4 +234,4 @@ Působí to jako taková geekovina, hračičkování. Láká mě to, ale pragmat
 * DEX Sniper bot
 * SOL meme sniper bot
 * DEX MEV bot
-* Vlastní scalping bot monitorující mini-pumpy
+* Vlastní scalping bot monitorující mini-pumpy (order book - walls)

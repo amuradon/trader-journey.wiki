@@ -217,23 +217,27 @@ Působí to jako taková geekovina, hračičkování. Láká mě to, ale pragmat
 
 |Cesta                   |Cena|Impl|Nauč|Prvz|Výns|Rizk|Škál|Celk|
 |------------------------|----|----|----|----|----|----|----|----|
-|Futures trading - bot   | 1  | 1  | 9  | 1  | 1  | 4  | 0  | 17 |
-|Futures trading - manual| 0  | 0  | 7  | 8  | 2  | 4  | 2  | 23 |
-|Options trading - bot   | 7  | 1  | 9? | 1  | 5  | 4? | 5  | 32?|
-|Options trading - manual| 0  | 0  | 7? | 5  | 6  | 4? | 5  | 27?|
-|CEX liquid min  - bot HB| 1  | 1  | 5  | 1  | 7  | 4  | 8  | 24 |
+|Futures trading - bot   | 1  | 5  | 9  | 0  | 1  | 4  | 0  | 20 |
+|Futures trading - manual| 0  | 3  | 7  | 7  | 2  | 6  | 2  | 27 |
+|Options trading - bot   | 7  | 5  | 9  | 0  | 5  | 4  | 5  | 35 |
+|Options trading - manual| 0  | 3  | 7  | 5  | 6  | 6  | 5  | 32 |
+|CEX liquid min  - bot HB| 1  | 2  | 5  | 0  | 7  | 4  | 8  | 27 |
 |DEX liquid min  - bot   | 1  | 10 | 10 | 1  | 7  | 6  | 7  | 42 |
-|DEX liquid min  - manual| 0  | 0  | 7  | 8  | 10 | 10 | 10 | 45 |
-|Arbitrage       - bot   | 1  | 3  | 4  | 1  | 5  | 1  | 5  | 20 |
-|Arbitrage       - manual| 0  | 0  | 2  | 10 | 10 | 10 | 10 | 42 |
-|Pump bot - vlastní      | 1  | 3  | 4  | 1  | 1  | 2  | 2  | 14 |
-|Pump bot - PumpBot      | 10 | 0  | 3  | 5  | 1  | 5  | 8  | 32 |
-|Coin list bot - vlastní | 1  | 5  | 4  | 1  | 3  | 4  | 2  | 20 |
-|Coin list bot - PumpBot | 10 | 0  | 3  | 5  | 1  | 5  | 8  | 32 |
-|Market making - bot HB  | 1  | 1  | 2  | 1  | 7  | 4  | 2  | 18 |
+|DEX liquid min  - manual| 0  | 5  | 7  | 10 | 10 | 10 | 10 | 52 |
+|Arbitrage       - bot   | 1  | 3  | 4  | 1  | 5  | 3  | 5  | 23 |
+|Arbitrage       - manual| 0  | 1  | 2  | 10 | 10 | 10 | 10 | 43 |
+|Pump bot        - bot   | 1  | 3  | 4  | 0  | 1  | 2  | 2  | 13 |
+|Coin list bot   - bot   | 1  | 5  | 4  | 1  | 3  | 4  | 2  | 20 |
+|Market making - bot HB  | 1  | 1  | 5  | 0  | 8  | 4  | 4  | 21 |
+|Sniping          - bot  | 1? | 1  | 3  | 2? | 1? | 10?| 3  | 21 |
+
+* Implementace zahrnuje nástroj i strategii
+* Naučení zahrnuje nástroje, doménu, strategii
+* Provoz 0 plně automatizované, 10 zcela manuální vyžadující 8 hodin denně
+* Škálovatelnost - víc prostředků, leverage, více burz, více tokenů, likvidita, více možností
 
 ## Další
 * DEX Sniper bot
 * SOL meme sniper bot
-* DEX MEV bot
+* DEX MEV bot - MEV protection
 * Vlastní scalping bot monitorující mini-pumpy (order book - walls)

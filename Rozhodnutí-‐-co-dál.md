@@ -155,8 +155,8 @@ V porovnání s Futures trading je to absolutní nesmysl. Má to několik nevýh
 ## Arbitrage
 
 ## Pump Dump
-* (+) Automatizovatelné
-* (+) Realizovatelné do 2 týdnů (manuálně pomocí PumpBot)
+* (+) Automatizovatelné, vlastní
+* (+) Realizovatelné do 2 týdnů
 * (+) Měsíční ROI cca 60%, může to vydělat $2000
 * (+) Spolehlivé
 * (+) Backtesting možný
@@ -166,13 +166,13 @@ V porovnání s Futures trading je to absolutní nesmysl. Má to několik nevýh
 * (+) Efektivní risk management (stop loss, bot + indicators)
 * (+) Škálovat investovanou částkou, margin, omezené likviditou, pump real-time monitoring
 
-Má to jednu obrovskou výhodu oproti trading, díky pump group je tam vždy skok ceny nahoru, tudíž win rate je podstatně větší. Spousty pump group z pump-bot.com už je neaktivních, ale existují jiné, např XT a Poloniex. Sice pumpy jsou třeba cca 3 týdně, ale dají se tam udělat dost dobré profity. Zároveň implementace takového bota je celkem triviální. Díky botu se dají rizika výrazně zredukovat.
+Má to jednu obrovskou výhodu oproti trading, díky pump group je tam vždy skok ceny nahoru, tudíž win rate je podstatně větší. Spousty pump group z pump-bot.com už je neaktivních, ale existují jiné, např. na XT a Poloniex. Sice pumpy jsou třeba cca 3 týdně, ale dají se tam udělat dost dobré profity. Zároveň implementace takového bota je celkem triviální. Díky botu se dají rizika výrazně zredukovat.
 V rámci tohoto uvažuji pouze CEX pump'n'dump, protože DEX je příliš nebezpečný - token nelze prodat, 100% tax / fee, rug pull.
 Boty z pump-bot.com kupovat nebudu. Je to triviální implementace za tu cenu. Navíc vlastní bot si můžu vylepšovat, jak chci.
 
 ## New coin listing pump
-* (+) Automatizovatelné
-* (+) Realizovatelné do 2 týdnů (manuálně pomocí PumpBot)
+* (+) Automatizovatelné, vlastní
+* (+) Realizovatelné do 2 týdnů
 * (+) Měsíční ROI cca 60%, může to vydělat $2000
 * (+) Spolehlivé
 * (+) Backtesting možný
@@ -222,11 +222,11 @@ Působí to jako taková geekovina, hračičkování. Láká mě to, ale pragmat
 |CEX liquid min  - bot HB| 1  | 1  | 5  | 1  | 7  | 4  | 8  | 24 |
 |DEX liquid min  - bot   | 1  | 10 | 10 | 1  | 7  | 6  | 7  | 42 |
 |DEX liquid min  - manual| 0  | 0  | 7  | 8  | 10 | 10 | 10 | 45 |
-|Arbitrage       - bot   | 1  | 1  | 3  | 1  | 5  | 1  | 5  | 17 |
+|Arbitrage       - bot   | 1  | 3  | 4  | 1  | 5  | 1  | 5  | 20 |
 |Arbitrage       - manual| 0  | 0  | 2  | 10 | 10 | 10 | 10 | 42 |
-|Pump bot - vlastní      | 1  | 5  | 4  | 1  | 1  | 2  | 2  | 14 |
+|Pump bot - vlastní      | 1  | 3  | 4  | 1  | 1  | 2  | 2  | 14 |
 |Pump bot - PumpBot      | 10 | 0  | 3  | 5  | 1  | 5  | 8  | 32 |
-|Coin list bot - vlastní | 1  | 5  | 4  | 1  | 1  | 2  | 2  | 14 |
+|Coin list bot - vlastní | 1  | 5  | 4  | 1  | 3  | 4  | 2  | 20 |
 |Coin list bot - PumpBot | 10 | 0  | 3  | 5  | 1  | 5  | 8  | 32 |
 |Market making - bot HB  | 1  | 1  | 2  | 1  | 7  | 4  | 2  | 18 |
 

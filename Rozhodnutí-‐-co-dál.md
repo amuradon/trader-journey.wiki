@@ -232,7 +232,7 @@ Působí to jako taková geekovina, hračičkování. Láká mě to, ale pragmat
 |Arbitrage       - vl.bot| 1  | 7  | 2  | 0  | 5  | 3  | 5  | 23 |
 |Arbitrage       - manual| 0  | 1  | 2  | 10 | 10 | 10 | 10 | 43 |
 |Pump bot        - vl.bot| 1  | 3  | 1  | 0  | 1  | 2  | 2  | 10 |
-|Coin list bot   - vl.bot| 1  | 4  | 1  | 0  | 3  | 4  | 2  | 15 |
+|Coin list bot   - vl.bot| 1  | 4  | 1  | 0  | 5  | 4  | 7  | 22 |
 |Market making   - bot?  | 1  | 1? | 8  | 0  | 6  | 4  | 4  | 26?|
 |Sniping         - bot?  | 1? | 1  | 3  | 2? | 1? | 10?| 3  | 21?|
 

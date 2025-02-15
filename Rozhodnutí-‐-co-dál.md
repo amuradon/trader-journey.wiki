@@ -173,7 +173,7 @@ Implementace: monitoring příležitostí, buy a sell orders, výběr a vklad, D
 Má to jednu obrovskou výhodu oproti trading, díky pump group je tam vždy skok ceny nahoru, tudíž win rate je podstatně větší. Spousty pump group z pump-bot.com už je neaktivních, ale existují jiné, např. na XT a Poloniex. Sice pumpy jsou třeba cca 3 týdně, ale dají se tam udělat dost dobré profity. Zároveň implementace takového bota je celkem triviální. Díky botu se dají rizika výrazně zredukovat.
 V rámci tohoto uvažuji pouze CEX pump'n'dump, protože DEX je příliš nebezpečný - token nelze prodat, 100% tax / fee, rug pull.
 Boty z pump-bot.com kupovat nebudu. Je to triviální implementace za tu cenu. Navíc vlastní bot si můžu vylepšovat, jak chci.
-Implementace: manuální režim - hlidani zacatku, posilani buy a sell limit order, slippage, stop loss, take profit, potom pokročilé - pump detekce, automatické zjišťování pumps z Telegramu a časování bota
+Implementace: manuální režim - hlidani zacatku, posilani buy a sell limit order, slippage, stop loss, take profit, potom pokročilé - pump detekce, automatické zjišťování pumps z Telegramu a časování bota, sbírat data z každého pumpu, backtesting
 
 ## New coin listing pump
 * (+) Automatizovatelné, vlastní
@@ -190,7 +190,7 @@ Implementace: manuální režim - hlidani zacatku, posilani buy a sell limit ord
 Má to jednu obrovskou výhodu oproti trading, díky typickému pump po listingu je tam vždy skok ceny nahoru, tudíž win rate je podstatně větší. Díky botu se dají rizika výrazně zredukovat.
 V rámci tohoto uvažuji pouze CEX, protože DEX je příliš nebezpečný - token nelze prodat, 100% tax / fee, rug pull.
 Boty z pump-bot.com kupovat nebudu. Je to triviální implementace za tu cenu. Navíc vlastní bot si můžu vylepšovat, jak chci.
-Implementace: manuální režim - hlidani zacatku, posilani buy a sell limit order, slippage, stop loss, take profit, potom pokročilé - automatické zjišťování nových listing a časování bota, analýza z CMC a CoinGecko, případně blockchainu, nákup předem na DEX pokud existuje
+Implementace: manuální režim - hlidani zacatku, posilani buy a sell limit order, slippage, stop loss, take profit, potom pokročilé - automatické zjišťování nových listing a časování bota, analýza z CMC a CoinGecko, případně blockchainu, nákup předem na DEX pokud existuje, sbírat data z každého listing, backtesting
 
 ## ~~Vlastní memecoin~~
 (-) Nelze automatizovat

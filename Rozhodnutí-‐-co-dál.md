@@ -221,19 +221,20 @@ Působí to jako taková geekovina, hračičkování. Láká mě to, ale pragmat
 
 |Cesta                   |Cena|Impl|Nauč|Prvz|Výns|Rizk|Škál|Celk|
 |------------------------|----|----|----|----|----|----|----|----|
-|Futures trading - bot   | 5  | 5  | 10 | 0  | 1  | 4  | 0  | 25 |
-|Futures trading - manual| 0  | 2  | 10 | 7  | 2  | 6  | 2  | 30 |
-|Options trading - bot   | 7  | 7  | 9  | 0  | 5  | 4  | 5  | 35 |
-|Options trading - manual| 0  | 2  | 7  | 5  | 6  | 6  | 5  | 32 |
-|CEX liquid min  - bot   | 1  | 5  | 2  | 0  | 8  | 2  | 10 | 28 |
-|DEX liquid min  - bot   | 1  | 10 | 10 | 1  | 5  | 6  | 7  | 42 |
-|DEX liquid min  - manual| 0  | 5  | 8  | 10 | 10 | 10 | 10 | 52 |
-|Arbitrage       - bot   | 1  | 3  | 2  | 0  | 5  | 3  | 5  | 19 |
+|Futures trading - bot   | 5  | 3  | 10 | 0  | 1  | 4  | 0  | 23 |
+|Futures trading - vl.bot| 1  | 10 | 10 | 0  | 1  | 4  | 0  | 26 |
+|Futures trading - manual| 0  | 2  | 8  | 7  | 2  | 6  | 2  | 27 |
+|Options trading - vl.bot| 1  | 3  | 5  | 0  | 4  | 4  | 5  | 23 |
+|Options trading - manual| 0  | 2  | 5  | 5  | 4  | 6  | 5  | 27 |
+|CEX liquid min  - vl.bot| 1  | 5  | 2  | 0  | 8  | 4  | 10 | 30 |
+|DEX liquid min  - vl.bot| 1  | 10 | 10 | 0  | 5  | 6  | 7  | 39 |
+|DEX liquid min  - manual| 0  | 5  | 8  | 10 | 10 | 10 | 10 | 53 |
+|Arbitrage       - vl.bot| 1  | 7  | 2  | 0  | 5  | 3  | 5  | 23 |
 |Arbitrage       - manual| 0  | 1  | 2  | 10 | 10 | 10 | 10 | 43 |
-|Pump bot        - bot   | 1  | 3  | 2  | 0  | 1  | 2  | 2  | 11 |
-|Coin list bot   - bot   | 1  | 5  | 2  | 0  | 3  | 4  | 2  | 17 |
-|Market making   - bot   | 1  | 1  | 8  | 0  | 6  | 4  | 4  | 26 |
-|Sniping         - bot   | 1? | 1  | 3  | 2? | 1? | 10?| 3  | 21 |
+|Pump bot        - vl.bot| 1  | 3  | 1  | 0  | 1  | 2  | 2  | 10 |
+|Coin list bot   - vl.bot| 1  | 4  | 1  | 0  | 3  | 4  | 2  | 15 |
+|Market making   - bot?  | 1  | 1? | 8  | 0  | 6  | 4  | 4  | 26?|
+|Sniping         - bot?  | 1? | 1  | 3  | 2? | 1? | 10?| 3  | 21?|
 
 * Implementace zahrnuje nástroj i strategii. Pokud se jedná o bota, většinou je myšlen vlastní, pokud není uvedeno jinak níže
 ** Hummingbot nepřichází v úvahu, je to sračka, jako spousta dalších.

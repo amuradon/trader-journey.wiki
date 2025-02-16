@@ -6,12 +6,12 @@
 ### Xt Pumps Legend
 * t.me/DefiUniverse
 * CEX - XT
-* Kopírován Xt Pump Rise t.me/LbankPumpRise
+* Kopírován **Xt Pump Rise** t.me/LbankPumpRise
 
 ### Mexc Crypto Signals Pumps Trading Kucoin
 * t.me/Mexc_Signals_Pumps_Trading
 * CEX - MEXC
-* Kopírován Kucoin Crypto Pumps Trading t.me/kucoin_crypto_pumps_trading
+* Kopírován **Kucoin Crypto Pumps Trading** t.me/kucoin_crypto_pumps_trading
 * Mrtvý? Poslední zpráva 31. ledna
 
 ### Kaito Kid Calls
@@ -27,4 +27,4 @@
 ### Crypto Pump Club
 * t.me/cryptoclubpump
 * DEX - Raydium
-* Kopírován Mexc Signals Coinbase Pumps t.me/Mexc_Signals_Coinbase_Pumps
+* Kopírován **Mexc Signals Coinbase Pumps** t.me/Mexc_Signals_Coinbase_Pumps

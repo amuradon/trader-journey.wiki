@@ -1,3 +1,7 @@
+Požadavky
+* Dostatečný volume, likvidita
+* Lze identifikovat pumpovaný token aspoň pár vteřin předem
+
 ### FL Crypto Pumps
 * t.me/F_crypto_pumps_l
 * CEX - Poloniex

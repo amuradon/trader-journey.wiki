@@ -168,12 +168,14 @@ Implementace: monitoring příležitostí, buy a sell orders, výběr a vklad, D
 * (X) Dostatečné pokrytí tokenů
 * (+) Snadno real-time (AI) analýza a reakce
 * (+) Efektivní risk management (stop loss, bot + indicators)
-* (+) Škálovat investovanou částkou, margin, omezené likviditou, pump real-time monitoring
+* (-) Škálovat omezená likviditou, pump real-time monitoring
 
 Má to jednu obrovskou výhodu oproti trading, díky pump group je tam vždy skok ceny nahoru, tudíž win rate je podstatně větší. Spousty pump group z pump-bot.com už je neaktivních, ale existují jiné, např. na XT a Poloniex. Sice pumpy jsou třeba cca 3 týdně, ale dají se tam udělat dost dobré profity. Zároveň implementace takového bota je celkem triviální. Díky botu se dají rizika výrazně zredukovat.
 V rámci tohoto uvažuji pouze CEX pump'n'dump, protože DEX je příliš nebezpečný - token nelze prodat, 100% tax / fee, rug pull.
 Boty z pump-bot.com kupovat nebudu. Je to triviální implementace za tu cenu. Navíc vlastní bot si můžu vylepšovat, jak chci.
-Implementace: manuální režim - hlidani zacatku, posilani buy a sell limit order, slippage, stop loss, take profit, potom pokročilé - pump detekce, automatické zjišťování pumps z Telegramu a časování bota, sbírat data z každého pumpu, backtesting
+**Implementace:** manuální režim - hlidani zacatku, posilani buy a sell limit order, slippage, stop loss, take profit, potom pokročilé - pump detekce, automatické zjišťování pumps z Telegramu a časování bota, sbírat data z každého pumpu, backtesting
+**Rizika:** neznám pump dopředu, nestihnu pump nebo nelze být včas, pump groupy přestanou být aktivní, nákup na vrcholu, jsem v dump skupině, nízká likvidita
+**Škálovatelnost:** tokeny s nízkou likviditou, málo CEX pump group
 
 ## New coin listing pump
 * (+) Automatizovatelné, vlastní
@@ -185,12 +187,14 @@ Implementace: manuální režim - hlidani zacatku, posilani buy a sell limit ord
 * (X) Dostatečné pokrytí tokenů
 * (+) Snadno real-time (AI) analýza a reakce
 * (+) Efektivní risk management (stop loss, bot + indicators)
-* (+) Škálovat investovanou částkou, margin, omezené likviditou, pokrytí exchanges
+* (?) Škálovat omezené likviditou, ale hodně příležitostí za den
 
 Má to jednu obrovskou výhodu oproti trading, díky typickému pump po listingu je tam vždy skok ceny nahoru, tudíž win rate je podstatně větší. Díky botu se dají rizika výrazně zredukovat.
 V rámci tohoto uvažuji pouze CEX, protože DEX je příliš nebezpečný - token nelze prodat, 100% tax / fee, rug pull.
 Boty z pump-bot.com kupovat nebudu. Je to triviální implementace za tu cenu. Navíc vlastní bot si můžu vylepšovat, jak chci.
-Implementace: manuální režim - hlidani zacatku, posilani buy a sell limit order, slippage, stop loss, take profit, potom pokročilé - automatické zjišťování nových listing a časování bota, analýza z CMC a CoinGecko, případně blockchainu, nákup předem na DEX pokud existuje, sbírat data z každého listing, backtesting
+**Implementace:** manuální režim - hlidani zacatku, posilani buy a sell limit order, slippage, stop loss, take profit, potom pokročilé - automatické zjišťování nových listing a časování bota, analýza z CMC a CoinGecko, případně blockchainu, nákup předem na DEX pokud existuje, sbírat data z každého listing, backtesting
+**Rizika:** znám pump dopředu, dá se implementovat efektivní risk management, dostatečná likvidita
+**Škálovatelnost:** dostatečná likvidita, spousty příležitostí za den
 
 ## ~~Vlastní memecoin~~
 (-) Nelze automatizovat
@@ -231,8 +235,8 @@ Působí to jako taková geekovina, hračičkování. Láká mě to, ale pragmat
 |DEX liquid min  - manual| 0  | 5  | 8  | 10 | 10 | 10 | 10 | 53 |
 |Arbitrage       - vl.bot| 1  | 7  | 2  | 0  | 5  | 3  | 5  | 23 |
 |Arbitrage       - manual| 0  | 1  | 2  | 10 | 10 | 10 | 10 | 43 |
-|Pump bot        - vl.bot| 1  | 3  | 1  | 0  | 1  | 2  | 2  | 10 |
-|Coin list bot   - vl.bot| 1  | 4  | 1  | 0  | 5  | 4  | 7  | 22 |
+|Pump bot        - vl.bot| 1  | 3  | 1  | 0  | 1  | 8  | 8  | 22 |
+|Coin list bot   - vl.bot| 1  | 4  | 1  | 0  | 5  | 2  | 5  | 18 |
 |Market making   - bot?  | 1  | 1? | 8  | 0  | 6  | 4  | 4  | 26?|
 |Sniping         - bot?  | 1? | 1  | 3  | 2? | 1? | 10?| 3  | 21?|
 

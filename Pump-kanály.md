@@ -21,6 +21,17 @@ Prakticky všechny pump groupy jsou podvod. Resp. free groupy existují jen prot
 * Kopírován **Kucoin Crypto Pumps Trading** t.me/kucoin_crypto_pumps_trading
 * Mrtvý? Poslední zpráva 31. ledna
 
+### Crypto Pumps Signals
+* t.me/Crypto_Pump_Exclusives
+* CEX - Latoken
+* Kopírován **Crypto Pumps Drunk** t.me/crypto_pumps_events_signals
+* Slušný, vypadá, že by měl jít chytit pomocí pump detektoru
+
+### Crypto Pump Signal
+* t.me/Crypto_Pumps_Prestige
+* CEX - Latoken
+* Slušný, vypadá, že by měl jít chytit pomocí pump detektoru
+
 ### Kaito Kid Calls
 * t.me/kaitokidcallsol
 * DEX - Solana
@@ -40,3 +51,4 @@ Prakticky všechny pump groupy jsou podvod. Resp. free groupy existují jen prot
 * t.me/memetakeovers
 * DEX - Raydium
 * Mažou neúspěšné pump zprávy?
+

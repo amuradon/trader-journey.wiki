@@ -45,14 +45,14 @@ Problém je tady testování. Backtesting nelze vůbec, forwardtesting při níz
 Dost podobné DI. Problém je tady testování a impermanent loss. Backtesting nelze vůbec, forwardtesting při nízkých částkách jedině. Navíc tady narážím na problém s automatizací, ten bot by prakticky musel umět tradovat. Ale pak už se otevírá otázka, proč se tím potom vůbec zabývat. Obsahuje větší riziko, které nejsou snadno řešitelná a všechno bych si asi musel naprogramovat sám.
 Myslel jsem si, že impermanent loss je větší vliv. Hodil jsem si to do kalkulátoru a při pohybu token A 50% a token B -50% je impermanent loss 13,4%, což je částka, kterou u vysokých APY cca 1000% mám vydělanou za 5 dní a ne často se stane, že to tolik uletí, i když u malých tokenů je to možné. Určitě by bylo vhodnější mít bota, který hlídá pohyby a tokeny vyndá při nějaké threshold. V pokročilejší fázi předvídat trh. Plus ještě se dá implementovat volatility hedging ve formě options, pokud aspoň jeden z tokenů má někde options (BTC, ETH, SOL, BNB, XRP, TON, NEAR...). Další riziko jsou poměrně vysoké poplatky za swapy a ještě poplatky za transakce samotné (obzvlášť ETH, při přesunu 50 USDT mě transakce stála USDT, na BNB 1 USDT !)
 
-## CEX Liquidity mining (Hummingbot miner)
+## ~~CEX Liquidity mining (Hummingbot miner)~~
 * (+) Automatizované (Hummingbot miner) / automatizovatelné
 * (+) Realizovatelné do 2 týdnů (Hummingbot miner)
 * (?) Měsíční ROI cca 60%, může to vydělat $2000, omezené dostupnými týdenními prostředky
 * (+) Spolehlivé
 * (X) Nelze backtesting - nejsou historická data
 * (X) Složitý forwardtesting - implementovat sám
-* (+) Možné implementovat efektivní risk management
+* (-) Složité implementovat efektivní risk management
 * (+) Lze real-time reakce
 * (-) Velmi málo škálovatelné - pouze investovanou částkou, omezené dostupnými týdenními prostředky
 

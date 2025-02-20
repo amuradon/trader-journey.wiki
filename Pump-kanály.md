@@ -53,6 +53,11 @@ Prakticky všechny pump groupy jsou podvod. Resp. free groupy existují jen prot
 * CEX - Latoken
 * Nedostatečný volume ~$50 !
 
+### ~~Vip Pump Binance Kucoin Free~~
+* t.me/ultimatepumps
+* CEX a DEX - XT a Raydium
+* Nedostatečný volume ~$50 !
+
 ### ~~Poloniex Pump Pumps~~
 * t.me/poloniex_pump_pumps
 * CEX - Binance
@@ -61,23 +66,49 @@ Prakticky všechny pump groupy jsou podvod. Resp. free groupy existují jen prot
 
 ## DEX
 
-### Kaito Kid Calls
+### ~~Kaito Kid Calls~~
 * t.me/kaitokidcallsol
 * DEX - Solana
 * Mažou neúspěšné pump zprávy
+* Když pump "vyjde", tak úplně náhodou
+* Částečně se překrývá se Snowball Calls
 
-### Snowball Calls
+### ~~Snowball Calls~~
 * t.me/Snowballcall
 * DEX - Solana
 * Mažou neúspěšné pump zprávy. Navíc jejich pump zpráva je, když už pump probíhá nebo je skoro po něm. Při nejlepším v polovině.
+* Když pump "vyjde", tak úplně náhodou
+* Částečně se překrývá se Kaito Kid Calls
+
+### ~~Phoenix Gem Calls~~
+* t.me/phoenixgemcallsol
+* DEX - Solana
+* Mažou neúspěšné pump zprávy. Navíc jejich pump zpráva je, když už pump probíhá nebo je skoro po něm. Při nejlepším v polovině.
+* Když pump "vyjde", tak úplně náhodou
+* Částečně se překrývá se Kaito Kid Calls a Snowball Calls
 
 ### Crypto Pump Club
 * t.me/cryptoclubpump
 * DEX - Raydium
 * Kopírován **Mexc Signals Coinbase Pumps** t.me/Mexc_Signals_Coinbase_Pumps
 
-### Chad's Meme Alliance: 100x
+### ~~Chad's Meme Alliance: 100x~~
 * t.me/memetakeovers
 * DEX - Raydium
-* Mažou neúspěšné pump zprávy?
+* Mažou neúspěšné pump zprávy, ale i ohlášení pumpu
 
+### ~~Whale pump official~~
+* t.me/mexcpumpcoins
+* DEX - Raydium
+* Úplný nesmysl. Reportují pumpy, které se nikdy nestaly
+
+### Super Mario Pumps
+* t.me/superbrocalls
+* DEX - Raydium
+* Kopírován **SOL Trench Legends** t.me/solanatrenchesss
+* Mažou některé pumpy - nevím proč, zdál se nebýt špatný (FINN)
+
+### Crypto Pump Club
+* t.me/cryptoclubpump
+* DEX - Raydium
+* Kopírován **Mexc Signals Coinbase Pumps** t.me/Mexc_Signals_Coinbase_Pumps

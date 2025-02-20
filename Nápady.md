@@ -1,7 +1,8 @@
 * New listing - vyzkoušet primitivní polomanuální nástroj typu PumpBot
 * New futures listing má podobný průběh, ne-li lepší než spot. Zároveň se tam dá použít leverage a short
 * CEX liquidity mining
-** existuje někde futures, že bych to mohl hedgovat?
+** ~~existuje někde futures, že bych to mohl hedgovat?~~
+*** Např. pro VERSE nikde neexistují
 ** Bitcoin ukazuje směr s předstihem?
 * Dual investment - hedging s futures nebo options
 * SOL pumping - najít adresy, které sledovat

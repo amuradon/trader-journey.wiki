@@ -108,7 +108,3 @@ Prakticky všechny pump groupy jsou podvod. Resp. free groupy existují jen prot
 * Kopírován **SOL Trench Legends** t.me/solanatrenchesss
 * Mažou některé pumpy - nevím proč, zdál se nebýt špatný (FINN)
 
-### Crypto Pump Club
-* t.me/cryptoclubpump
-* DEX - Raydium
-* Kopírován **Mexc Signals Coinbase Pumps** t.me/Mexc_Signals_Coinbase_Pumps

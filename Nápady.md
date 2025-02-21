@@ -5,7 +5,7 @@
   * ~~Bitcoin ukazuje směr s předstihem?~~ - Prakticky vůbec
 * Dual investment - hedging s futures nebo options
 * SOL pumping - najít adresy, které sledovat
-* Futures cross-exchange arbitrage
-  * Rozdíl mezi futures mezi burzami může udávat směr?
+* ~~Futures cross-exchange arbitrage~~
+  * ~~Rozdíl mezi futures mezi burzami může udávat směr?~~ - nefunguje
 * Chytat dopad ekonomických zpráv
   * Např. úrokové sazby způsobí volatilitu -> chytit pomocí Options straddle

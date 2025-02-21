@@ -7,3 +7,5 @@
 * SOL pumping - najít adresy, které sledovat
 * Futures cross-exchange arbitrage
   * Rozdíl mezi futures mezi burzami může udávat směr?
+* Chytat dopad ekonomických zpráv
+  * Např. úrokové sazby způsobí volatilitu -> chytit pomocí Options straddle

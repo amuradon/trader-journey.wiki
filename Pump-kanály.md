@@ -24,6 +24,7 @@ Nakonec ten admin je určitě nějaký blbej čmoud nebo černoch. Kvalita je te
 * t.me/Crypto_Insiders_Club
 * CEX - MEXC, Poloniex, XT, Latoken, Raydium (?)
 * Na MEXC slušný volume
+* DEX Raydium kopíruje Crypto Pump Club - nedostatečný volume
 
 ### FL Crypto Pumps
 * t.me/F_crypto_pumps_l
@@ -88,10 +89,11 @@ Nakonec ten admin je určitě nějaký blbej čmoud nebo černoch. Kvalita je te
 * Když pump "vyjde", tak úplně náhodou
 * Částečně se překrývá se Kaito Kid Calls a Snowball Calls
 
-### Crypto Pump Club
+### ~~Crypto Pump Club~~
 * t.me/cryptoclubpump
 * DEX - Raydium
 * Kopírován **Mexc Signals Coinbase Pumps** t.me/Mexc_Signals_Coinbase_Pumps
+* Nedostatečný volume
 
 ### ~~Chad's Meme Alliance: 100x~~
 * t.me/memetakeovers

@@ -118,3 +118,9 @@ Nakonec ten admin je určitě nějaký blbej čmoud nebo černoch. Kvalita je te
 * DEX - Raydium
 * Mažou některé zprávy, adresy pumpovaných tokenů, aby se nedal ten podvod dohledat
 * Nedostatečný volume
+
+### ~~SOLambo | Solana Whale Pumps~~
+* t.me/+RAow-4J-d_QwM2M6
+* DEX - Raydium
+* Mažou některé zprávy, adresy pumpovaných tokenů, aby se nedal ten podvod dohledat
+* Nedostatečný volume

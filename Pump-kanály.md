@@ -3,7 +3,8 @@
 * Lze identifikovat pumpovaný token aspoň pár vteřin předem
 
 # Závěr
-Prakticky všechny pump groupy jsou podvod. Resp. free groupy existují jen proto, aby admini a potenciálně ještě VIP groupa měla na koho dumpnout token. Jediná možnost, jak jich využít, být nejrychlejší z té free groupy a udělat nějaký menší zisk. Rozhodně si nebudu kupovat členství ve VIP groupě, Jednak vidím obrovskou úmrtnost těchto group a za druhé, když vidím, že mažou posty v free groupě, tak asi něco podobného se děje i ve VIP. Prostě nespolehlivé. Nakonec ten admin je určitě nějaký blbej čmoud nebo černoch. Kvalita je teda tragická.
+Prakticky všechny pump groupy jsou podvod. Resp. free groupy existují jen proto, aby admini a potenciálně ještě VIP groupa měla na koho dumpnout token. ~~Jediná možnost, jak jich využít, být nejrychlejší z té free groupy a udělat nějaký menší zisk. Rozhodně si nebudu kupovat členství ve VIP groupě, Jednak vidím obrovskou úmrtnost těchto group a za druhé, když vidím, že mažou posty v free groupě, tak asi něco podobného se děje i ve VIP. Prostě nespolehlivé.~~ Drtivá většina pumpů má nedostatečný volume, s tím se nedá operovat.
+Nakonec ten admin je určitě nějaký blbej čmoud nebo černoch. Kvalita je teda tragická.
 
 # Kanály
 

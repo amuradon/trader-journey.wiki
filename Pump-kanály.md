@@ -101,10 +101,17 @@ Prakticky všechny pump groupy jsou podvod. Resp. free groupy existují jen prot
 * t.me/mexcpumpcoins
 * DEX - Raydium
 * Úplný nesmysl. Reportují pumpy, které se nikdy nestaly
+* Nedostatečný volume
 
-### Super Mario Pumps
+### ~~Super Mario Pumps~~
 * t.me/superbrocalls
 * DEX - Raydium
 * Kopírován **SOL Trench Legends** t.me/solanatrenchesss
 * Mažou některé pumpy - nevím proč, zdál se nebýt špatný (FINN)
+* Nedostatečný volume
 
+### ~~SOLANA INSIDER PUMPS~~
+* t.me/solanainsiderpumps
+* DEX - Raydium
+* Mažou některé zprávy, adresy pumpovaných tokenů, aby se nedal ten podvod dohledat
+* Nedostatečný volume

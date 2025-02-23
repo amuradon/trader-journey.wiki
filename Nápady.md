@@ -9,3 +9,5 @@
   * ~~Rozdíl mezi futures mezi burzami může udávat směr?~~ - nefunguje
 * Chytat dopad ekonomických zpráv
   * Např. úrokové sazby způsobí volatilitu -> chytit pomocí Options straddle
+* SOL PumpFun -> MEXC
+  * Najdou se i klenoty, např Broccoli, které udělají obrovský skok. Nicméně nenašel jsem žádnou dobrou groupu, která by to reportovala. Stálo by za to udělat analýzu těhle úspěšných tokenů a zkusit takové najít.

@@ -13,3 +13,5 @@
   * Najdou se i klenoty, např Broccoli, které udělají obrovský skok. Nicméně nenašel jsem žádnou dobrou groupu, která by to reportovala. Stálo by za to udělat analýzu těhle úspěšných tokenů a zkusit takové najít.
 * ICO, IDO, IEO, Presales
   * Koupit dobré tokeny ještě v presale. Např. teď mám ještě možnost koupit GBCK v presale na Spores za $0,1. Zítra se bude obchodovat na MEXC od 13:00
+* MEXC Kickstarter
+  * Je možné tam ještě získat tokeny za nižší cenu?

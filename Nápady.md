@@ -15,3 +15,5 @@
   * Koupit dobré tokeny ještě v presale. Např. teď mám ještě možnost koupit GBCK v presale na Spores za $0,1. Zítra se bude obchodovat na MEXC od 13:00
 * MEXC Kickstarter
   * Je možné tam ještě získat tokeny za nižší cenu?
+* Binance listing
+  * Má výrazný vliv na cenu. Pozoroval jsem ještě cca 6% rozdíl mezi burzami, dalo by se využít pro arbitrage

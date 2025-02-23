@@ -12,8 +12,9 @@ Nakonec ten admin je určitě nějaký blbej čmoud nebo černoch. Kvalita je te
 
 ### Crypto Sage
 * t.me/sagecr
-* CEX - Wirbit
+* CEX - BlockDex (před 22.2.2025 to byl WirBit)
 * Volume ujde
+* Celkem krásné pumpy, které i cca půl hodiny vydrží dávající prostor pro arbitrage
 
 ### Hit Pump Angels
 * t.me/hitpumpangels

@@ -10,12 +10,6 @@ Nakonec ten admin je určitě nějaký blbej čmoud nebo černoch. Kvalita je te
 
 ## CEX
 
-### Crypto Sage
-* t.me/sagecr
-* CEX - BlockDex (před 22.2.2025 to byl WirBit)
-* Volume ujde
-* Celkem krásné pumpy, které i cca půl hodiny vydrží dávající prostor pro arbitrage
-
 ### Hit Pump Angels
 * t.me/hitpumpangels
 * CEX + DEX - MEXC, Raydium
@@ -32,6 +26,11 @@ Nakonec ten admin je určitě nějaký blbej čmoud nebo černoch. Kvalita je te
 * CEX - Poloniex
 * Slušný volume
 * Postují pumpy na Poloniex, vybírají si tokeny s téměř nulovým volume. Pravděpodobně je nakupují někde jinde a pak je na Poloniex dumpují, protože před pumpem tam není vůbec žádná aktivita, nedá se to chytit pomocí pump detektoru.
+
+### ~~Crypto Sage~~
+* t.me/sagecr
+* CEX - BlockDex (před 22.2.2025 to byl WirBit, předtím BitGoldi)
+* SCAM! Vypadá na první pohled slušně, ale je to scam https://www.trustpilot.com/review/wirbit.com , přesně tam zmiňují i tuto groupu. Evidentně ta exchange patří taky jim a v pravidelných intervalech mění jméno burzy. Sám jsem zažil změny jména BitGoldi -> WirBit -> BlockDex
 
 ### ~~Xt Pumps Legend~~
 * t.me/DefiUniverse
@@ -125,3 +124,18 @@ Nakonec ten admin je určitě nějaký blbej čmoud nebo černoch. Kvalita je te
 * DEX - Raydium
 * Mažou některé zprávy, adresy pumpovaných tokenů, aby se nedal ten podvod dohledat
 * Nedostatečný volume
+
+### ~~Tate's War Room~~
+* t.me/TWRoom
+* DEX - Raydium
+* Prakticky jen slibuje pumpy, pak ty zprávy maže a postuje pumpy zpětně
+
+### ~~Coby Calls~~
+* t.me/coby_calls
+* DEX - Raydium
+* Ne příliš aktivní. posílá pump, když už je po něm
+
+### ~~CoinLaunch~~
+* t.me/LaunchInt
+* DEX - Raydium
+* Ne příliš aktivní. Atributuje si pumpy, s kterými nemá nic společného (dějí se hodiny potom)

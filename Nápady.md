@@ -19,3 +19,5 @@
 * Token listované pouze na MEXC žádné velké výkyvy nemají, např. MEDX
 * Binance listing
   * Má výrazný vliv na cenu. Pozoroval jsem ještě cca 6% rozdíl mezi burzami, dalo by se využít pro arbitrage
+* Některé tokeny po listování vykazují značnou volatilitu s velkými výkyvy - dalo by se využít?
+  * New listing má 0% maker fees na MEXC

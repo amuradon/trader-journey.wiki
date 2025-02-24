@@ -21,3 +21,7 @@
   * Má výrazný vliv na cenu. Pozoroval jsem ještě cca 6% rozdíl mezi burzami, dalo by se využít pro arbitrage
 * Některé tokeny po listování vykazují značnou volatilitu s velkými výkyvy - dalo by se využít?
   * New listing má 0% maker fees na MEXC
+* Spot / futures, které bleskově uskočí na jednu stranu se má tendence vrátit
+  * Např. najít trending futures a otevřít short pozici
+* Futures cross-exchange "arbitrage"
+  * Na jedné burze se futures cena výrazněji liší, nejspíš bude mít tendence se vrátit na cenu jako mají ostatní

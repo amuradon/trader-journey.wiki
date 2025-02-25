@@ -27,3 +27,4 @@
   * Na jedné burze se futures cena výrazněji liší, nejspíš bude mít tendence se vrátit na cenu jako mají ostatní
 * Ohlášení delisting z burzy (hlavně Binance) způsoby krach ceny tokeny o 10 - 40%
   * Nedávné ohlášení delisting z Binance AMB, CLV, STMX, VITE způsobilo okamžitý krach ceny 10 - 40%. Na jiných burzách se obchodují perpetual. Dalo by se to shortnout s 10x leverage
+* Market making na tokenech s velkým spreadem a dostatečnou likviditou (a volatilitou?)

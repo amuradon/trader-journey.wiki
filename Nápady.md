@@ -28,3 +28,4 @@
 * Ohlášení delisting z burzy (hlavně Binance) způsoby krach ceny tokeny o 10 - 40%
   * Nedávné ohlášení delisting z Binance AMB, CLV, STMX, VITE způsobilo okamžitý krach ceny 10 - 40%. Na jiných burzách se obchodují perpetual. Dalo by se to shortnout s 10x leverage
 * Market making na tokenech s velkým spreadem a dostatečnou likviditou (a volatilitou?)
+* Analyzovat a hledat události, které mají spolehlivý vliv na tokeny (např. Binance (de)listing, ekonomické zprávy atd.)

@@ -17,6 +17,7 @@
 * Token analýza
   * Blockchain, X (+delta), Telegram (+delta), CMC, CoinGecko, Sentiment, On-chain (holders, transactions (+delta), contract...), kategorie, tým, use case, tokenomics, total supply, ICO, IDO, IEO, presales...
   * Kolik % připraveno na burze na dump, např. VPT 5% z 2 adres na MEXC
+* DEX swaps mohou být aktivované pár minut před CEX listing
 
 # Arbitrage
 * ~~Futures cross-exchange arbitrage~~

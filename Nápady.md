@@ -14,6 +14,8 @@
   * Nedávné ohlášení delisting z Binance AMB, CLV, STMX, VITE způsobilo okamžitý krach ceny 10 - 40%. Na jiných burzách se obchodují perpetual. Dalo by se to shortnout s 10x leverage
 * Některé tokeny po listování vykazují značnou volatilitu s velkými výkyvy - dalo by se využít?
   * New listing má 0% maker fees na MEXC
+* Token analýza
+  * Blockchain, X (+delta), Telegram (+delta), CMC, CoinGecko, Sentiment, On-chain (holders, transactions (+delta), contract...), kategorie, tým, use case, tokenomics
 
 # Arbitrage
 * ~~Futures cross-exchange arbitrage~~

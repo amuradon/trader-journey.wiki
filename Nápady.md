@@ -16,6 +16,7 @@
   * New listing má 0% maker fees na MEXC
 * Token analýza
   * Blockchain, X (+delta), Telegram (+delta), CMC, CoinGecko, Sentiment, On-chain (holders, transactions (+delta), contract...), kategorie, tým, use case, tokenomics, total supply, ICO, IDO, IEO, presales...
+  * Kolik % připraveno na burze na dump, např. VPT 5% na MEXC
 
 # Arbitrage
 * ~~Futures cross-exchange arbitrage~~

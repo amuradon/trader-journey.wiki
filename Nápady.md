@@ -3,6 +3,7 @@
 * New futures listing má podobný průběh, ne-li lepší než spot. Zároveň se tam dá použít leverage a short
 * ICO, IDO, IEO, Presales
   * Koupit dobré tokeny ještě v presale. Např. teď mám ještě možnost koupit GBCK v presale na Spores za $0,1. Zítra se bude obchodovat na MEXC od 13:00
+  * Monitorovat launchpady a nakoupit za lepší ceny, pak dumpnout na CEX
 * MEXC Kickstarter / launchpads
   * Je možné tam ještě získat tokeny za nižší cenu?
 * Binance listing

@@ -15,7 +15,7 @@
 * Některé tokeny po listování vykazují značnou volatilitu s velkými výkyvy - dalo by se využít?
   * New listing má 0% maker fees na MEXC
 * Token analýza
-  * Blockchain, X (+delta), Telegram (+delta), CMC, CoinGecko, Sentiment, On-chain (holders, transactions (+delta), contract...), kategorie, tým, use case, tokenomics
+  * Blockchain, X (+delta), Telegram (+delta), CMC, CoinGecko, Sentiment, On-chain (holders, transactions (+delta), contract...), kategorie, tým, use case, tokenomics, total supply, ICO, IDO, IEO, presales...
 
 # Arbitrage
 * ~~Futures cross-exchange arbitrage~~

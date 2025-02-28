@@ -28,6 +28,9 @@
   * Na jedné burze se futures cena výrazněji liší, nejspíš bude mít tendence se vrátit na cenu jako mají ostatní
 * Spot / futures, které bleskově uskočí na jednu stranu se má tendence vrátit
   * Např. najít trending futures a otevřít short pozici
+* Po novém listingu na více CEX a DEX
+  * Např. MEMHASH rozdíl až 36% mezi MEXC a BitGet po už tři čtvrtě hodiny! Jenže z MEXC ani Kucoin to nemůžu vyzvednout - MEXC má pozastavené výběry na TON síti a Kucoin vůbec nenabízí v drop-downu při výběru!
+* Při identifikaci arbitrage příležitosti, zkontrolovat na daných burzách možnost vkladu a výběru daného tokenu
 
 # Ostatní
 

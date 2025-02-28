@@ -8,9 +8,12 @@
   * Je možné tam ještě získat tokeny za nižší cenu?
 * Binance listing
   * Má výrazný vliv na cenu. Pozoroval jsem ještě cca 6% rozdíl mezi burzami, dalo by se využít pro arbitrage
-* Token, který je listován na více burzách zároveň má větší pump?
-* ~~Token listované pouze na MEXC žádné velké výkyvy nemají, např. MEDX~~
+* ?Token, který je listován na více burzách zároveň má větší pump?
+  * Není pravda, např MEMHASH prakticky žádný pump
+  * Ale ještě to chce prozkoumat na více datech
+* ?Token listované pouze na MEXC žádné velké výkyvy nemají, např. MEDX~~
   * Není pravda, zrovna MEDX se postupně vyšplhal na pěkných 5x
+  * Ale ještě to chce prozkoumat na více datech
 * Ohlášení delisting z burzy (hlavně Binance) způsoby krach ceny tokeny o 10 - 40%
   * Nedávné ohlášení delisting z Binance AMB, CLV, STMX, VITE způsobilo okamžitý krach ceny 10 - 40%. Na jiných burzách se obchodují perpetual. Dalo by se to shortnout s 10x leverage
 * Některé tokeny po listování vykazují značnou volatilitu s velkými výkyvy - dalo by se využít?

@@ -49,3 +49,4 @@
   * Najdou se i klenoty, např Broccoli, které udělají obrovský skok. Nicméně nenašel jsem žádnou dobrou groupu, která by to reportovala. Stálo by za to udělat analýzu těhle úspěšných tokenů a zkusit takové najít.
 * Market making na tokenech s velkým spreadem a dostatečnou likviditou (a volatilitou?)
 * Analyzovat a hledat události, které mají spolehlivý vliv na tokeny (např. Binance (de)listing, ekonomické zprávy atd.)
+* Po raketovém změně ceny (hlavně vzrůst) nastává zpravidla přetočení v opačný směr, čehož se dá taky dobře využít

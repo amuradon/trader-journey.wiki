@@ -4,7 +4,7 @@
 * ICO, IDO, IEO, Presales
   * Koupit dobré tokeny ještě v presale. Např. teď mám ještě možnost koupit GBCK v presale na Spores za $0,1. Zítra se bude obchodovat na MEXC od 13:00
   * Monitorovat launchpady a nakoupit za lepší ceny, pak dumpnout na CEX
-* MEXC Kickstarter / launchpads
+* MEXC Kickstarter / launchpads / pre-market trading
   * Je možné tam ještě získat tokeny za nižší cenu?
 * Binance listing
   * Má výrazný vliv na cenu. Pozoroval jsem ještě cca 6% rozdíl mezi burzami, dalo by se využít pro arbitrage
@@ -22,7 +22,6 @@
   * Blockchain, X (+delta), Telegram (+delta), CMC, CoinGecko, Sentiment, On-chain (holders, transactions (+delta), contract...), kategorie, tým, use case, tokenomics, total supply, ICO, IDO, IEO, presales...
   * Kolik % připraveno na burze na dump, např. VPT 5% z 2 adres na MEXC
 * DEX swaps mohou být aktivované pár minut před CEX listing
-* Pre-market trading, napr. na MEXC Pre-market trading, ale jakkoliv získat tokeny před listingem za dobrou cenu
 * Real-time analýza dat (indikátory?, order book, trades, volume) k předpovědi, co se bude dít - up nebo down a přizpůsobení orderů
 
 # Arbitrage

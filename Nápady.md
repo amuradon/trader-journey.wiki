@@ -27,7 +27,7 @@
   * Top 10, 5, 1 holders, total supply, circulating supply, Kickstarter, množství tokenu na burze před listingem, kolik burz listuje zároveň, už se někde obchoduje předtím
 * Cloud provider s datacentry v různých lokacích pro umístění agenta blízko burze
   * Jak zjistit, jakého cloud providera používá burza? Např. podle IP?
-* Aplikace - běžící center monituríjící nové listingy, programaticky deployuje agenty blízko burze jen na čas listování
+* Aplikace - běžící server monituríjící nové listingy, programaticky deployuje agenty blízko burze jen na čas listování
   * Programaticky z Javy volat Kurbernetes k deployi podu?
 
 # Arbitrage

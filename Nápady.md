@@ -24,7 +24,7 @@
 * DEX swaps mohou být aktivované pár minut před CEX listing
 * Real-time analýza dat (indikátory?, order book, trades, volume) k předpovědi, co se bude dít - up nebo down a přizpůsobení orderů
 * Pre-listing analýza tokenu k odhadu průběhu
-  * Top 10, 5, 1 holders, total supply, circulating supply, Kickstarter
+  * Top 10, 5, 1 holders, total supply, circulating supply, Kickstarter, množství tokenu na burze před listingem
 * Cloud provider s datacentry v různých lokacích pro umístění agenta blízko burze
   * Jak zjistit, jakého cloud providera používá burza? Např. podle IP?
 * Aplikace - běžící center monituríjící nové listingy, programaticky deployuje agenty blízko burze jen na čas listování

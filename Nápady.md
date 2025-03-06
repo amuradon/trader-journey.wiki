@@ -29,6 +29,9 @@
   * Jak zjistit, jakého cloud providera používá burza? Např. podle IP?
 * Aplikace - běžící server monituríjící nové listingy, programaticky deployuje agenty blízko burze jen na čas listování
   * Programaticky z Javy volat Kurbernetes k deployi podu?
+* Použít timing pro trailing TP/SL
+  * Čím déle po listování, tím užší. Za pár minut je většinou po všem, nejpozději 30 minut po listingu dojde ke konsolidaci, někdy i za 3 - 5 minut
+  
 
 # Arbitrage
 * ~~Futures cross-exchange arbitrage~~

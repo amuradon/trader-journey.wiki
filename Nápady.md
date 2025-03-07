@@ -28,7 +28,6 @@
   * Binance listing - pozoroval jsem ještě cca 6% rozdíl mezi burzami, dalo by se využít pro arbitrage
 * Při identifikaci arbitrage příležitosti, zkontrolovat na daných burzách možnost vkladu a výběru daného tokenu
 
-
 # Market-making
 * Některé tokeny po listování vykazují značnou volatilitu s velkými výkyvy - dalo by se využít?
   * New listing má 0% maker fees na MEXC
@@ -43,6 +42,7 @@
 * SOL pumping - najít adresy, které sledovat
 * Chytat dopad ekonomických zpráv
   * Např. úrokové sazby způsobí volatilitu -> chytit pomocí Options straddle
+  * Ekonomické zprávy způsobují pohyb BTC, dalo by se to tradovat. Existují kalendáře oznámení
 * SOL PumpFun -> MEXC new listing
   * Najdou se i klenoty, např Broccoli, které udělají obrovský skok. Nicméně nenašel jsem žádnou dobrou groupu, která by to reportovala. Stálo by za to udělat analýzu těhle úspěšných tokenů a zkusit takové najít.
 * Market making na tokenech s velkým spreadem a dostatečnou likviditou (a volatilitou?)

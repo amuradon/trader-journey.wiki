@@ -1,0 +1,31 @@
+Tak nějak mám pořád pochybnosti, jestli používat Apache Camel nebo ne. Chci si to shrnout pro a proti. Nějaké srovnání už jsem si dělal na https://github.com/amuradon/pumptrader/wiki/Decision-%E2%80%90-integration-framework
+
+### Bez Camel
+(-) některé věci naimplementovat sám
+(+) vše pod plnou kontrolou
+(+) jednoduchá implementace
+(+) jednoduchý debugging
+(+) není se co učit
+(+) jednoduché testování
+(+) jakákoliv architektura
+(+) rychlejší aplikace
+
+### Apache Camel
+(+) podporuje spoustu věcí out-of-box - EIP, integrace
+(-) není jednoduché se naučit, celkem mě to zdržuje
+(-) hodně nepřehledných abstraktních vrstev
+(-) složitý debugging
+(-) dokumentace sice dobrá, ale neúplná a zmatená
+(-) zdlouhavá implementace, kolikrát trial-n-error
+(-) složitější testování
+(-) nutnost implementace v message routing architektuře - složitá komunikace a sdílení dat mezi routy
+(-) zpomaluje celou aplikaci
+(-) potenciální bugy (např. vertx HTTP client)
+
+### Příklady
+* Potřebuji zpracovávat chybové odpovědi HTTP, ale v Camelu nevím, jak se k nim dostat. Chybová zpráva je dokonce spolknutá, nevím, jak se ní dostat. A vůbec se proklikat tím kódem, abych tohle zjistil
+* Nevím, jak moc je Camel optimalizovaný na rychlost, ale moc bych neřekl. To budu těžko měnit a já se pohybuji v prostředí high-frequency, kde každá vteřina rozhoduje. Sice s Camel 4 prý udělali velké pokroky, ale bude to dost? Hlavně to příliš nezměním, je tam zbytečný overhead celou contextu, běžících route
+* Programovat všechno ve formě message routes je strašné. Je to úplně přes ruku, hlavně já to vůbec nepotřebuji. Já nepotřebuji routovat zprávy nikam a integrovat systémy A, B, C. Já potřebuji jen reagovat na události.
+
+### Závěr
+Ta myšlenka Camelu vypadá dobře a myslím, že na integraci systému něco jako ETL to může být i super věc, ale můj use case je celkem jednoduchý, ani se nejedná o nějakou složitou integraci, prakticky jen REST API a Websocket, případně soubory či DB na sběr dat. Ale ty problémy, které Camel s sebou přináší mi rozhodně nevyváží těmi přínosy, které téměř vlastně nejsou...

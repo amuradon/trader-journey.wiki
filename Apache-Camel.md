@@ -34,4 +34,5 @@ Tak nějak mám pořád pochybnosti, jestli používat Apache Camel nebo ne. Chc
 
 ### Závěr
 **Bez Camelu**
+
 Ta myšlenka Camelu vypadá dobře a myslím, že na integraci systému něco jako ETL to může být i super věc, ale můj use case je celkem jednoduchý, ani se nejedná o nějakou složitou integraci, prakticky jen REST API a Websocket, případně soubory či DB na sběr dat. Ale ty problémy a složitost, které Camel s sebou přináší mi rozhodně nevyváží těmi přínosy, které téměř vlastně ani nejsou...

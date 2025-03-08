@@ -11,6 +11,7 @@
   * Není pravda, zrovna MEDX se postupně vyšplhal na pěkných 5x
   * Ale ještě to chce prozkoumat na více datech
 * DEX swaps mohou být aktivované pár minut před CEX listing
+* Pozastavení tradování na CEX -> způsobí propad ceny? -> perp short?
 
 # Arbitrage
 * ~~Futures cross-exchange arbitrage~~

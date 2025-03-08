@@ -10,7 +10,7 @@ Tak nějak mám pořád pochybnosti, jestli používat Apache Camel nebo ne. Chc
 * (+) jakákoliv architektura
 * (+) rychlejší aplikace
 
-### Apache Camel
+### ~~Apache Camel~~
 * (+) podporuje spoustu věcí out-of-box - EIP, integrace
 * (-) není jednoduché se naučit, celkem mě to zdržuje
 * (-) hodně nepřehledných abstraktních vrstev
@@ -33,4 +33,5 @@ Tak nějak mám pořád pochybnosti, jestli používat Apache Camel nebo ne. Chc
 * Programovat všechno ve formě message routes je strašné. Je to úplně přes ruku, hlavně já to vůbec nepotřebuji. Já nepotřebuji routovat zprávy nikam a integrovat systémy A, B, C. Já potřebuji jen reagovat na události.
 
 ### Závěr
-Ta myšlenka Camelu vypadá dobře a myslím, že na integraci systému něco jako ETL to může být i super věc, ale můj use case je celkem jednoduchý, ani se nejedná o nějakou složitou integraci, prakticky jen REST API a Websocket, případně soubory či DB na sběr dat. Ale ty problémy, které Camel s sebou přináší mi rozhodně nevyváží těmi přínosy, které téměř vlastně nejsou...
+**Bez Camelu**
+Ta myšlenka Camelu vypadá dobře a myslím, že na integraci systému něco jako ETL to může být i super věc, ale můj use case je celkem jednoduchý, ani se nejedná o nějakou složitou integraci, prakticky jen REST API a Websocket, případně soubory či DB na sběr dat. Ale ty problémy a složitost, které Camel s sebou přináší mi rozhodně nevyváží těmi přínosy, které téměř vlastně ani nejsou...

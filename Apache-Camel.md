@@ -16,13 +16,16 @@ Tak nějak mám pořád pochybnosti, jestli používat Apache Camel nebo ne. Chc
 * (-) hodně nepřehledných abstraktních vrstev
 * (-) složitý debugging
 * (-) dokumentace sice dobrá, ale neúplná a zmatená
-* (-) zdlouhavá implementace, kolikrát trial-n-error
+* (-) složitá implementace, kolikrát trial-n-error (např. jednoduchý if nebo 2 nezávislé HTTP cally přes multicast a aggregation!)
 * (-) složitější testování
 * (-) nutnost implementace v message routing architektuře - složitá komunikace a sdílení dat mezi routy
 * (-) zpomaluje celou aplikaci
 * (-) potenciální bugy (např. vertx HTTP client)
 * (-) neustále přetypování - obrovský prostor pro bugy
 * (-) DSL je v podstatě nový jazyk a to poměrně nepovedený
+* (-) Programování ve Stringu (URL, simple, OGNL)
+* (-) Omezen jejich výběrem library (např. HTTP klient)
+* (-) Omezení zpracovávaných dat (body, headers)
 
 ### Příklady
 * Potřebuji zpracovávat chybové odpovědi HTTP, ale v Camelu nevím, jak se k nim dostat. Chybová zpráva je dokonce spolknutá, nevím, jak se ní dostat. A vůbec se proklikat tím kódem, abych tohle zjistil

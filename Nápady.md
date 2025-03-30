@@ -49,3 +49,5 @@
 * Market making na tokenech s velkým spreadem a dostatečnou likviditou (a volatilitou?)
 * Analyzovat a hledat události, které mají spolehlivý vliv na tokeny (např. Binance (de)listing, ekonomické zprávy atd.)
 * Po raketovém změně ceny (hlavně vzrůst) nastává zpravidla přetočení v opačný směr, čehož se dá taky dobře využít
+* Nabízet novým projektů likviditu - market making za měsíční poplatek třeba $2000
+* Rozdíly mezi loans - půjčit si token A za 2% a půjčit ho za 10%

@@ -33,6 +33,11 @@
 * Některé tokeny po listování vykazují značnou volatilitu s velkými výkyvy - dalo by se využít?
   * New listing má 0% maker fees na MEXC
 * MEXC má 0% maker fees
+* Delta-neutral (spot-futures, futures-futures) pozice a vydělávání na odměnách
+  * Cenách ze soutěží
+  * Distribuci tokenů
+  * HB CEX liquidity mining
+  * DEX liquidity mining
 
 # Ostatní
 

@@ -39,6 +39,9 @@
   * HB CEX liquidity mining
   * DEX liquidity mining
 
+# Deployment
+* Jako aplikace na Android telefony
+
 # Ostatní
 
 * CEX liquidity mining

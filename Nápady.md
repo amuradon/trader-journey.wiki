@@ -38,24 +38,30 @@
   * Distribuci tokenů
   * HB CEX liquidity mining
   * DEX liquidity mining
+* Market making na tokenech s velkým spreadem a dostatečnou likviditou (a volatilitou?)
+* Market making v rozmezí kombinovaný s dual investment, ByBit Double win či Options straddle a strangle a jiné
 
 # Deployment
 * Jako aplikace na Android telefony
 
+# Dual investment
+* Hedging se spot, futures nebo options trading
+* Hedging s DI trojúhelníkem (?) - BTC/USDT, ETH/USDT, ETH/BTC
+
+# CEX liquidity mining
+* Futures hedging - některé tokeny mají futures na jiné burze
+* Bitcoin určuje bear / bull / konsolidaci
+* Nabízet novým projektů likviditu - market making za měsíční poplatek třeba $2000
+* Hedge s cross-exchange market making nebo arbitráž
+
 # Ostatní
 
-* CEX liquidity mining
-  * ~~existuje někde futures, že bych to mohl hedgovat?~~ - Nikde neexistují futures - FINC, VERSE, WOD, XCAD
-  * ~~Bitcoin ukazuje směr s předstihem?~~ - Prakticky vůbec
-* Dual investment - hedging s futures nebo options
 * SOL pumping - najít adresy, které sledovat
 * Chytat dopad ekonomických zpráv
   * Např. úrokové sazby způsobí volatilitu -> chytit pomocí Options straddle
   * Ekonomické zprávy způsobují pohyb BTC, dalo by se to tradovat. Existují kalendáře oznámení
 * SOL PumpFun -> MEXC new listing
   * Najdou se i klenoty, např Broccoli, které udělají obrovský skok. Nicméně nenašel jsem žádnou dobrou groupu, která by to reportovala. Stálo by za to udělat analýzu těhle úspěšných tokenů a zkusit takové najít.
-* Market making na tokenech s velkým spreadem a dostatečnou likviditou (a volatilitou?)
 * Analyzovat a hledat události, které mají spolehlivý vliv na tokeny (např. Binance (de)listing, ekonomické zprávy atd.)
 * Po raketovém změně ceny (hlavně vzrůst) nastává zpravidla přetočení v opačný směr, čehož se dá taky dobře využít
-* Nabízet novým projektů likviditu - market making za měsíční poplatek třeba $2000
 * Využívat neefektivit mezi loans - půjčit si token A za 2% a půjčit ho za 10%

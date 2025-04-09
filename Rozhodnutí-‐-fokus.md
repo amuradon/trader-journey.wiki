@@ -13,20 +13,24 @@ Za poslední měsíc a půl (dnes 15. 12. 2024) jsem těch instrumentů prozkoum
 * Škálovatelné
 
 # Rozhodnutí
-Rozhodl jsem se HODLovat BTC a ISO 20022 tokeny, ale zároveň využívat signály, které minimálně v případě Wolfx mám ověřené, že fungují a dokážou generovat celkem zajímavé zisky. Našel jsem i https://digileak.org/ , které Johannes z PumpBot ukradl a sprostě je přeprodává https://pump-bot.com/premium-crypto-signals-leaked-crypto-telegram/. To, co jsem chtěl dělat já 😄 A zároveň s tím se učit Futures trading.
+~~Rozhodl jsem se HODLovat BTC a ISO 20022 tokeny, ale zároveň využívat signály, které minimálně v případě Wolfx mám ověřené, že fungují a dokážou generovat celkem zajímavé zisky. Našel jsem i https://digileak.org/ , které Johannes z PumpBot ukradl a sprostě je přeprodává https://pump-bot.com/premium-crypto-signals-leaked-crypto-telegram/. To, co jsem chtěl dělat já 😄 A zároveň s tím se učit Futures trading.~~
+
+9. 4. 2025
+
+HODL stále platí, nicméně existují i výhodnější varianty. Futures signály fakt nefungují, ověřil jsem. 
 
 
 # Možnosti
 
-## ~~Dual Investment~~
-* (-) Těžko automatizovatelné (nejsou REST API) a logika složitá (oscilace okolo Target Price, předvídat trh)
+## Dual Investment
+* (-) Částečně automatizovatelné (nejsou REST API pro DI, jen hedge - logika složitá)
 * (-) Nerealizovatelné do 2 týdnů
 * (+) Měsíční ROI cca 30%, může to vydělat $2000
-* (-) Nespolehlivé
-* (-) Nelze backtesting - nejsou historická data
-* (-) Složitý forwardtesting - implementovat sám
-* (-) Neefektivní risk management (není REST API, spot, futures bot, HODL)
-* (-) Nelze real-time reakce
+* (+) Nespolehlivé
+* (+) Backtesting lze, ale netriviální a do jisté míry nepřesný
+* (+) Forwardtesting implementovat lze celkem snadno
+* (+) Efektivní risk management - spot, futures trading na MEXC (0% maker fees)
+* (+) Lze real-time hedge reakce
 * (-) Škálovat pouze investovanou částkou
 
 Problém je tady testování. Backtesting nelze vůbec, forwardtesting při nízkých částkách jedině. Navíc tady narážím na problém s automatizací, ten bot by prakticky musel umět tradovat. Ale pak už se otevírá otázka, proč se Dual Investmentem potom vůbec zabývat. Obsahuje větší riziko, které nejsou snadno řešitelná, např. úplná absence REST API na ByBit, který má největší rates. Například jako risk management mě napadl spot nebo futures bot, který otevírá, zavírá pozice okolo Target Price, ale tam je reálné velké riziko oscilace okolo Target Price, což prakticky vymlátí veškeré výdělky na poplatcích. A i tak hodnota oproti HODL je diskutabilní. Pak je otázka, jestli by nešlo vhodně nakombinovat s Options, ale je spíš Dual Investment hedging k Options, respektive arbitráž.
@@ -45,18 +49,18 @@ Problém je tady testování. Backtesting nelze vůbec, forwardtesting při níz
 Dost podobné DI. Problém je tady testování a impermanent loss. Backtesting nelze vůbec, forwardtesting při nízkých částkách jedině. Navíc tady narážím na problém s automatizací, ten bot by prakticky musel umět tradovat. Ale pak už se otevírá otázka, proč se tím potom vůbec zabývat. Obsahuje větší riziko, které nejsou snadno řešitelná a všechno bych si asi musel naprogramovat sám.
 Myslel jsem si, že impermanent loss je větší vliv. Hodil jsem si to do kalkulátoru a při pohybu token A 50% a token B -50% je impermanent loss 13,4%, což je částka, kterou u vysokých APY cca 1000% mám vydělanou za 5 dní a ne často se stane, že to tolik uletí, i když u malých tokenů je to možné. Určitě by bylo vhodnější mít bota, který hlídá pohyby a tokeny vyndá při nějaké threshold. V pokročilejší fázi předvídat trh. Plus ještě se dá implementovat volatility hedging ve formě options, pokud aspoň jeden z tokenů má někde options (BTC, ETH, SOL, BNB, XRP, TON, NEAR...). Další riziko jsou poměrně vysoké poplatky za swapy a ještě poplatky za transakce samotné (obzvlášť ETH, při přesunu 50 USDT mě transakce stála USDT, na BNB 1 USDT !)
 
-## ~~CEX Liquidity mining (Hummingbot miner)~~
-* (+) Automatizované (Hummingbot miner) / automatizovatelné
-* (+) Realizovatelné do 2 týdnů (Hummingbot miner)
-* (?) Měsíční ROI cca 60%, může to vydělat $2000, omezené dostupnými týdenními prostředky
+## CEX Liquidity mining (Hummingbot miner)
+* (+) Automatizovatelné
+* (-) Nerealizovatelné do 2 týdnů
+* (+) Měsíční ROI cca 30-60%, může to vydělat $2000, omezené dostupnými týdenními prostředky
 * (+) Spolehlivé
-* (X) Nelze backtesting - nejsou historická data
-* (X) Složitý forwardtesting - implementovat sám
-* (-) Složité implementovat efektivní risk management
+* (-) Složitý a nepřesný backtesting - nejsou historická data pro trades a order book
+* (-) Vlastní forwardtesting
+* (-) Složité implementovat efektivní risk management - futures hedge, arbitrage
 * (+) Lze real-time reakce
 * (-) Velmi málo škálovatelné - pouze investovanou částkou, omezené dostupnými týdenními prostředky
 
-Výnosy jsou velmi omezené
+Implementace - Celkem složitá. Potřeba si implementovat vlastní backtesting, ale se syntetickými generovanými daty, tudíž bude do jisté míry nepřesný, protože order book a trades historická data nejsou k dispozici.
 
 ## Options trading (straddle)
 * (-) Sice automatizovatelné, ale potřeba implementovat sám a předvídat trh
@@ -177,12 +181,12 @@ Boty z pump-bot.com kupovat nebudu. Je to triviální implementace za tu cenu. N
 **Rizika:** neznám pump dopředu, nestihnu pump nebo nelze být včas, pump groupy přestanou být aktivní, nákup na vrcholu, jsem v dump skupině, nízká likvidita
 **Škálovatelnost:** tokeny s nízkou likviditou, málo CEX pump group
 
-## New coin listing pump
+## New listing
 * (+) Automatizovatelné, vlastní
 * (+) Realizovatelné do 2 týdnů
 * (+) Měsíční ROI cca 60%, může to vydělat $2000
 * (+) Spolehlivé
-* (+) Backtesting možný
+* (+-) Backtesting možný, ale omezený dostupností historických dat (order book)
 * (-) Forwardtesting vlastní, ale jednoduchý
 * (X) Dostatečné pokrytí tokenů
 * (+) Snadno real-time (AI) analýza a reakce
@@ -223,23 +227,24 @@ APY to nemá vyšší než liquidity mining, dual investment, arbitráž či sig
 Nezdá se být dostatečně výdělečný jako zdroj příjmu. Maximálně přivýdělek. Navíc u většiny projektů se jedná o nemalé vstupní investice do tokenu nebo HW, který ještě mnohokrát specializovaný pro daný projekt a poměrně drahý. V případě, že ten projekt selže, HW je k ničemu.
 Působí to jako taková geekovina, hračičkování. Láká mě to, ale pragmaticky to je teď (prosinec 2024) blbost. Je to HW, OS Linux, Docker, Raspberry Pi atd. Vím, že se tam něco vysere a budu to muset řešit a ladit i několik týdnů! To se za těch drobných nevyplatí. Navíc u některých je složitá automatizace.
 
-|Cesta                   |Cena|Impl|Nauč|Prvz|Výns|Rizk|Škál|Celk|
-|------------------------|----|----|----|----|----|----|----|----|
-|Futures trading - bot   | 5  | 3  | 10 | 0  | 1  | 4  | 0  | 23 |
-|Futures trading - vl.bot| 1  | 10 | 10 | 0  | 1  | 4  | 0  | 26 |
-|Futures trading - manual| 0  | 2  | 8  | 7  | 2  | 6  | 2  | 27 |
-|Options trading - vl.bot| 1  | 3  | 5  | 0  | 4  | 4  | 5  | 23 |
-|Options trading - manual| 0  | 2  | 5  | 5  | 4  | 6  | 5  | 27 |
-|CEX liquid min  - vl.bot| 1  | 5  | 2  | 0  | 8  | 4  | 10 | 30 |
-|DEX liquid min  - vl.bot| 1  | 10 | 10 | 0  | 5  | 6  | 7  | 39 |
-|DEX liquid min  - manual| 0  | 5  | 8  | 10 | 10 | 10 | 10 | 53 |
-|Arbitrage       - vl.bot| 1  | 7  | 2  | 0  | 5  | 3  | 5  | 23 |
-|Arbitrage       - manual| 0  | 1  | 2  | 10 | 10 | 10 | 10 | 43 |
-|Pump bot        - vl.bot| 1  | 3  | 1  | 0  | 1  | 8  | 8  | 22 |
-|Coin list bot   - vl.bot| 1  | 4  | 1  | 0  | 5  | 2  | 5  | 18 |
-|Market making   - bot?  | 1  | 1? | 8  | 0  | 6  | 4  | 4  | 26?|
-|Sniping         - bot?  | 1? | 1  | 3  | 2? | 1? | 10?| 3  | 21?|
+|Cesta                   |Cena|Impl|Nauč|Prvz|Výns|Rizk|Škál|Celk| 1* |
+|------------------------|----|----|----|----|----|----|----|----|----|
+|Futures trading - bot   | 5  | 3  | 10 | 0  | 1  | 4  | 0  | 23 | 22 |
+|Futures trading - vl.bot| 1  | 10 | 10 | 0  | 1  | 4  | 0  | 26 | 25 |
+|Futures trading - manual| 0  | 2  | 8  | 7  | 2  | 6  | 2  | 27 | 23 |
+|Options trading - vl.bot| 1  | 3  | 5  | 0  | 4  | 4  | 5  | 23 | 14 |
+|Options trading - manual| 0  | 2  | 5  | 5  | 4  | 6  | 5  | 27 | 18 |
+|CEX liquid min  - vl.bot| 1  | 5  | 2  | 0  | 8  | 4  | 10 | 30 | 12 |
+|DEX liquid min  - vl.bot| 1  | 10 | 10 | 0  | 5  | 6  | 7  | 39 | 27 |
+|DEX liquid min  - manual| 0  | 5  | 8  | 10 | 10 | 10 | 10 | 53 | 33 |
+|Arbitrage       - vl.bot| 1  | 7  | 2  | 0  | 5  | 3  | 5  | 23 | 13 |
+|Arbitrage       - manual| 0  | 1  | 2  | 10 | 10 | 10 | 10 | 43 | 23 |
+|Pump bot        - vl.bot| 1  | 3  | 1  | 0  | 1  | 8  | 8  | 22 | 13 |
+|New listing     - vl.bot| 1  | 4  | 1  | 0  | 5  | 2  | 5  | 18 |  8 |
+|Market making   - bot?  | 1  | 1? | 8  | 0  | 6  | 4  | 4  | 26?| 16?|
+|Sniping         - bot?  | 1? | 1  | 3  | 2? | 1? | 10?| 3  | 21?| 17?|
 
+A* - bez škálovatelnosti a výnosů. Pro prvotní strategie se nezaměřuji tolik na škálovatelnost a výnosy jako na nižší rizika a jednoduchý vstup. 
 * Implementace zahrnuje nástroj i strategii. Pokud se jedná o bota, většinou je myšlen vlastní, pokud není uvedeno jinak níže
 ** Hummingbot nepřichází v úvahu, je to sračka, jako spousta dalších.
 ** Futures trading bot - využití existujících botů, např. i jen TradingView

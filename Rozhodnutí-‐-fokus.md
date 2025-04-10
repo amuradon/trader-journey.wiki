@@ -35,12 +35,12 @@ HODL stále platí, nicméně existují i výhodnější varianty. Futures sign�
 
 Dá se celkem dobře hedgovat se spot nebo futures tradingem na MEXC, kde jsou 0% maker fees a nízké taker pro případ. Options hedging by se také dal asi vymyslet. Sice denně lze udělat okolo 1%, lze investovat velké částky, třeba i $10000, ž čehož je to $100 denně, tzn $3000 měsíčně bez compoundingu! Navíc s úspěšným hedging je to prakticky very low risk. Ale důležitý aspekt pořád je, že potřebuji 2x prostředků, druhou polovinu pro hedging. Abych netratil na případném vzestupu, protože při HODL bych třeba vlastnil 2 BTC, tak 1 BTC dám do loan a s půjčenými prostředky budu tradovat.
 * Cena - 1 - Platí se prakticky jen za provoz bota
-* Implementace - 4 - Pokrývá hedge bota a backtesting, dual investment je triviální
+* Implementace - 5 - Pokrývá hedge bota s indikátory a backtesting, dual investment je triviální
 * Naučení - 2 - Pokrývá hedge bota, dual investment je triviální
 * Provoz - 3 - Pokrývá dual investment, na který zpravidla není REST API, tudíž musí být manuální. Ale co options trading?
 * Zisk - 5 - Dokáže vygenerovat $2000 měsíčně spolehlivě
 * Rizika - 1 - Prakticky jen v případě oscilace hedge bota okolo target ceny 
-* Škálovatelnost - 8 - Částkou, různé tokeny, burzy, ale stále okolo 1% denně. Hedge bot strategie může i vydělávat (market making, grid, futures, arbitráž)
+* Škálovatelnost - 8 - Částkou, různé tokeny, burzy, ale stále okolo 1% denně. Hedge bot strategie může i vydělávat (market making, grid, futures, arbitráž). Plus část výdělku se utratí za loan (viz výše)
 
 ## ~~DEX Liquidity mining / yield farming~~
 * (+) Automatizovatelné (přelévání tokenů podle pohybu trhu)
@@ -69,7 +69,7 @@ Myslel jsem si, že impermanent loss je větší vliv. Hodil jsem si to do kalku
 
 Vyhodnocení:
 * Cena - 1 - Platí se prakticky jen za provoz bota
-* Implementace - 7 - Strategie středně, risk management složitější. Potřeba si implementovat vlastní backtesting (o něco složitější než DI), ale se syntetickými generovanými daty, tudíž bude do jisté míry nepřesný, protože order book a trades historická data nejsou k dispozici.
+* Implementace - 7 - Strategie středně, indikátory, risk management složitější. Potřeba si implementovat vlastní backtesting (o něco složitější než DI), ale se syntetickými generovanými daty, tudíž bude do jisté míry nepřesný, protože order book a trades historická data nejsou k dispozici.
 * Naučení - 2 - Pokrývá strategii, CEX LM a bot celkem triviální
 * Provoz - 0 - Lze plně automatizovaný
 * Zisk - 5 - Dokáže vygenerovat $2000 měsíčně celkem spolehlivě
@@ -192,7 +192,7 @@ Na free členství se nedá na tom vydělat. Likvidita je příliš malá i při
 VIP členové jen dostanou jméno tokenu dříve, žádné pumpy navíc. Ani při  strategii, koupit token jinde a prodat ho v pumpu s profitem níže než ostatní, asi nedokážu nic moc z toho vytěžit, protože se jedná o nelikvidní tokeny. Jakýkoliv větší nákup kdekoliv způsobí velkou slippage a já tím vlastně tratím nebo minimálně nevydělávám.
 Vyhodnocení
 * Cena - 1 - Platí se prakticky jen za provoz bota
-* Implementace - 2 - Strategie jednoduchá, risk management jednoduchý. Vlastní backtesting, nutno sbírat vlastní data.
+* Implementace - 2 - Strategie jednoduchá, indikátory netřeba, risk management jednoduchý. Vlastní backtesting, nutno sbírat vlastní data.
 * Naučení - 0 - Triviální
 * Provoz - 0 - Lze plně automatizovaný
 * Zisk - 100 - Nedokáže vygenerovat $2000 měsíčně, viz škálovatelnost
@@ -214,7 +214,7 @@ Vyhodnocení
 Má to jednu obrovskou výhodu oproti trading, díky typickému pump po listingu je tam vždy skok ceny nahoru, tudíž win rate je podstatně větší. Díky botu se dají rizika výrazně zredukovat.
 V rámci tohoto uvažuji pouze CEX, protože DEX je příliš nebezpečný - token nelze prodat, 100% tax / fee, rug pull.
 * Cena - 1 - Platí se prakticky jen za provoz bota
-* Implementace - 4 - Strategie jednoduchá, risk management střední. Vlastní backtesting, nutno sbírat vlastní data.
+* Implementace - 3 - Strategie jednoduchá, indikátory netřeba, risk management střední. Vlastní backtesting, nutno sbírat vlastní data.
 * Naučení - 1 - Pokrývá risk management, strategie a bot triviální
 * Provoz - 0 - Lze plně automatizovaný
 * Zisk - 5 - Dokáže vygenerovat $2000 měsíčně celkem spolehlivě
@@ -250,19 +250,19 @@ Působí to jako taková geekovina, hračičkování. Láká mě to, ale pragmat
 
 |Cesta                   |Cena|Impl|Nauč|Prvz|Zisk|Rizk|Škál|Celk| A* | B* |
 |------------------------|----|----|----|----|----|----|----|----|----|----|
-|Dual investment - bot   | 1  | 4  | 2  | 3  | 5  | 1  | 8  | 23 | 16 | 11 |
-|Futures trading - bot   | 5  | 3  | 10 | 0  | 1  | 4  | 0  | 23 | 23 | 22 |
-|Futures trading - vl.bot| 1  | 10 | 10 | 0  | 1  | 4  | 0  | 26 | 26 | 25 |
-|Futures trading - manual| 0  | 2  | 8  | 7  | 2  | 6  | 2  | 27 | 25 | 23 |
-|Options trading - vl.bot| 1  | 3  | 5  | 0  | 4  | 4  | 5  | 23 | 18 | 14 |
-|Options trading - manual| 0  | 2  | 5  | 5  | 4  | 6  | 5  | 27 | 22 | 18 |
+|Dual investment - bot   | 1  | 5  | 2  | 3  | 5  | 1  | 8  | 24 | 17 | 12 |
+|Futures trading - bot   | 5  | 3  | 10 | 0  | 1  | 4  | 0  | 23?| 23 | 22 |
+|Futures trading - vl.bot| 1  | 10 | 10 | 0  | 1  | 4  | 0  | 26?| 26 | 25 |
+|Futures trading - manual| 0  | 2  | 8  | 7  | 2  | 6  | 2  | 27?| 25 | 23 |
+|Options trading - vl.bot| 1  | 3  | 5  | 0  | 4  | 4  | 5  | 23?| 18 | 14 |
+|Options trading - manual| 0  | 2  | 5  | 5  | 4  | 6  | 5  | 27?| 22 | 18 |
 |CEX liquid min  - vl.bot| 1  | 7  | 2  | 0  | 5  | 5  | 10 | 30 | 20 | 15 |
-|DEX liquid min  - vl.bot| 1  | 10 | 10 | 0  | 5  | 6  | 7  | 39 | 32 | 27 |
-|DEX liquid min  - manual| 0  | 5  | 8  | 10 | 10 | 10 | 10 | 53 | 43 | 33 |
-|Arbitrage       - vl.bot| 1  | 7  | 2  | 0  | 5  | 3  | 5  | 23 | 18 | 13 |
-|Arbitrage       - manual| 0  | 1  | 2  | 10 | 10 | 10 | 10 | 43 | 33 | 23 |
+|DEX liquid min  - vl.bot| 1  | 10 | 10 | 0  | 5  | 6  | 7  | 39?| 32 | 27 |
+|DEX liquid min  - manual| 0  | 5  | 8  | 10 | 10 | 10 | 10 | 53?| 43 | 33 |
+|Arbitrage       - vl.bot| 1  | 7  | 2  | 0  | 5  | 3  | 5  | 23?| 18 | 13 |
+|Arbitrage       - manual| 0  | 1  | 2  | 10 | 10 | 10 | 10 | 43?| 33 | 23 |
 |~~Pump bot    - vl.bot~~| 1  | 2  | 0  | 0  | 100| 2  | 100|!205| XX | XX |
-|New listing     - vl.bot| 1  | 4  | 1  | 0  | 5  | 2  | 3  | 16 | 13 |  8 |
+|New listing     - vl.bot| 1  | 3  | 1  | 0  | 5  | 2  | 3  | 15 | 12 |  7 |
 |Market making   - bot?  | 1  | 1? | 8  | 0  | 6  | 4  | 4  | 26?| 22 | 16?|
 |Sniping         - bot?  | 1? | 1  | 3  | 2? | 1? | 10?| 3  | 21?| 18 | 17?|
 

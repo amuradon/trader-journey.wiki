@@ -176,11 +176,11 @@ V porovnání s Futures trading je to absolutní nesmysl. Má to několik nevýh
 
 Implementace: monitoring příležitostí, buy a sell orders, výběr a vklad, DEX swap, integrace s wallet, podpora spousta konektorů
 
-## ~~Pump Dump~~
+## Pump Dump
 * (+) Automatizovatelné, vlastní
 * (+) Realizovatelné do 2 týdnů
-* (-) Nelze vydělat, pravděpodobně ani z placeným členstvím ani s Raydium
-* (-) Nespolehlivé - nedostatečné výdělky
+* (-) ? Nelze vydělat, pravděpodobně ani z placeným členstvím ani s Raydium
+* (-) ? Nespolehlivé - nedostatečné výdělky
 * (+) Backtesting možný
 * (-) Forwardtesting vlastní, ale jednoduchý
 * (X) Dostatečné pokrytí tokenů
@@ -190,6 +190,7 @@ Implementace: monitoring příležitostí, buy a sell orders, výběr a vklad, D
 
 Na free členství se nedá na tom vydělat. Likvidita je příliš malá i při pumpu.
 VIP členové jen dostanou jméno tokenu dříve, žádné pumpy navíc. Ani při  strategii, koupit token jinde a prodat ho v pumpu s profitem níže než ostatní, asi nedokážu nic moc z toho vytěžit, protože se jedná o nelikvidní tokeny. Jakýkoliv větší nákup kdekoliv způsobí velkou slippage a já tím vlastně tratím nebo minimálně nevydělávám.
+??? Dokážu pumpovaný token chytit pomocí order book - neobvyklé sell limit ordery???
 Vyhodnocení
 * Cena - 1 - Platí se prakticky jen za provoz bota
 * Implementace - 2 - Strategie jednoduchá, indikátory netřeba, risk management jednoduchý. Vlastní backtesting, nutno sbírat vlastní data.

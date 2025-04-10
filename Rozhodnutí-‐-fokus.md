@@ -176,11 +176,11 @@ V porovnání s Futures trading je to absolutní nesmysl. Má to několik nevýh
 
 Implementace: monitoring příležitostí, buy a sell orders, výběr a vklad, DEX swap, integrace s wallet, podpora spousta konektorů
 
-## Pump Dump
+## ~~Pump Dump~~
 * (+) Automatizovatelné, vlastní
 * (+) Realizovatelné do 2 týdnů
-* (+) Měsíční ROI cca 60%, může to vydělat $2000
-* (+) Spolehlivé
+* (-) Nelze vydělat, pravděpodobně ani z placeným členstvím ani s Raydium
+* (-) Nespolehlivé - nedostatečné výdělky
 * (+) Backtesting možný
 * (-) Forwardtesting vlastní, ale jednoduchý
 * (X) Dostatečné pokrytí tokenů
@@ -188,14 +188,16 @@ Implementace: monitoring příležitostí, buy a sell orders, výběr a vklad, D
 * (+) Efektivní risk management (stop loss, bot + indicators)
 * (-) Škálovat omezená likviditou, pump real-time monitoring
 
+Na free členství se nedá na tom vydělat. Likvidita je příliš malá i při pumpu.
+VIP členové jen dostanou jméno tokenu dříve, žádné pumpy navíc. Ani při  strategii, koupit token jinde a prodat ho v pumpu s profitem níže než ostatní, asi nedokážu nic moc z toho vytěžit, protože se jedná o nelikvidní tokeny. Jakýkoliv větší nákup kdekoliv způsobí velkou slippage a já tím vlastně tratím nebo minimálně nevydělávám.
 Vyhodnocení
 * Cena - 1 - Platí se prakticky jen za provoz bota
 * Implementace - 2 - Strategie jednoduchá, risk management jednoduchý. Vlastní backtesting, nutno sbírat vlastní data.
 * Naučení - 0 - Triviální
 * Provoz - 0 - Lze plně automatizovaný
-* Zisk - 10 - Nedokáže vygenerovat $2000 měsíčně, viz škálovatelnost
+* Zisk - 100 - Nedokáže vygenerovat $2000 měsíčně, viz škálovatelnost
 * Rizika - 2 - Kratký čas na trhu. Jediné riziko je koupení pozdě a chycení v dumpu - stop loss. Nicméně je zde riziko nedostatečného backtestování z důvodů nedostupnosti dat.
-* Škálovatelnost - 10 - Pumpy jsou buď fake nebo velmi malou likviditu, volume zpravidla v rozmezí stovek $, výjimečně tisíce. Uvážení, že se uděje 1, max 2 pumpy za týden, jsou týdenní výdelky v rámci desítek $ a neexistuje způsob, jak to škálovat
+* Škálovatelnost - 100 - Pumpy jsou buď fake nebo velmi malou likviditu, volume zpravidla v rozmezí desítek, max stovek $. Uvážení, že se uděje 1, max 2 pumpy za týden, jsou týdenní výdelky v rámci desítek $ a neexistuje způsob, jak to škálovat. V obou případech Raydium i CEX.
 
 ## New listing
 * (+) Automatizovatelné, vlastní
@@ -259,7 +261,7 @@ Působí to jako taková geekovina, hračičkování. Láká mě to, ale pragmat
 |DEX liquid min  - manual| 0  | 5  | 8  | 10 | 10 | 10 | 10 | 53 | 43 | 33 |
 |Arbitrage       - vl.bot| 1  | 7  | 2  | 0  | 5  | 3  | 5  | 23 | 18 | 13 |
 |Arbitrage       - manual| 0  | 1  | 2  | 10 | 10 | 10 | 10 | 43 | 33 | 23 |
-|Pump bot        - vl.bot| 1  | 2  | 0  | 0  | 10 | 2  | 10 | 25 | 15 |  5 |
+|~~Pump bot    - vl.bot~~| 1  | 2  | 0  | 0  | 100| 2  | 100|!205| XX | XX |
 |New listing     - vl.bot| 1  | 4  | 1  | 0  | 5  | 2  | 3  | 16 | 13 |  8 |
 |Market making   - bot?  | 1  | 1? | 8  | 0  | 6  | 4  | 4  | 26?| 22 | 16?|
 |Sniping         - bot?  | 1? | 1  | 3  | 2? | 1? | 10?| 3  | 21?| 18 | 17?|

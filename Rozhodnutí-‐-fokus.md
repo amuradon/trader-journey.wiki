@@ -196,9 +196,9 @@ Vyhodnocení
 * Implementace - 2 - Strategie jednoduchá, indikátory netřeba, risk management jednoduchý. Vlastní backtesting, nutno sbírat vlastní data.
 * Naučení - 0 - Triviální
 * Provoz - 0 - Lze plně automatizovaný
-* Zisk - 100 - Nedokáže vygenerovat $2000 měsíčně, viz škálovatelnost
+* Zisk - 10- Nedokáže vygenerovat $2000 měsíčně, viz škálovatelnost
 * Rizika - 2 - Kratký čas na trhu. Jediné riziko je koupení pozdě a chycení v dumpu - stop loss. Nicméně je zde riziko nedostatečného backtestování z důvodů nedostupnosti dat.
-* Škálovatelnost - 100 - Pumpy jsou buď fake nebo velmi malou likviditu, volume zpravidla v rozmezí desítek, max stovek $. Uvážení, že se uděje 1, max 2 pumpy za týden, jsou týdenní výdelky v rámci desítek $ a neexistuje způsob, jak to škálovat. V obou případech Raydium i CEX.
+* Škálovatelnost - 10 - Pumpy jsou buď fake nebo velmi malou likviditu, volume zpravidla v rozmezí desítek, max stovek $. Uvážení, že se uděje 1, max 2 pumpy za týden, jsou týdenní výdelky v rámci desítek $ a neexistuje způsob, jak to škálovat. V obou případech Raydium i CEX. Ale když se podaří chytit pumpované tokeny z order book - neobvyklý sell limit order, dokážu chytit víc různých pumpů? Potom by tam škálovatelnost byla jinačí.
 
 ## New listing
 * (+) Automatizovatelné, vlastní
@@ -262,7 +262,7 @@ Působí to jako taková geekovina, hračičkování. Láká mě to, ale pragmat
 |DEX liquid min  - manual| 0  | 5  | 8  | 10 | 10 | 10 | 10 | 53?| 43 | 33 |
 |Arbitrage       - vl.bot| 1  | 7  | 2  | 0  | 5  | 3  | 5  | 23?| 18 | 13 |
 |Arbitrage       - manual| 0  | 1  | 2  | 10 | 10 | 10 | 10 | 43?| 33 | 23 |
-|~~Pump bot    - vl.bot~~| 1  | 2  | 0  | 0  | 100| 2  | 100|!205| XX | XX |
+|~~Pump bot    - vl.bot~~| 1  | 2  | 0  | 0  | 10 | 2  | 10 | 25 | 15 |  5? |
 |New listing     - vl.bot| 1  | 3  | 1  | 0  | 5  | 2  | 3  | 15 | 12 |  7 |
 |Market making   - bot?  | 1  | 1? | 8  | 0  | 6  | 4  | 4  | 26?| 22 | 16?|
 |Sniping         - bot?  | 1? | 1  | 3  | 2? | 1? | 10?| 3  | 21?| 18 | 17?|

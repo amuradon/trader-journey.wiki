@@ -26,14 +26,21 @@ HODL stále platí, nicméně existují i výhodnější varianty. Futures sign�
 * (-) Částečně automatizovatelné (nejsou REST API pro DI, jen hedge - logika složitá)
 * (-) Nerealizovatelné do 2 týdnů
 * (+) Měsíční ROI cca 30%, může to vydělat $2000
-* (+) Nespolehlivé
+* (+) Spolehlivé
 * (+) Backtesting lze, ale netriviální a do jisté míry nepřesný
 * (+) Forwardtesting implementovat lze celkem snadno
 * (+) Efektivní risk management - spot, futures trading na MEXC (0% maker fees)
 * (+) Lze real-time hedge reakce
 * (-) Škálovat pouze investovanou částkou
 
-Problém je tady testování. Backtesting nelze vůbec, forwardtesting při nízkých částkách jedině. Navíc tady narážím na problém s automatizací, ten bot by prakticky musel umět tradovat. Ale pak už se otevírá otázka, proč se Dual Investmentem potom vůbec zabývat. Obsahuje větší riziko, které nejsou snadno řešitelná, např. úplná absence REST API na ByBit, který má největší rates. Například jako risk management mě napadl spot nebo futures bot, který otevírá, zavírá pozice okolo Target Price, ale tam je reálné velké riziko oscilace okolo Target Price, což prakticky vymlátí veškeré výdělky na poplatcích. A i tak hodnota oproti HODL je diskutabilní. Pak je otázka, jestli by nešlo vhodně nakombinovat s Options, ale je spíš Dual Investment hedging k Options, respektive arbitráž.
+Dá se celkem dobře hedgovat se spot nebo futures tradingem na MEXC, kde jsou 0% maker fees a nízké taker pro případ. Options hedging by se také dal asi vymyslet. Sice denně lze udělat okolo 1%, lze investovat velké částky, třeba i $10000, ž čehož je to $100 denně, tzn $3000 měsíčně bez compoundingu! Navíc s úspěšným hedging je to prakticky very low risk. Ale důležitý aspekt pořád je, že potřebuji 2x prostředků, druhou polovinu pro hedging. Abych netratil na případném vzestupu, protože při HODL bych třeba vlastnil 2 BTC, tak 1 BTC dám do loan a s půjčenými prostředky budu tradovat.
+Cena - 1 - Platí se prakticky jen za provoz bota
+Implementace - 3 - Pokrývá hedge bota, dual investment je triviální
+Naučení - 1 - Pokrývá hedge bota, dual investment je triviální
+Provoz - 3 - Pokrývá dual investment, na který zpravidla není REST API, tudíž musí být manuální. Ale co options trading?
+Zisk - 5 - Dokáže vygenerovat $2000 měsíčně spolehlivě
+Rizika - 1 - Prakticky jen v případě oscilace hedge bota okolo target ceny 
+Škálovatelnost - 10 - Částkou, různé tokeny, burzy, ale stále okolo 1% denně. Hedge bot strategie může i vydělávat (market making, grid, futures, arbitráž)
 
 ## ~~DEX Liquidity mining / yield farming~~
 * (+) Automatizovatelné (přelévání tokenů podle pohybu trhu)
@@ -227,24 +234,28 @@ APY to nemá vyšší než liquidity mining, dual investment, arbitráž či sig
 Nezdá se být dostatečně výdělečný jako zdroj příjmu. Maximálně přivýdělek. Navíc u většiny projektů se jedná o nemalé vstupní investice do tokenu nebo HW, který ještě mnohokrát specializovaný pro daný projekt a poměrně drahý. V případě, že ten projekt selže, HW je k ničemu.
 Působí to jako taková geekovina, hračičkování. Láká mě to, ale pragmaticky to je teď (prosinec 2024) blbost. Je to HW, OS Linux, Docker, Raspberry Pi atd. Vím, že se tam něco vysere a budu to muset řešit a ladit i několik týdnů! To se za těch drobných nevyplatí. Navíc u některých je složitá automatizace.
 
-|Cesta                   |Cena|Impl|Nauč|Prvz|Výns|Rizk|Škál|Celk| 1* |
-|------------------------|----|----|----|----|----|----|----|----|----|
-|Futures trading - bot   | 5  | 3  | 10 | 0  | 1  | 4  | 0  | 23 | 22 |
-|Futures trading - vl.bot| 1  | 10 | 10 | 0  | 1  | 4  | 0  | 26 | 25 |
-|Futures trading - manual| 0  | 2  | 8  | 7  | 2  | 6  | 2  | 27 | 23 |
-|Options trading - vl.bot| 1  | 3  | 5  | 0  | 4  | 4  | 5  | 23 | 14 |
-|Options trading - manual| 0  | 2  | 5  | 5  | 4  | 6  | 5  | 27 | 18 |
-|CEX liquid min  - vl.bot| 1  | 5  | 2  | 0  | 8  | 4  | 10 | 30 | 12 |
-|DEX liquid min  - vl.bot| 1  | 10 | 10 | 0  | 5  | 6  | 7  | 39 | 27 |
-|DEX liquid min  - manual| 0  | 5  | 8  | 10 | 10 | 10 | 10 | 53 | 33 |
-|Arbitrage       - vl.bot| 1  | 7  | 2  | 0  | 5  | 3  | 5  | 23 | 13 |
-|Arbitrage       - manual| 0  | 1  | 2  | 10 | 10 | 10 | 10 | 43 | 23 |
-|Pump bot        - vl.bot| 1  | 3  | 1  | 0  | 1  | 8  | 8  | 22 | 13 |
-|New listing     - vl.bot| 1  | 4  | 1  | 0  | 5  | 2  | 5  | 18 |  8 |
-|Market making   - bot?  | 1  | 1? | 8  | 0  | 6  | 4  | 4  | 26?| 16?|
-|Sniping         - bot?  | 1? | 1  | 3  | 2? | 1? | 10?| 3  | 21?| 17?|
+|Cesta                   |Cena|Impl|Nauč|Prvz|Zisk|Rizk|Škál|Celk| A* | B* |
+|------------------------|----|----|----|----|----|----|----|----|----|----|
+|Dual investment - bot   | 1  | 3  | 1  | 3  | 5  | 1  | 10 | 24 | 14 |  9 |
+|Futures trading - bot   | 5  | 3  | 10 | 0  | 1  | 4  | 0  | 23 | 23 | 22 |
+|Futures trading - vl.bot| 1  | 10 | 10 | 0  | 1  | 4  | 0  | 26 | 26 | 25 |
+|Futures trading - manual| 0  | 2  | 8  | 7  | 2  | 6  | 2  | 27 | 25 | 23 |
+|Options trading - vl.bot| 1  | 3  | 5  | 0  | 4  | 4  | 5  | 23 | 18 | 14 |
+|Options trading - manual| 0  | 2  | 5  | 5  | 4  | 6  | 5  | 27 | 22 | 18 |
+|CEX liquid min  - vl.bot| 1  | 5  | 2  | 0  | 8  | 4  | 10 | 30 | 20 | 12 |
+|DEX liquid min  - vl.bot| 1  | 10 | 10 | 0  | 5  | 6  | 7  | 39 | 32 | 27 |
+|DEX liquid min  - manual| 0  | 5  | 8  | 10 | 10 | 10 | 10 | 53 | 43 | 33 |
+|Arbitrage       - vl.bot| 1  | 7  | 2  | 0  | 5  | 3  | 5  | 23 | 18 | 13 |
+|Arbitrage       - manual| 0  | 1  | 2  | 10 | 10 | 10 | 10 | 43 | 33 | 23 |
+|Pump bot        - vl.bot| 1  | 3  | 1  | 0  | 1  | 8  | 8  | 22 | 14 | 13 |
+|New listing     - vl.bot| 1  | 4  | 1  | 0  | 5  | 2  | 5  | 18 | 13 |  8 |
+|Market making   - bot?  | 1  | 1? | 8  | 0  | 6  | 4  | 4  | 26?| 22 | 16?|
+|Sniping         - bot?  | 1? | 1  | 3  | 2? | 1? | 10?| 3  | 21?| 18 | 17?|
 
-A* - bez škálovatelnosti a výnosů. Pro prvotní strategie se nezaměřuji tolik na škálovatelnost a výnosy jako na nižší rizika a jednoduchý vstup. 
+Pro prvotní strategie se nezaměřuji tolik na škálovatelnost a výnosy jako na nižší rizika a jednoduchý vstup. 
+A* - bez uvažování škálovatelnosti
+B* - bez uvažování škálovatelnosti a zisku
+
 * Implementace zahrnuje nástroj i strategii. Pokud se jedná o bota, většinou je myšlen vlastní, pokud není uvedeno jinak níže
 ** Hummingbot nepřichází v úvahu, je to sračka, jako spousta dalších.
 ** Futures trading bot - využití existujících botů, např. i jen TradingView

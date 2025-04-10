@@ -34,13 +34,13 @@ HODL stále platí, nicméně existují i výhodnější varianty. Futures sign�
 * (-) Škálovat pouze investovanou částkou
 
 Dá se celkem dobře hedgovat se spot nebo futures tradingem na MEXC, kde jsou 0% maker fees a nízké taker pro případ. Options hedging by se také dal asi vymyslet. Sice denně lze udělat okolo 1%, lze investovat velké částky, třeba i $10000, ž čehož je to $100 denně, tzn $3000 měsíčně bez compoundingu! Navíc s úspěšným hedging je to prakticky very low risk. Ale důležitý aspekt pořád je, že potřebuji 2x prostředků, druhou polovinu pro hedging. Abych netratil na případném vzestupu, protože při HODL bych třeba vlastnil 2 BTC, tak 1 BTC dám do loan a s půjčenými prostředky budu tradovat.
-Cena - 1 - Platí se prakticky jen za provoz bota
-Implementace - 3 - Pokrývá hedge bota, dual investment je triviální
-Naučení - 1 - Pokrývá hedge bota, dual investment je triviální
-Provoz - 3 - Pokrývá dual investment, na který zpravidla není REST API, tudíž musí být manuální. Ale co options trading?
-Zisk - 5 - Dokáže vygenerovat $2000 měsíčně spolehlivě
-Rizika - 1 - Prakticky jen v případě oscilace hedge bota okolo target ceny 
-Škálovatelnost - 10 - Částkou, různé tokeny, burzy, ale stále okolo 1% denně. Hedge bot strategie může i vydělávat (market making, grid, futures, arbitráž)
+* Cena - 1 - Platí se prakticky jen za provoz bota
+* Implementace - 4 - Pokrývá hedge bota a backtesting, dual investment je triviální
+* Naučení - 2 - Pokrývá hedge bota, dual investment je triviální
+* Provoz - 3 - Pokrývá dual investment, na který zpravidla není REST API, tudíž musí být manuální. Ale co options trading?
+* Zisk - 5 - Dokáže vygenerovat $2000 měsíčně spolehlivě
+* Rizika - 1 - Prakticky jen v případě oscilace hedge bota okolo target ceny 
+* Škálovatelnost - 8 - Částkou, různé tokeny, burzy, ale stále okolo 1% denně. Hedge bot strategie může i vydělávat (market making, grid, futures, arbitráž)
 
 ## ~~DEX Liquidity mining / yield farming~~
 * (+) Automatizovatelné (přelévání tokenů podle pohybu trhu)
@@ -56,8 +56,8 @@ Rizika - 1 - Prakticky jen v případě oscilace hedge bota okolo target ceny
 Dost podobné DI. Problém je tady testování a impermanent loss. Backtesting nelze vůbec, forwardtesting při nízkých částkách jedině. Navíc tady narážím na problém s automatizací, ten bot by prakticky musel umět tradovat. Ale pak už se otevírá otázka, proč se tím potom vůbec zabývat. Obsahuje větší riziko, které nejsou snadno řešitelná a všechno bych si asi musel naprogramovat sám.
 Myslel jsem si, že impermanent loss je větší vliv. Hodil jsem si to do kalkulátoru a při pohybu token A 50% a token B -50% je impermanent loss 13,4%, což je částka, kterou u vysokých APY cca 1000% mám vydělanou za 5 dní a ne často se stane, že to tolik uletí, i když u malých tokenů je to možné. Určitě by bylo vhodnější mít bota, který hlídá pohyby a tokeny vyndá při nějaké threshold. V pokročilejší fázi předvídat trh. Plus ještě se dá implementovat volatility hedging ve formě options, pokud aspoň jeden z tokenů má někde options (BTC, ETH, SOL, BNB, XRP, TON, NEAR...). Další riziko jsou poměrně vysoké poplatky za swapy a ještě poplatky za transakce samotné (obzvlášť ETH, při přesunu 50 USDT mě transakce stála USDT, na BNB 1 USDT !)
 
-## CEX Liquidity mining (Hummingbot miner)
-* (+) Automatizovatelné
+## CEX Liquidity mining (Hummingbot Miner)
+* (+) Automatizovatelné, vlastní
 * (-) Nerealizovatelné do 2 týdnů
 * (+) Měsíční ROI cca 30-60%, může to vydělat $2000, omezené dostupnými týdenními prostředky
 * (+) Spolehlivé
@@ -67,7 +67,14 @@ Myslel jsem si, že impermanent loss je větší vliv. Hodil jsem si to do kalku
 * (+) Lze real-time reakce
 * (-) Velmi málo škálovatelné - pouze investovanou částkou, omezené dostupnými týdenními prostředky
 
-Implementace - Celkem složitá. Potřeba si implementovat vlastní backtesting, ale se syntetickými generovanými daty, tudíž bude do jisté míry nepřesný, protože order book a trades historická data nejsou k dispozici.
+Vyhodnocení:
+* Cena - 1 - Platí se prakticky jen za provoz bota
+* Implementace - 7 - Strategie středně, risk management složitější. Potřeba si implementovat vlastní backtesting (o něco složitější než DI), ale se syntetickými generovanými daty, tudíž bude do jisté míry nepřesný, protože order book a trades historická data nejsou k dispozici.
+* Naučení - 2 - Pokrývá strategii, CEX LM a bot celkem triviální
+* Provoz - 0 - Lze plně automatizovaný
+* Zisk - 5 - Dokáže vygenerovat $2000 měsíčně celkem spolehlivě
+* Rizika - 5 - V případě velké volatility. Čím blíže k mid-price, tím větší výdělky, ale větší riziko z volatility. Některé tokeny lze hedgovat pomocí perpetual futures či cross-exchange market making nebo arbitráž
+* Škálovatelnost - 10 - Celkem dost omezený počet kampaní a skoro půlka nemá denně ani 1% v průměru, protože ještě záleží na soutěžení s ostatními. Maximálně potom těžit z market making, ale v případě tokenů s malou likviditou spíš ne. 
 
 ## Options trading (straddle)
 * (-) Sice automatizovatelné, ale potřeba implementovat sám a předvídat trh
@@ -202,10 +209,13 @@ Boty z pump-bot.com kupovat nebudu. Je to triviální implementace za tu cenu. N
 
 Má to jednu obrovskou výhodu oproti trading, díky typickému pump po listingu je tam vždy skok ceny nahoru, tudíž win rate je podstatně větší. Díky botu se dají rizika výrazně zredukovat.
 V rámci tohoto uvažuji pouze CEX, protože DEX je příliš nebezpečný - token nelze prodat, 100% tax / fee, rug pull.
-Boty z pump-bot.com kupovat nebudu. Je to triviální implementace za tu cenu. Navíc vlastní bot si můžu vylepšovat, jak chci.
-**Implementace:** manuální režim - hlidani zacatku, posilani buy a sell limit order, slippage, stop loss, take profit, potom pokročilé - automatické zjišťování nových listing a časování bota, analýza z CMC a CoinGecko, případně blockchainu, nákup předem na DEX pokud existuje, sbírat data z každého listing, backtesting
-**Rizika:** znám pump dopředu, dá se implementovat efektivní risk management, dostatečná likvidita
-**Škálovatelnost:** dostatečná likvidita, spousty příležitostí za den
+* Cena - 1 - Platí se prakticky jen za provoz bota
+* Implementace - 4 - Strategie jednoduchá, risk management střední. Vlastní backtesting, nutno sbírat vlastní data.
+* Naučení - 1 - Pokrývá risk management, strategie a bot triviální
+* Provoz - 0 - Lze plně automatizovaný
+* Zisk - 5 - Dokáže vygenerovat $2000 měsíčně celkem spolehlivě
+* Rizika - 2 - Kratký čas na trhu. Jediné riziko je koupení pozdě a chycení v dumpu - stop loss. Nicméně je zde riziko nedostatečného backtestování z důvodů nedostupnosti dat.
+* Škálovatelnost - 3 - Až několik listingů denně na MEXC či jiných burzách. Z každého se dá udělat aspoň 15%, nicméně je třeba být opatrný s velikostí. $1000 už bude mít větší rizikový profil než $100, ale to je stále $15 z listingu. Ale jiné tokeny jsou zase schopné udělat 5x. Plus futures listingy, Binance listing, delisting
 
 ## ~~Vlastní memecoin~~
 (-) Nelze automatizovat
@@ -236,19 +246,19 @@ Působí to jako taková geekovina, hračičkování. Láká mě to, ale pragmat
 
 |Cesta                   |Cena|Impl|Nauč|Prvz|Zisk|Rizk|Škál|Celk| A* | B* |
 |------------------------|----|----|----|----|----|----|----|----|----|----|
-|Dual investment - bot   | 1  | 3  | 1  | 3  | 5  | 1  | 10 | 24 | 14 |  9 |
+|Dual investment - bot   | 1  | 4  | 2  | 3  | 5  | 1  | 8  | 23 | 16 | 11 |
 |Futures trading - bot   | 5  | 3  | 10 | 0  | 1  | 4  | 0  | 23 | 23 | 22 |
 |Futures trading - vl.bot| 1  | 10 | 10 | 0  | 1  | 4  | 0  | 26 | 26 | 25 |
 |Futures trading - manual| 0  | 2  | 8  | 7  | 2  | 6  | 2  | 27 | 25 | 23 |
 |Options trading - vl.bot| 1  | 3  | 5  | 0  | 4  | 4  | 5  | 23 | 18 | 14 |
 |Options trading - manual| 0  | 2  | 5  | 5  | 4  | 6  | 5  | 27 | 22 | 18 |
-|CEX liquid min  - vl.bot| 1  | 5  | 2  | 0  | 8  | 4  | 10 | 30 | 20 | 12 |
+|CEX liquid min  - vl.bot| 1  | 7  | 2  | 0  | 5  | 5  | 10 | 30 | 20 | 15 |
 |DEX liquid min  - vl.bot| 1  | 10 | 10 | 0  | 5  | 6  | 7  | 39 | 32 | 27 |
 |DEX liquid min  - manual| 0  | 5  | 8  | 10 | 10 | 10 | 10 | 53 | 43 | 33 |
 |Arbitrage       - vl.bot| 1  | 7  | 2  | 0  | 5  | 3  | 5  | 23 | 18 | 13 |
 |Arbitrage       - manual| 0  | 1  | 2  | 10 | 10 | 10 | 10 | 43 | 33 | 23 |
 |Pump bot        - vl.bot| 1  | 3  | 1  | 0  | 1  | 8  | 8  | 22 | 14 | 13 |
-|New listing     - vl.bot| 1  | 4  | 1  | 0  | 5  | 2  | 5  | 18 | 13 |  8 |
+|New listing     - vl.bot| 1  | 4  | 1  | 0  | 5  | 2  | 3  | 16 | 13 |  8 |
 |Market making   - bot?  | 1  | 1? | 8  | 0  | 6  | 4  | 4  | 26?| 22 | 16?|
 |Sniping         - bot?  | 1? | 1  | 3  | 2? | 1? | 10?| 3  | 21?| 18 | 17?|
 

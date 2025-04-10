@@ -55,7 +55,7 @@
 * Hedge s cross-exchange market making nebo arbitráž
 
 # Ostatní
-
+* Pumps - monitorovat order book pro nelikvidní tokeny - neobyklé sell limit orders
 * SOL pumping - najít adresy, které sledovat
 * Chytat dopad ekonomických zpráv
   * Např. úrokové sazby způsobí volatilitu -> chytit pomocí Options straddle

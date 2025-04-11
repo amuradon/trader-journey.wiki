@@ -17,4 +17,6 @@ V podstatě se jedná o master-slave architekturu, kde není pevný počet agent
 
 Co se týče konektorů, přemýšlel jsem je deploynout samostatně jako microservice, přes kterou by agenti komunikovalo za použití jednotného interface a konektor by to překládal. Na jednu stranu by to mohlo ušetřit datový průtok, protože pro společné burzy a tokeny by se konzumoval jen jednou, ale na druhou stranu by to zbytečně přidávalo další zpoždění v komunikaci a mohlo způsobovat problémy ve škálování, tudíž minimálně ze začátku konektor bude pouze samostatná sdílená knihovna přímo v agentu. Mohu později dojít k potřebě vytvořit samostatný konektor microservice.
 
-![](https://drive.google.com/file/d/12xOgFSeBhtqllUeDseaVDhhGUfTle8PD/view?usp=drive_link)
+![IMG_20250411_094704m](https://github.com/user-attachments/assets/f75b1d3a-faec-4071-a1b3-a572af763e91)
+
+Vzhledem k tomu, že se prakticky jedná pouze o 2 engines minimálně zpočátku umístím vše do jednoho repository. Pokud později bude třeba mohu to rozsekat.

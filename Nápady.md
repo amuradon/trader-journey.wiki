@@ -56,6 +56,7 @@
 
 # Ostatní
 * Pumps - monitorovat order book pro nelikvidní tokeny - neobyklé sell limit orders
+* Swing, trade-reversal, pump/dump trading - monitorovat burzy na velké prudké pumps-n-dumps, protože obvykle to aspoň o něco skočí zpátky. Využít perpetuals pro oba směry?
 * SOL pumping - najít adresy, které sledovat
 * Chytat dopad ekonomických zpráv
   * Např. úrokové sazby způsobí volatilitu -> chytit pomocí Options straddle

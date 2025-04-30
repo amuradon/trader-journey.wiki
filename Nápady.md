@@ -12,6 +12,7 @@
   * Ale ještě to chce prozkoumat na více datech
 * DEX swaps mohou být aktivované pár minut před CEX listing
 * Pozastavení tradování na CEX -> způsobí propad ceny? -> perp short?
+* Polisting tradování - je tam nějaký typický vzorec, který by se dal využít?
 
 # Arbitrage
 * ~~Futures cross-exchange arbitrage~~

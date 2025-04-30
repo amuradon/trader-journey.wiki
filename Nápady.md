@@ -13,6 +13,8 @@
 * DEX swaps mohou být aktivované pár minut před CEX listing
 * Pozastavení tradování na CEX -> způsobí propad ceny? -> perp short?
 * Polisting tradování - je tam nějaký typický vzorec, který by se dal využít?
+  * Např. market making, protože mají větší spread a na MEXC 0% fees
+* Futures listing
 
 # Arbitrage
 * ~~Futures cross-exchange arbitrage~~
@@ -41,6 +43,8 @@
   * DEX liquidity mining
 * Market making na tokenech s velkým spreadem a dostatečnou likviditou (a volatilitou?)
 * Market making v rozmezí kombinovaný s dual investment, ByBit Double win či Options straddle a strangle a jiné
+* Market making v různých soutěžích a kampaních
+  * I vydělat 0 z market making, ale cena z soutěže / kampaně
 
 # Deployment
 * Jako aplikace na Android telefony

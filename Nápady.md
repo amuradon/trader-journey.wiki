@@ -12,9 +12,11 @@
   * Ale ještě to chce prozkoumat na více datech
 * DEX swaps mohou být aktivované pár minut před CEX listing
 * Pozastavení tradování na CEX -> způsobí propad ceny? -> perp short?
-* Polisting tradování - je tam nějaký typický vzorec, který by se dal využít?
+* Post=listing tradování - je tam nějaký typický vzorec, který by se dal využít?
   * Např. market making, protože mají větší spread a na MEXC 0% fees
 * Futures listing
+* Post-listing position - koupit a držet, hlídat stop loss
+  * Spousty tokenů vyleze postupně opravu vysoko, obzvlášť v bull marketu (fear/greed sentiment?)
 
 # Arbitrage
 * ~~Futures cross-exchange arbitrage~~

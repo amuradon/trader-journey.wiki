@@ -47,7 +47,7 @@
   * I vydělat 0 z market making, ale cena z soutěže / kampaně
 
 # Deployment
-* Jako aplikace na Android telefony
+* ~~Jako aplikace na Android telefony~~
 
 # Dual investment
 * Hedging se spot, futures nebo options trading
@@ -71,3 +71,5 @@
 * Analyzovat a hledat události, které mají spolehlivý vliv na tokeny (např. Binance (de)listing, ekonomické zprávy atd.)
 * Po raketovém změně ceny (hlavně vzrůst) nastává zpravidla přetočení v opačný směr, čehož se dá taky dobře využít
 * Využívat neefektivit mezi loans - půjčit si token A za 2% a půjčit ho za 10%
+* Sledovat akce top holders (např. TRUMP) a podle toho tradovat
+  * Jedná so o lidi z projektu či velmi blízkého okolí, mají více informací a dříve. Prodávají -> nejspíš padne cena, kupují -> cena půjde nejspíš nahoru

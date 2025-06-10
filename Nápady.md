@@ -19,6 +19,7 @@
   * Spousty tokenů vyleze postupně opravu vysoko, obzvlášť v bull marketu (fear/greed sentiment?)
   * Pokud dokážu koupit token opravdu za nízkou cenu (např. umístění agenta na Akamai cloud, kde je MEXC), můžu půlku prodat jako new listing trade a druhou půlku držet, kam až token vyleze
 * Má čas zalistování nějaký vliv na průběh?
+* Dynamicky počítat velikost buy orderu podle volume v order book
 
 # Arbitrage
 * ~~Futures cross-exchange arbitrage~~

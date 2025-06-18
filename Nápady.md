@@ -22,6 +22,8 @@
 * Dynamicky počítat velikost buy orderu podle volume v order book
 * Nejtradovat 1. minutu, ale až > 10 min., > 1h?
 * Jiné burzy nefalšují tolik listing cenu jako MEXC?
+* Ohlášení (de)listing má nějaký vliv na cenu na jiné burze, např. MEXC?
+* X, Telegram, Discord a jiné zprávy tokeny mají vliv na cenu?
 
 # Arbitrage
 * ~~Futures cross-exchange arbitrage~~

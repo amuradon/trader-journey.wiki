@@ -55,3 +55,9 @@
 * Využívat neefektivit mezi loans - půjčit si token A za 2% a půjčit ho za 10%
 * Sledovat akce top holders (např. TRUMP) a podle toho tradovat
   * Jedná so o lidi z projektu či velmi blízkého okolí, mají více informací a dříve. Prodávají -> nejspíš padne cena, kupují -> cena půjde nejspíš nahoru
+* TradingView connector na burzy
+* Jira addons
+  * Configuration-as-code
+  * Testing
+  * další
+* 

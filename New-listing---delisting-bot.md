@@ -27,8 +27,10 @@
       * Gauges
       * Fundamental
       * Prakticky vše zde uvedené
-  * Jaký blockchain, kategorie, trading jinde (DEX + CEX)
-  * Pohyby na blockchainu (na burzu, objem, rychlost, změna)
+  * Jaký blockchain, kategorie
+  * Trading jinde (DEX + CEX)
+    * Neudělá žádný velký runup? (arbitrážisti rychle srovnají)
+  * On-chain pohyby na blockchainu (na burzu, objem, rychlost, změna, poměr)
   * Fundamental (social, zprávy, komunita, aktivita, repository, analýza kódu)
 * Současně více tokenů
 * Logging, informace do webu
@@ -84,6 +86,9 @@
 * AI asistent
 
 # Hypotézy
+* Co způsobuje, že některé tokeny vyletí, jiné ne?
+  * Např. ICED 5.7.2025 až 10000x, ale to mohla být anomálie, spíš ověřovat reálnější jako 2 - 5x
+  * Nějaká pozitivní zpráva uvolněna těsně před nebo po listingu
 * ICO, IDO, IEO, Presales
   * Koupit dobré tokeny ještě v presale. Např. teď mám ještě možnost koupit GBCK v presale na Spores za $0,1. Zítra se bude obchodovat na MEXC od 13:00
   * Monitorovat launchpady a nakoupit za lepší ceny, pak dumpnout na CEX

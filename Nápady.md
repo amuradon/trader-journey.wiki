@@ -71,4 +71,5 @@
   * Arbitráž
 * TradingView Connector na burzy 
 * TradingView signály z futures a pump group (integrace)
-* 
+* Okopírovat ChainGPT přes ChatGPT (nebo jinou AI)
+* Futures signály validovat přes AI -> pak trading či přeprodej

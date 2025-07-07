@@ -57,6 +57,9 @@ Recenze burz
 * Z pohledu new listing
 * Šířit na sociálních médiích, Reddit
 
+Porovnání listingů na burzách
+* Affiliate links
+
 Recenze různých nástrojů
 * Kterou jsou použitelné pro moje účely
 * TradingView ?, ChatGPT ?, AWS, Quarkus, cokoliv
@@ -66,6 +69,13 @@ Recenze různých nástrojů
 Porovnání crypto trading botů
 * Z pohledu new listing trading
 * Affiliate links ?
+
+Více článků o těch samých nástrojích
+* Burza - recenze, o listingu, jak pracovat z burzou, významný listing, novinky, akce, cokoliv
+* TradingView - o PineScriptu, grafech, indikátorech, alertech, cokoliv
+* Blockchain data - porovnání, užitečnost, integrace
+* Boti - porovnání (s mým), integrace, slevy, akce
+* Affiliate links
 
 Jakékoliv zjištění
 * Affiliate links

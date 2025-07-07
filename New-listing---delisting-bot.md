@@ -1,5 +1,4 @@
 # Bot
-* Zavřít Github repo
 * MVP produkční k prodeji
   * Licenční klíče
     * Omezení $ podle zakoupené licence
@@ -34,7 +33,12 @@
 * Analýza tokenů do Telegram kanálu, ale i UI
   * Nejdřív ručně, potom s pomocí AI
 
-
+# Rozjezd
+* Zavřít Github repo
+* Terms & conditions -> AI
+* Webovky -> AI, okopírovat PumpBot
+* Platby -> Stripe
+* Licence -> měsíční, půlroční ?, roční ? fluktuace lidí (FOMO: nadšení -> zklamání -> odliv)
 
 # Marketing
 * Medium články, Youtube, TikTok videa o neskutečných pumpech vedoucí k mému řešení -> web
@@ -43,7 +47,27 @@
 * Reklamy
   * Instagram, Google, FB, X, Telegram
 * Poslat přímou zprávu členům PumpBot TG chatu
+* Recenze knih na Medium a sdílet v Amazon hodnocení
+* Affiliate links na burzy
+* Kanály
+  * Medium
+  * YouTube
+  * TikTok
+  * Discord
+  * Telegram
+  * Facebook
+  * Instagram
+  * X
+  * Minimálně 1x týdně nějaký příspěvek, i třeba jen přesdílení něčeho zajímavého
+  * Sdílet šílené listing pumpy - X-násobek -> vyvolat FOMO
+* Affiliate program pro bota
 
+# Příbuzné služby (n. v botovi)
+* Listing signály s analýzou
+* Backtesting (data)
+* Forward testing ?
+* Charts na sek intervalech
+* AI asistent
 
 # Hypotézy
 * ICO, IDO, IEO, Presales

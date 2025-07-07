@@ -57,6 +57,7 @@
 * Reklamy
   * Instagram, Google, FB, X, Telegram
 * Poslat přímou zprávu členům PumpBot TG chatu
+  * Ale ať si mě nespojí v PumpBot či Crypticorn TG nebo Discord kanálu -> 2 účty? Alias?
 * Recenze knih na Medium a sdílet v Amazon hodnocení
 * Affiliate links na burzy a jiné nástroje (TradingView, Glassnode ...)
 * Kanály

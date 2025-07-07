@@ -50,6 +50,7 @@
 * Licence -> měsíční, půlroční ?, roční ? fluktuace lidí (FOMO: nadšení -> zklamání -> odliv)
 
 # Marketing
+* Postupný - nechci stovky uživatelů najednou
 * Medium články, Youtube, TikTok videa o neskutečných pumpech vedoucí k mému řešení -> web
 * Sdílet na Medium, Reddit, Stackoverflow, X, FB, Instagram, Youtube, TikTok...
   * Zaplatit outsource k šíření?

@@ -1,4 +1,4 @@
-* ** Prodej Listing bota**
+* **Prodej Listing bota**
 * Přeprodej copy trading mezi burzami
 * Přeprodej signálů
   * pump

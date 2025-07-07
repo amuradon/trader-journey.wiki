@@ -3,6 +3,9 @@
 - Nejaky marketing? -> pozdeji?
 
 # Personal development
+
+Dá se personal development a spirituality nějak zpeněžit? Je to třeba? Mohou to být podpůrná témata?
+
 Personal development
 - kazdy se rozviji - vedome ci nevedome
 - vedome ve smeru kam chci, kazdy muze

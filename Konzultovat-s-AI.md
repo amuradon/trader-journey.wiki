@@ -28,4 +28,10 @@
   * Moje pochybnosti a obavy
 * Psát recenze knih na blog a sdílet v Amazon recenzích, abych přitáhl lidi na můj blog?
 * Dá se něco vydělat na tap-to-earn?
-
+* Žurnály
+* Trading poznámky a data
+* Uvažování ohledně podniku
+  * Rozjezd
+  * Jakýkoliv problém, změna, vylepšení a jejich řešení
+* Jako mentor, partner, pomocník, zaměstnanec, konzultant, odborník
+* Vyzkoušet Bybit TraderGPT

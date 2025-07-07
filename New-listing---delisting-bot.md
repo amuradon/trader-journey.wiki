@@ -20,6 +20,13 @@
   * L2 data
     * Sell / buy pressure
   * AI analýzou a asistentem
+    * Předlistovací analýza tokenu
+    * Polistovačí analýza tokenu a trading
+      * Candlestick a chart patterns
+      * Volume
+      * Gauges
+      * Fundamental
+      * Prakticky vše zde uvedené
   * Jaký blockchain, kategorie, trading jinde (DEX + CEX)
   * Pohyby na blockchainu (na burzu, objem, rychlost, změna)
   * Fundamental (social, zprávy, komunita, aktivita, repository, analýza kódu)
@@ -32,8 +39,10 @@
 * Telegram integrace - aplikace?
 * Analýza tokenů do Telegram kanálu, ale i UI
   * Nejdřív ručně, potom s pomocí AI
+* SaaS
 
 # Rozjezd
+* MVP pro prodej
 * Zavřít Github repo
 * Terms & conditions -> AI
 * Webovky -> AI, okopírovat PumpBot
@@ -44,6 +53,7 @@
 * Medium články, Youtube, TikTok videa o neskutečných pumpech vedoucí k mému řešení -> web
 * Sdílet na Medium, Reddit, Stackoverflow, X, FB, Instagram, Youtube, TikTok...
   * Zaplatit outsource k šíření?
+  * Nejen vlastní vlákna, ale reagovat i na ostatní jako řešení jejich problému
 * Reklamy
   * Instagram, Google, FB, X, Telegram
 * Poslat přímou zprávu členům PumpBot TG chatu
@@ -60,6 +70,8 @@
   * X
   * Minimálně 1x týdně nějaký příspěvek, i třeba jen přesdílení něčeho zajímavého
   * Sdílet šílené listing pumpy - X-násobek -> vyvolat FOMO
+    * Nejdřív jen z burzy
+    * Potom i vlastní profit, pokud bude
 * Affiliate program pro bota
 
 # Příbuzné služby (n. v botovi)
@@ -91,7 +103,14 @@
   * Pokud dokážu koupit token opravdu za nízkou cenu (např. umístění agenta na Akamai cloud, kde je MEXC), můžu půlku prodat jako new listing trade a druhou půlku držet, kam až token vyleze
 * Má čas zalistování nějaký vliv na průběh?
 * Dynamicky počítat velikost buy orderu podle volume v order book
-* Nejtradovat 1. minutu, ale až > 10 min., > 1h?
+* Netradovat 1. minutu, ale až > 10 min., > 1h?
 * Jiné burzy nefalšují tolik listing cenu jako MEXC?
-* Ohlášení (de)listing má nějaký vliv na cenu na jiné burze, např. MEXC?
+* Ohlášení (de)listing má nějaký vliv na cenu na jiné burze, např. MEXC? V čas ohlášení, ne listingu
 * X, Telegram, Discord a jiné zprávy tokeny mají vliv na cenu?
+* Má vliv?
+  * Fear x Greed
+  * Bitcoin run
+  * Ekonomické zprávy
+  * Geopolitická situace, zprávy
+* Změny a jejich frekvence v order book či tradech (L2) může signalizovat budoucí průběh?
+* 

@@ -63,6 +63,13 @@ Recenze různých nástrojů
 * Affiliate linky, kde to jde
 * Šířit na sociálních médiích, Reddit
 
+Porovnání crypto trading botů
+* Z pohledu new listing trading
+* Affiliate links ?
+
+Jakékoliv zjištění
+* Affiliate links
+
 Scammers everywhere
 
 Economic news 

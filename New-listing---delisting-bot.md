@@ -48,7 +48,7 @@
   * Instagram, Google, FB, X, Telegram
 * Poslat přímou zprávu členům PumpBot TG chatu
 * Recenze knih na Medium a sdílet v Amazon hodnocení
-* Affiliate links na burzy
+* Affiliate links na burzy a jiné nástroje (TradingView, Glassnode ...)
 * Kanály
   * Medium
   * YouTube

@@ -43,7 +43,9 @@
 
 # Ostatní
 * Pumps - monitorovat order book pro nelikvidní tokeny - neobyklé sell limit orders
+  * Může být pump někde obchodován na futures - long/short
 * Swing, trade-reversal, pump/dump trading - monitorovat burzy na velké prudké pumps-n-dumps, protože obvykle to aspoň o něco skočí zpátky. Využít perpetuals pro oba směry?
+* Momentum day trading - skenování gainers, menší caps $100M - 1B
 * SOL pumping - najít adresy, které sledovat
 * Chytat dopad ekonomických zpráv
   * Např. úrokové sazby způsobí volatilitu -> chytit pomocí Options straddle
@@ -55,6 +57,7 @@
 * Využívat neefektivit mezi loans - půjčit si token A za 2% a půjčit ho za 10%
 * Sledovat akce top holders (např. TRUMP) a podle toho tradovat
   * Jedná so o lidi z projektu či velmi blízkého okolí, mají více informací a dříve. Prodávají -> nejspíš padne cena, kupují -> cena půjde nejspíš nahoru
+* Obchodovat opak než někteří "guru" radí
 * Jira addons
   * Configuration-as-code
   * Testing

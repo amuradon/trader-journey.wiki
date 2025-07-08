@@ -50,6 +50,7 @@
 * Webovky -> AI, okopírovat PumpBot
 * Platby -> Stripe
 * Licence -> měsíční, půlroční ?, roční ? fluktuace lidí (FOMO: nadšení -> zklamání -> odliv)
+  * Ze začátku jen free beta do $20?
 
 # Marketing
 * Postupný - nechci stovky uživatelů najednou

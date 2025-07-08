@@ -42,6 +42,10 @@
 * Analýza tokenů do Telegram kanálu, ale i UI
   * Nejdřív ručně, potom s pomocí AI
 * SaaS
+* Guardrails - max daily spend, per trade cap, circuit-breaker
+* Statistiky
+* Metriky
+* Dashboardy
 
 # Rozjezd
 * MVP pro prodej

@@ -80,6 +80,7 @@
 * Affiliate program pro bota
 
 # Příbuzné služby (n. v botovi)
+* Copy trading na MEXC na nových listing
 * Listing signály s analýzou
 * Backtesting (data)
 * Forward testing ?

@@ -1,7 +1,8 @@
 # Bot
 * MVP produkční k prodeji
-  * Licenční klíče
+  * Licenční klíče JWT
     * Omezení $ podle zakoupené licence
+    * Trademark + licenční klíč v clientOrderId hash (?)
   * Docker image
   * Quarkus native image (nelze dekompilovat)
   * Upravit UI jen pro listing
@@ -50,11 +51,11 @@
 # Rozjezd
 * MVP pro prodej
 * Zavřít Github repo
-* Terms & conditions -> AI
+* Terms of Service, Privacy Policy, Risk Disclosure, Licence - no redistribution -> AI
 * Webovky -> AI, okopírovat PumpBot
 * Platby -> Stripe
 * Licence -> měsíční, půlroční ?, roční ? fluktuace lidí (FOMO: nadšení -> zklamání -> odliv)
-  * Ze začátku jen free beta do $20?
+  * Ze začátku jen free beta do $20? Expirace v říjnu?
 
 # Marketing
 * Postupný - nechci stovky uživatelů najednou

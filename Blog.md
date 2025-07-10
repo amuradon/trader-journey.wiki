@@ -1,7 +1,31 @@
 # Medium
+- Dat dohromady linearitu článků
+  - Prokládat s book reviews - od 4-hour body, přes 4-hour work week atd.
+  - Prokládat s personal development a spiritualitou
+  - Dotáhnout se historicky do dnešního dne, abych mohl sdílet zajímavé listingy
+- Psát si seznam článků, kam chci doplnit odkazy na budoucí články
 - Vytvorit seznam uctu, ktere nasleduji -> da credibility
-- Nejaky marketing? -> pozdeji?
-
+- Marketing
+  - Kde všude sdílet a jak, aby se to neslinkovalo se mnou? -> AI
+  - Sociální média
+    - X, FB, Instagram, Telegram, Discord, LinkedIn, další?
+  - Fóra
+    - Reddit, StackOverflow, další?
+  - Recenze
+    - Amazon, TrustPilot, další?
+- Recenze kurzů a nástrojů a dát na TrustPilot a další
+  - MoneyZG
+  - Wolfx Academy
+  - Warrior Trading
+  - Superalgos
+  - Hummingbot
+  - Crypticorn
+  - Pumpbot
+  - ChainGPT
+  - Cornix
+  - 3commas
+  - Cryptohopper
+  
 # Personal development
 
 Dá se personal development a spirituality nějak zpeněžit? Je to třeba? Mohou to být podpůrná témata?
@@ -31,6 +55,20 @@ Full commitment
 
 # Crypto (Trading)
 Trading opportunities
+- brzy jsem zjistil, že to není get-rich-quick, což bylo zklamání
+  - ale jsem tech enthusiastic a crypto a blockchain mě zajímá, tak jsem u toho zůstal
+- hledal jsem přes
+  - Dual investment
+  - Yield farming
+  - Options
+  - Market making
+  - Arbitrage
+  - Futures signals, trading
+  - Economic news
+  - Pumps
+  - New listing
+- články a YT videa "ze $100 na $10000 za den" je lež
+  - Lži a scammeři všude
 - pomalu smerovat k listing signalum a botovi
 
 New coin listing
@@ -86,3 +124,19 @@ Jakékoliv zjištění
 Scammers everywhere
 
 Economic news 
+
+# Book Reviews
+### 4-hour body
+- koupil cca 2011
+- prvni kniha, ktera me navedla na life hacks
+- některé praktiky používám dodnes - přerušovaný půst, HIIT
+- přes ní jsem se dostal k 4-hour work week
+
+### 4-hour work week
+- koupil cca 2011
+- ukázala mi, že život není jen o 9-5 otroctví
+- myšlenka se mi líbila od začátku
+  - pracoval jsem na Android hře
+  - ale pak přišlo rozchod, stěhování, nová přítelkyně, svatba, děti (a to už bylo v prdeli 😄 )
+  - až poslední cca rok jsem se znovu do toho pustil
+  - objevil další skvělé knihy

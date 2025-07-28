@@ -1,4 +1,5 @@
-28.7.2025 9:00 MEXC listing NERO
+## 28.7.2025
+### 9:00 MEXC listing NERO (NERO)
 Úplně nový blockchain. Nic jsem o něm nezjišťoval, jen jsem se podíval na order book, kde bylo celkem dost sell volume už na "listing" ceně 0.008 (0.005 je zfalšovaná) a myslel jsem si ten popis zní dobře, to bude úspěch, to poleze nahoru a ono hovno. Na $20 jsem prodělal $2. Teď zpětně zjišťuji, že na X má 121K sledujících a na Telegramu skoro 87K, ale to už vím, že o ničem nevypovídá. Taky zjišťuji, že byl zároveň listován na Gate.io a Bitget. Teď v 9:38 se na MEXC pohybuje 0.0096 a má trend mírného růstu, dělá higher highs a higher lows. Vypadá to na organický pomalý růst, ne pumpovaný v prvních minutách. Teď vyskočil na 0.0103. Už předtím jsem nad tím přemýšlel a dnes se mi to jen potvrdilo. Jak psal Ross Cameron, on neskáče do pozice, která by měla růst, čeká až bude skutečně růst a pak teprve vstoupí. Sice tím něco ztratí, ale je to potvrzení a tím i větší úspěšnost, win-rate. Přemýšlel jsem, jestli bych neměl dělat něco podobného. Minimálně ne slepě skákat do každého tokenu. Mám několik poznámek či nápadů
 * Manuální nebo jen poloautomatická exekuce, abych se naučil trading
 * Potřebuji spíš nástroje, které mi pomohou s analýzou tokenů než vylepšovat aktuální, který mi pomáhá s nákupem
@@ -6,3 +7,8 @@
   * Sběr fundamentálních dat s využitím AI
   * Vlastní grafy na s intervalech, korelace ceny a volume, jejich rychlost a zrychlení
 * Proces pro analýzu, kroky
+
+10:35 NERO ještě rostl, až na $0.0116 a teď se konsoliduje na $0.01075
+
+### 11:00 MEXC listing VITA (BSC)
+Poučen z předešlého listingu dělám si průzkum. Na TG jen 1913 uživatelů, na X 24K sledujících, ale žádný post (?!) ani o listingu. Lze vyhledat na CMC a Coingecko (GeckoTerminal), lze swapnout na PancakeSwap od včera, cena $0.0062. CMC hlásí velké riziko - Honeypot a Fake Token Detected. Trochu mi to přijde, že to bude dump. Nějaké hodinky jako že jdou koupit přes jejich webové stránky, ale chce to invitation code. Hm... fake? Na stránkách nelze dohledat tým ani Terms of Services apod. Dokumentaci jsem nečetl, ale po rychlém proklikání tam nějaký obsah, ale může to být zkopírované či AI generované. 

@@ -29,3 +29,4 @@ Už je obchoduje na Gate.io a Bybit, je to meme a aktivita na X a TG prakticky �
 
 ### 14:00 MEXC listing WEB3D | BSC | Web3, AI
 Vypadá seriózně, proto neočekávám velký pump. Navíc lze koupit na CoinStore https://www.coinstore.com/spot/WEB3DUSDT?invitCode=zEgJkS&ts=1753703607685 za $0.077, tak uvidíme, co to udělá. TG skupina (31K) je celkem aktivní, X taky (64K).
+No, ještě že jsem do toho nevstoupil a vyčkával. MEXC listing dosáhl max na $0.05285, což by byla ztráta, kdybych to předtím koupil na CoinStore. Co čtu ty TG zprávy, tak je to takový umělý FOMO. Jako stránky i tým (Turci) vypadají celkem slušně, ale ten launch mi trochu připomíná Crypticorn :D

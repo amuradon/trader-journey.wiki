@@ -1,0 +1,8 @@
+28.7.2025 9:00 MEXC listing NERO
+Úplně nový blockchain. Nic jsem o něm nezjišťoval, jen jsem se podíval na order book, kde bylo celkem dost sell volume už na "listing" ceně 0.008 (0.005 je zfalšovaná) a myslel jsem si ten popis zní dobře, to bude úspěch, to poleze nahoru a ono hovno. Na $20 jsem prodělal $2. Teď zpětně zjišťuji, že na X má 121K sledujících a na Telegramu skoro 87K, ale to už vím, že o ničem nevypovídá. Taky zjišťuji, že byl zároveň listován na Gate.io a Bitget. Teď v 9:38 se na MEXC pohybuje 0.0096 a má trend mírného růstu, dělá higher highs a higher lows. Vypadá to na organický pomalý růst, ne pumpovaný v prvních minutách. Teď vyskočil na 0.0103. Už předtím jsem nad tím přemýšlel a dnes se mi to jen potvrdilo. Jak psal Ross Cameron, on neskáče do pozice, která by měla růst, čeká až bude skutečně růst a pak teprve vstoupí. Sice tím něco ztratí, ale je to potvrzení a tím i větší úspěšnost, win-rate. Přemýšlel jsem, jestli bych neměl dělat něco podobného. Minimálně ne slepě skákat do každého tokenu. Mám několik poznámek či nápadů
+* Manuální nebo jen poloautomatická exekuce, abych se naučil trading
+* Potřebuji spíš nástroje, které mi pomohou s analýzou tokenů než vylepšovat aktuální, který mi pomáhá s nákupem
+  * Sběr technických dat a backtesting a zpětná analýza, replay
+  * Sběr fundamentálních dat s využitím AI
+  * Vlastní grafy na s intervalech, korelace ceny a volume, jejich rychlost a zrychlení
+* Proces pro analýzu, kroky

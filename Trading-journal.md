@@ -20,3 +20,7 @@ Na MEXC adresa https://bscscan.com/token/0xCb7dE0808805EAf93166eC6b18B8c63af4197
 Na oficiálním TG kanálu (PanCake swap) https://bscscan.com/token/0x6fc65f375aae6f93743205a5315effb13f586805
 Tak teď mám téměř jistotu, že je to scam. Za prvé jejich oficiální stránky https://vitawatch.xyz/ , ale zneužívají podobnost jmen se skutečným produktem https://the-vita-watch.com/ . Za druhé zeptal jsem se na oficiálním TG kanálu, proč mají 2 CA a odpověď otázkou "Are you trying to buy?" s tím, že můžu odpovědět až za hodinu (tzv. slow mode) ! Tvl, co to je? Vskutku nedůvěryhodné. Zdá se, že to jsou Číňáci.
 Udivuje mě, že to listovali na MEXC, ale tak asi se s nějakou bezpečnostní prověrkou moc neserou, jsou to přeci jen Číňáci taky. Otázka ale zní, jak se postavit k takovému tokenu. Z pohledu listing trading mi to asi může být celkem jedno. Začínám si říkat, jestli nějaká fundamentální analýza vůbec k něčemu je. Každopádně ji ještě zkusím.
+
+### 12:00 MEXC listing DELABS | BSC | GameFi
+Současně listován na MEXC, Binance Alpha a DEXes (Uniswap a PancakeSwap - asi současně, dělám analýzu zpětně). ~50K na TG, 407K na X. Žádný velký pump neudělalo.
+

@@ -24,3 +24,5 @@ Udivuje mě, že to listovali na MEXC, ale tak asi se s nějakou bezpečnostní 
 ### 12:00 MEXC listing DELABS | BSC | GameFi
 Současně listován na MEXC, Binance Alpha a DEXes (Uniswap a PancakeSwap - asi současně, dělám analýzu zpětně). ~50K na TG, 407K na X. Žádný velký pump neudělalo.
 
+### 13:00 MEXC listing BBQ | TON | Meme, AI (?), Tap-to-earn
+Už je obchoduje na Gate.io a Bybit, je to meme a aktivita na X a TG prakticky žádná. Nečekal jsem žádný pump a přesto byl. Na Gate.io a Bybit v době listování vystřelil z $0.005 na $0.0068, ale na MEXC až na $0.01. Opravdu si začínám říkat, jestli nějaká fundamentální analýza má vůbec smysl. Ale ještě to nevzdávám. Nicméně začínám si všímat, že tap-to-earn docela frčí a ty tokeny mají slušné pumpy. Dokážu z toho vytěžit? A co takhle s pomocí AI rychle zfouknout podobnou hru?

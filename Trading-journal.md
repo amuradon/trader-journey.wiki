@@ -1,4 +1,4 @@
-## 28.7.2025
+## 28.7.2025 PO
 ### 9:00 MEXC listing NERO | NERO | L1 blockchain 
 Úplně nový blockchain. Nic jsem o něm nezjišťoval, jen jsem se podíval na order book, kde bylo celkem dost sell volume už na "listing" ceně 0.008 (0.005 je zfalšovaná) a myslel jsem si ten popis zní dobře, to bude úspěch, to poleze nahoru a ono hovno. Na $20 jsem prodělal $2. Teď zpětně zjišťuji, že na X má 121K sledujících a na Telegramu skoro 87K, ale to už vím, že o ničem nevypovídá. Taky zjišťuji, že byl zároveň listován na Gate.io a Bitget. Teď v 9:38 se na MEXC pohybuje 0.0096 a má trend mírného růstu, dělá higher highs a higher lows. Vypadá to na organický pomalý růst, ne pumpovaný v prvních minutách. Teď vyskočil na 0.0103. Už předtím jsem nad tím přemýšlel a dnes se mi to jen potvrdilo. Jak psal Ross Cameron, on neskáče do pozice, která by měla růst, čeká až bude skutečně růst a pak teprve vstoupí. Sice tím něco ztratí, ale je to potvrzení a tím i větší úspěšnost, win-rate. Přemýšlel jsem, jestli bych neměl dělat něco podobného. Minimálně ne slepě skákat do každého tokenu. Mám několik poznámek či nápadů
 * Manuální nebo jen poloautomatická exekuce, abych se naučil trading
@@ -30,3 +30,17 @@ Už je obchoduje na Gate.io a Bybit, je to meme a aktivita na X a TG prakticky �
 ### 14:00 MEXC listing WEB3D | BSC | Web3, AI
 Vypadá seriózně, proto neočekávám velký pump. Navíc lze koupit na CoinStore https://www.coinstore.com/spot/WEB3DUSDT?invitCode=zEgJkS&ts=1753703607685 za $0.077, tak uvidíme, co to udělá. TG skupina (31K) je celkem aktivní, X taky (64K).
 No, ještě že jsem do toho nevstoupil a vyčkával. MEXC listing dosáhl max na $0.05285, což by byla ztráta, kdybych to předtím koupil na CoinStore. Co čtu ty TG zprávy, tak je to takový umělý FOMO. Jako stránky i tým (Turci) vypadají celkem slušně, ale ten launch mi trochu připomíná Crypticorn :D
+
+## 27.7.2025 NE
+### 9:00 MEXC listing CKY | SOL | Web3, Tap-to-earn
+Cena v prvních 11 minutách byla zmanipulována. První minuta volume 231 o max ceně $0.125 (10x), pak 10 minut pauza. V 11. minutě skok až na $1000 (8000x), ale volume jen 47.4. Čistý pump-n-dump.
+
+### 10:00 MEXC listing DREYAI | BASE | AI
+Další pump-n-dump. V první minutě volume 107 cena 10x na $0.25, 10 minut pauza, v 11. minutě cena letí na $2.3702 (další 9x) volume 6.9K. Pouze X, téměř neaktivní. Analýza od ChatGPT scam-like.
+
+### 11:00 MEXC listing GXAI | BASE | AI
+Asi další pump-n-dump. V první minutě volume 24 cena 10x na $0.25, 10 minut pauza, v 11. minutě cena letí na $0.63 (další 2,5x) volume ~28K. Pouze X, žádný post. Podle ChatGPT scam-like - buzzwordy, neověřitelné marketingové kecy. AI se prý často zneužívá pro tenkou vrstvu tokenu nad třeba ChatGPT, vůbec není decentralizované.
+
+## 27.7.2025 SO
+### 9:00 MEXC listing DIGIGOAL | ARB | Web3, AI, ZK
+Zase další pump-n-dump listing, ačkoliv po dumpu to pak ještě narostlo 3.8x. Nicméně další token, který působí scam-like. TG kanál plný botů - fotky svůdných holek, které píší, že si chtějí psát. Podle ChatGPT další scam-like.

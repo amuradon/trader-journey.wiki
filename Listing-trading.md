@@ -34,3 +34,5 @@
   * Geopolitická situace, zprávy
 * Změny a jejich frekvence v order book či tradech (L2) může signalizovat budoucí průběh?
 * Některé tokeny uměle pumpované v prvních minutách (kde, jak), jiné přirozený růst, pád nebo konsolidace
+  * Hledat vzorce i v průběhu listování
+* Hledat vzorce v čemkoliv

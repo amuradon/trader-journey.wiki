@@ -10,6 +10,7 @@
 * (?) Token, který je listován na více burzách zároveň má větší pump?
   * Není pravda, např MEMHASH prakticky žádný pump
   * Ale ještě to chce prozkoumat na více datech
+  * Spíš platí opak, listování na více burzách a DEX -> žádný pump
 * (?) Token listované pouze na MEXC žádné velké výkyvy nemají, např. MEDX~~
   * Není pravda, zrovna MEDX se postupně vyšplhal na pěkných 5x
   * Ale ještě to chce prozkoumat na více datech
@@ -36,3 +37,4 @@
 * Některé tokeny uměle pumpované v prvních minutách (kde, jak), jiné přirozený růst, pád nebo konsolidace
   * Hledat vzorce i v průběhu listování
 * Hledat vzorce v čemkoliv
+* Monitorovat aktivitu on-chain - swapy, transfery, na burzy atd.

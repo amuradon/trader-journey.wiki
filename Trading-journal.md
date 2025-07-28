@@ -26,3 +26,6 @@ Současně listován na MEXC, Binance Alpha a DEXes (Uniswap a PancakeSwap - asi
 
 ### 13:00 MEXC listing BBQ | TON | Meme, AI (?), Tap-to-earn
 Už je obchoduje na Gate.io a Bybit, je to meme a aktivita na X a TG prakticky žádná. Nečekal jsem žádný pump a přesto byl. Na Gate.io a Bybit v době listování vystřelil z $0.005 na $0.0068, ale na MEXC až na $0.01. Opravdu si začínám říkat, jestli nějaká fundamentální analýza má vůbec smysl. Ale ještě to nevzdávám. Nicméně začínám si všímat, že tap-to-earn docela frčí a ty tokeny mají slušné pumpy. Dokážu z toho vytěžit? A co takhle s pomocí AI rychle zfouknout podobnou hru?
+
+### 14:00 MEXC listing WEB3D | BSC | Web3, AI
+Vypadá seriózně, proto neočekávám velký pump. Navíc lze koupit na CoinStore https://www.coinstore.com/spot/WEB3DUSDT?invitCode=zEgJkS&ts=1753703607685 za $0.077, tak uvidíme, co to udělá. TG skupina (31K) je celkem aktivní, X taky (64K).

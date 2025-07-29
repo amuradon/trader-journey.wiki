@@ -1,3 +1,10 @@
+## 29.7.2025 ÚT
+### 10:00 MEXC listing SDV 
+Další fake/scam jako přes kopírák jako VITA. Opět na oficiálním TG kanálu jiná CA adresa na PancakeSwap než uvedena na MEXC. Web stránky rychle vygenerované, odkazy na X, Telegram ani dokumentaci nefungují, pravděpodobně ani není whitepaper.
+
+### 11:00 MEXC listing SPON | BSC | AI
+Seriózní projekt a seriózní průběh listingu.
+
 ## 28.7.2025 PO
 ### 9:00 MEXC listing NERO | NERO | L1 blockchain 
 Úplně nový blockchain. Nic jsem o něm nezjišťoval, jen jsem se podíval na order book, kde bylo celkem dost sell volume už na "listing" ceně 0.008 (0.005 je zfalšovaná) a myslel jsem si ten popis zní dobře, to bude úspěch, to poleze nahoru a ono hovno. Na $20 jsem prodělal $2. Teď zpětně zjišťuji, že na X má 121K sledujících a na Telegramu skoro 87K, ale to už vím, že o ničem nevypovídá. Taky zjišťuji, že byl zároveň listován na Gate.io a Bitget. Teď v 9:38 se na MEXC pohybuje 0.0096 a má trend mírného růstu, dělá higher highs a higher lows. Vypadá to na organický pomalý růst, ne pumpovaný v prvních minutách. Teď vyskočil na 0.0103. Už předtím jsem nad tím přemýšlel a dnes se mi to jen potvrdilo. Jak psal Ross Cameron, on neskáče do pozice, která by měla růst, čeká až bude skutečně růst a pak teprve vstoupí. Sice tím něco ztratí, ale je to potvrzení a tím i větší úspěšnost, win-rate. Přemýšlel jsem, jestli bych neměl dělat něco podobného. Minimálně ne slepě skákat do každého tokenu. Mám několik poznámek či nápadů

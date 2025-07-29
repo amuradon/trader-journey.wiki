@@ -59,8 +59,8 @@ Myslel jsem si, že impermanent loss je větší vliv. Hodil jsem si to do kalku
 ## CEX Liquidity mining (Hummingbot Miner)
 * (+) Automatizovatelné, vlastní
 * (-) Nerealizovatelné do 2 týdnů
-* (+) Měsíční ROI cca 30-60%, může to vydělat $2000, omezené dostupnými týdenními prostředky
-* (+) Spolehlivé
+* (-) Měsíční ROI cca 30-60%, může to vydělat $2000, omezené dostupnými týdenními prostředky. Aktualizace, jen těžko $2000 měsíčně
+* (?) Spolehlivé
 * (-) Složitý a nepřesný backtesting - nejsou historická data pro trades a order book
 * (-) Vlastní forwardtesting
 * (-) Složité implementovat efektivní risk management - futures hedge, arbitrage
@@ -86,7 +86,7 @@ Vyhodnocení:
 * (-) Malé pokrytí tokenů
 * (?) Efektivní risk management (hedging pomocí dual investment?)
 
-Nevím, jestli vůbec existuje nějaký tooling na Options trading. V drtivé většině jsem viděl spot a futures, tudíž všechno bych si musel naimplementovat sám, s tím, že by ten bot musel umět předvídat trh, tzn. tradovat. Takže opět, proč se tím zabývat.
+Nevím, jestli vůbec existuje nějaký tooling na Options trading. V drtivé většině jsem viděl spot a futures, tudíž všechno bych si musel naimplementovat sám, s tím, že by ten bot musel umět předvídat trh, tzn. tradovat. Takže opět, proč se tím zabývat. I podle ChatGPT je option trading dost náročné a mám z toho takový pocit sám.
 
 ## Futures trading
 * (+) Automatizovatelné (existují boti)
@@ -185,7 +185,7 @@ Implementace: monitoring příležitostí, buy a sell orders, výběr a vklad, D
 * (-) Forwardtesting vlastní, ale jednoduchý
 * (X) Dostatečné pokrytí tokenů
 * (+) Snadno real-time (AI) analýza a reakce
-* (+) Efektivní risk management (stop loss, bot + indicators)
+* (-) Nelze efektivní risk management - příliš nízká likvidita a vysoká volatilita, slippage, nejsou historická data. Příliš riskantní, jedná se o manipulace
 * (-) Škálovat omezená likviditou, pump real-time monitoring
 
 Na free členství se nedá na tom vydělat. Likvidita je příliš malá i při pumpu.
@@ -197,7 +197,7 @@ Vyhodnocení
 * Naučení - 0 - Triviální
 * Provoz - 0 - Lze plně automatizovaný
 * Zisk - 10- Nedokáže vygenerovat $2000 měsíčně, viz škálovatelnost
-* Rizika - 2 - Kratký čas na trhu. Jediné riziko je koupení pozdě a chycení v dumpu - stop loss. Nicméně je zde riziko nedostatečného backtestování z důvodů nedostupnosti dat.
+* Rizika - 10 - Příliš nízká likvidita a vysoká volatilita, slippage, nejsou historická data. Příliš riskantní, v mnoha případech se jedná o manipulace s cenou
 * Škálovatelnost - 10 - Pumpy jsou buď fake nebo velmi malou likviditu, volume zpravidla v rozmezí desítek, max stovek $. Uvážení, že se uděje 1, max 2 pumpy za týden, jsou týdenní výdelky v rámci desítek $ a neexistuje způsob, jak to škálovat. V obou případech Raydium i CEX. Ale když se podaří chytit pumpované tokeny z order book - neobvyklý sell limit order, dokážu chytit víc různých pumpů? Potom by tam škálovatelnost byla jinačí.
 
 ## New listing
@@ -209,8 +209,8 @@ Vyhodnocení
 * (-) Forwardtesting vlastní, ale jednoduchý
 * (X) Dostatečné pokrytí tokenů
 * (+) Snadno real-time (AI) analýza a reakce
-* (+) Efektivní risk management (stop loss, bot + indicators)
-* (?) Škálovat omezené likviditou, ale hodně příležitostí za den
+* (-) Nelze efektivní risk management - příliš nízká likvidita a vysoká volatilita, slippage, nejsou historická data. Příliš riskantní, v mnoha případech se jedná o manipulace s cenou
+* (-) Škálovat omezené likviditou, ale hodně příležitostí za den
 
 Má to jednu obrovskou výhodu oproti trading, díky typickému pump po listingu je tam vždy skok ceny nahoru, tudíž win rate je podstatně větší. Díky botu se dají rizika výrazně zredukovat.
 V rámci tohoto uvažuji pouze CEX, protože DEX je příliš nebezpečný - token nelze prodat, 100% tax / fee, rug pull.
@@ -218,9 +218,9 @@ V rámci tohoto uvažuji pouze CEX, protože DEX je příliš nebezpečný - tok
 * Implementace - 3 - Strategie jednoduchá, indikátory netřeba, risk management střední. Vlastní backtesting, nutno sbírat vlastní data.
 * Naučení - 1 - Pokrývá risk management, strategie a bot triviální
 * Provoz - 0 - Lze plně automatizovaný
-* Zisk - 5 - Dokáže vygenerovat $2000 měsíčně celkem spolehlivě
-* Rizika - 2 - Kratký čas na trhu. Jediné riziko je koupení pozdě a chycení v dumpu - stop loss. Nicméně je zde riziko nedostatečného backtestování z důvodů nedostupnosti dat.
-* Škálovatelnost - 3 - Až několik listingů denně na MEXC či jiných burzách. Z každého se dá udělat aspoň 15%, nicméně je třeba být opatrný s velikostí. $1000 už bude mít větší rizikový profil než $100, ale to je stále $15 z listingu. Ale jiné tokeny jsou zase schopné udělat 5x. Plus futures listingy, Binance listing, delisting
+* Zisk - 10 - Dokáže vygenerovat $2000 měsíčně celkem spolehlivě
+* Rizika - 10 - Příliš nízká likvidita a vysoká volatilita, slippage, nejsou historická data. Příliš riskantní, v mnoha případech se jedná o manipulace s cenou
+* Škálovatelnost - 10 - Pumpy jsou manipulace s cenou, kde není likvidita
 
 ## ~~Vlastní memecoin~~
 (-) Nelze automatizovat
@@ -262,8 +262,8 @@ Působí to jako taková geekovina, hračičkování. Láká mě to, ale pragmat
 |DEX liquid min  - manual| 0  | 5  | 8  | 10 | 10 | 10 | 10 | 53?| 43 | 33 |
 |Arbitrage       - vl.bot| 1  | 7  | 2  | 0  | 5  | 3  | 5  | 23?| 18 | 13 |
 |Arbitrage       - manual| 0  | 1  | 2  | 10 | 10 | 10 | 10 | 43?| 33 | 23 |
-|~~Pump bot    - vl.bot~~| 1  | 2  | 0  | 0  | 10 | 2  | 10 | 25 | 15 |  5? |
-|New listing     - vl.bot| 1  | 3  | 1  | 0  | 5  | 2  | 3  | 15 | 12 |  7 |
+|~~Pump bot    - vl.bot~~| 1  | 2  | 0  | 0  | 10 | 10 | 10 | 33 | 15 |  5? |
+|~~New listing - vl.bot~~| 1  | 3  | 1  | 0  | 10 | 10 | 10 | 35 | 12 |  7 |
 |Market making   - bot?  | 1  | 1? | 8  | 0  | 6  | 4  | 4  | 26?| 22 | 16?|
 |Sniping         - bot?  | 1? | 1  | 3  | 2? | 1? | 10?| 3  | 21?| 18 | 17?|
 

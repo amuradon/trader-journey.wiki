@@ -46,6 +46,7 @@
   * Může být pump někde obchodován na futures - long/short
 * Swing, trade-reversal, pump/dump trading - monitorovat burzy na velké prudké pumps-n-dumps, protože obvykle to aspoň o něco skočí zpátky. Využít perpetuals pro oba směry?
 * Momentum day trading - skenování gainers, menší caps $100M - 1B
+* Bot na monitorování manipulací trhu (order book)
 * SOL pumping - najít adresy, které sledovat
 * Chytat dopad ekonomických zpráv
   * Např. úrokové sazby způsobí volatilitu -> chytit pomocí Options straddle

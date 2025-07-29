@@ -143,6 +143,7 @@ Telegram signály jsou příliš statické, nemají real-time vyhodnocování si
 * (+) Škálovat investovanou částkou, leverage, prodávat copy trading a signals
 
 V porovnání se Signály má výhodu real-time reakce tradera, kdežto signály jsou statické. Nicméně je to hodně o důvěře v někoho jiného, což já nemám a vím proč. Mám k tomu objektivní důvody a důkazy.
+ChatGPT mi vysvětlil, že se jedná v mnoha případech a manipulace.
 
 ## HODL
 * (+) Není třeba automatizovat, případně DCA či Grid bot

@@ -3,5 +3,21 @@
 * Využití AI, kde to ještě není tak obvyklé
   * Viz zahradní architektura
 * Kurzy za pomoci AI
-  * Měl bych udělané asi za pár dní, s AI je ta investice času (a jen času) podstatně menší, než jsem původně uvažoval. Různá témata - software development, how to become a manager, how to move up, personal development, spiritualita, crypto security, crypto obecně, crypto nástroje, crypto trading atd., project management, agile methodologies, people management. 
+  * Měl bych udělané asi za pár dní, s AI je ta investice času (a jen času) podstatně menší, než jsem původně uvažoval.
+  * Vykrást knihy a přeformulovat
+  * Software development a delivery
+  * how to become a manager
+  * how to move up
+  * personal development
+  * spiritualita
+  * crypto security
+  * crypto obecně
+  * crypto nástroje
+  * crypto trading
+  * crypto analýza
+  * project management
+  * agile methodologies
+  * people management
+  * AI
+  * Recenze knih
 * 

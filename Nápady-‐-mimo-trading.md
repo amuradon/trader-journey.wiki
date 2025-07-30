@@ -20,4 +20,6 @@
   * people management
   * AI
   * Recenze knih
+  * Jak jako software developer využít AI ke zvýšení produktivity, efektivity a osobního růstu
+    * Láďa by mohl být můj pokusný králík ? (ale je to flink)
 * 

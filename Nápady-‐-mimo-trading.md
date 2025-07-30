@@ -18,6 +18,7 @@
   * project management
   * agile methodologies
   * people management
+  * testování
   * AI
   * Recenze knih
   * Jak jako software developer využít AI ke zvýšení produktivity, efektivity a osobního růstu

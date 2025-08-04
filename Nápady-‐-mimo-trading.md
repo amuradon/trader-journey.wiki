@@ -11,6 +11,9 @@
 * Startup hooks
   * Nejde pres ScriptRunner?
 
+Bonus
+* Přes AI automatizovat forum, tickets scraping na forum příspěvek, landing page a zjišťování zájmu (analýza trhu)
+
 # Kurzy za pomoci AI
 * Měl bych udělané asi za pár dní, s AI je ta investice času (a jen času) podstatně menší, než jsem původně uvažoval.
 * Vykrást knihy a přeformulovat

@@ -3,6 +3,14 @@
 * Využití AI, kde to ještě není tak obvyklé
   * Viz zahradní architektura
 
+# One-man-show development
+
+## Jira addons
+* Configuration-as-code
+* Sledování využití instalovaných addonů
+* Startup hooks
+  * Nejde pres ScriptRunner?
+
 # Kurzy za pomoci AI
 * Měl bych udělané asi za pár dní, s AI je ta investice času (a jen času) podstatně menší, než jsem původně uvažoval.
 * Vykrást knihy a přeformulovat

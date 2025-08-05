@@ -10,9 +10,10 @@
 * Sledování využití instalovaných addonů
 * Startup hooks
   * Nejde pres ScriptRunner?
+* Granulární nastavení oprávnění
 
 Bonus
-* Přes AI automatizovat forum, tickets scraping na forum příspěvek, landing page a zjišťování zájmu (analýza trhu)
+* Přes AI automatizovat forum, tickets scraping na forum příspěvek, landing page a zjišťování zájmu (analýza trhu). Nejen Jiru, ale i addony a případnou konkurenci a dodávat, co si uživatelé žádají, ale jejich addon nepřináší
 
 # Kurzy za pomoci AI
 * Měl bych udělané asi za pár dní, s AI je ta investice času (a jen času) podstatně menší, než jsem původně uvažoval.

@@ -24,6 +24,21 @@
 * Import / export schemes a jejich entity - VCS, archivace, historie, GitOps
 * Verzování ^ uvnitř Jiry
 * Flexible workflow - nastavitelné transitions
+* Project template
+
+### GitOps
+* YAML configuration-as-code, alternativně JSON
+  * Project to schemes
+  * Schemes content
+  * Plugins config
+* Git source of truth - monitoruje Git repo na zmeny a ihned aplikuje, neni treba pipeline
+* Config drift detection - dokaze zjistit rucni konfiguraci
+* Zrcadleni jine instance - asi uz jine pluginy nabizeji
+* Verzovani uvnitr Jiry
+* Change management compliance uvnitr Jiry
+* Podrobny audit zmen uvnitr Jiry
+* Project template
+* Import / export nastavení, např. schemes a jejich obsah
 
 Bonus
 * Přes AI automatizovat forum, tickets scraping na forum příspěvek, landing page a zjišťování zájmu (analýza trhu). Nejen Jiru, ale i addony a případnou konkurenci a dodávat, co si uživatelé žádají, ale jejich addon nepřináší

@@ -25,6 +25,8 @@
 * Verzování ^ uvnitř Jiry
 * Flexible workflow - nastavitelné transitions
 * Project template
+* ScriptRunner scripts as code
+* Everything as code
 
 ### GitOps
 * YAML configuration-as-code, alternativně JSON
@@ -39,6 +41,8 @@
 * Podrobny audit zmen uvnitr Jiry
 * Project template
 * Import / export nastavení, např. schemes a jejich obsah
+* ScriptRunner scripts as code
+* Everything as code
 
 Bonus
 * Přes AI automatizovat forum, tickets scraping na forum příspěvek, landing page a zjišťování zájmu (analýza trhu). Nejen Jiru, ale i addony a případnou konkurenci a dodávat, co si uživatelé žádají, ale jejich addon nepřináší

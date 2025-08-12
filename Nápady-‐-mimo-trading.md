@@ -43,6 +43,8 @@
 * Import / export nastavení, např. schemes a jejich obsah
 * ScriptRunner scripts as code
 * Everything as code
+* Configuration drift detection
+  * Alert, naplánování změn, okamžité změny
 
 Bonus
 * Přes AI automatizovat forum, tickets scraping na forum příspěvek, landing page a zjišťování zájmu (analýza trhu). Nejen Jiru, ale i addony a případnou konkurenci a dodávat, co si uživatelé žádají, ale jejich addon nepřináší

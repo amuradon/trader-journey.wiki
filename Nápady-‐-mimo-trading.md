@@ -2,52 +2,7 @@
   * Za pomoci AI, bych to měl hned a v této oblasti moc techniků není
 * Využití AI, kde to ještě není tak obvyklé
   * Viz zahradní architektura
-
-# One-man-show development
-
-## Jira addons
-* Configuration-as-code
-* Sledování využití instalovaných addonů
-* Startup hooks
-  * Nejde pres ScriptRunner?
-* Granulární nastavení oprávnění
-* Clustering - node health dashboard, monitoring, integrace
-* Bordel - monitoring project health, usage, addony, uživatele - užívání, duplicity, velmi blízké schemes a jejich entity
-* Cold archivace
-* REST API endpoint doplňující chybějící
-* Monitoring jako JavaMelody, ale modernější
-* Trackování historie (kdo a proč) změn, review, schválení
-* Change mamagement (CR) integrace a vynucení
-* Read-only admin view, případně granulární nastavení, co je viditelné
-* Korporátní / firemní omezení, nastavení, standardizace
-* Release management
-* Import / export schemes a jejich entity - VCS, archivace, historie, GitOps
-* Verzování ^ uvnitř Jiry
-* Flexible workflow - nastavitelné transitions
-* Project template
-* ScriptRunner scripts as code
-* Everything as code
-
-### GitOps
-* YAML configuration-as-code, alternativně JSON
-  * Project to schemes
-  * Schemes content
-  * Plugins config
-* Git source of truth - monitoruje Git repo na zmeny a ihned aplikuje, neni treba pipeline
-* Config drift detection - dokaze zjistit rucni konfiguraci
-* Zrcadleni jine instance - asi uz jine pluginy nabizeji
-* Verzovani uvnitr Jiry
-* Change management compliance uvnitr Jiry
-* Podrobny audit zmen uvnitr Jiry
-* Project template
-* Import / export nastavení, např. schemes a jejich obsah
-* ScriptRunner scripts as code
-* Everything as code
-* Configuration drift detection
-  * Alert, naplánování změn, okamžité změny
-
-Bonus
-* Přes AI automatizovat forum, tickets scraping na forum příspěvek, landing page a zjišťování zájmu (analýza trhu). Nejen Jiru, ale i addony a případnou konkurenci a dodávat, co si uživatelé žádají, ale jejich addon nepřináší
+* AI wrapper pro testování, CaC, IaC atd.
 
 # Kurzy za pomoci AI
 * Měl bych udělané asi za pár dní, s AI je ta investice času (a jen času) podstatně menší, než jsem původně uvažoval.

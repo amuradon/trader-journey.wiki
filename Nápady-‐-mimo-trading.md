@@ -2,6 +2,7 @@
   * Za pomoci AI, bych to měl hned a v této oblasti moc techniků není
 * Využití AI, kde to ještě není tak obvyklé
   * Viz zahradní architektura
+* AI wrappery pro testování, IaC, CaC, project management, personal development atd.
 
 # One-man-show development
 

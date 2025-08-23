@@ -28,6 +28,7 @@
 * Project template
 * ScriptRunner scripts as code
 * Everything as code
+* Co Jira nemá oproti konkurenci (DevRev, Basecamp, Asana, Trello, Notion, Linear, GitLab, Monday.com , Hive, and nTask) a uživatelům chybí
 
 ### GitOps
 * YAML configuration-as-code, alternativně JSON

@@ -1,0 +1,1 @@
+* U daného tokenu sledovat a analyzovat X zprávy od crypto vlivných lidí (jako CZ zakladatel Binance), ale i lidí s mnoha sledujícími

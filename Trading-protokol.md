@@ -1,0 +1,2 @@
+- Při tradování odpoledne zjistit časy US ekonomických zpráv
+- Zapnout skener

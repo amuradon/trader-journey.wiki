@@ -1,4 +1,0 @@
-- Tradovat v různých časech dne
-  - Při tradování odpoledne zjistit časy US ekonomických zpráv
-  - Zjistit část dne s největší mírou úspěchu
-- Zapnout skener

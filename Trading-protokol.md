@@ -1,5 +1,8 @@
 ## Relace
 * 8 - 11 dopoledne
+  * Zkusit a měřit trading v různých časech dne
+  * Při tradování odpoledne zjistit časy US ekonomických zpráv
+  * Zjistit část dne s největší mírou úspěchu
 * Zkontrolovat BTC, trend, sentiment
 * Zapnout momentum skener na Binance Futures, >= $1M volume 24h, >= 5% změna ceny
 * Při čekání na alert, vyhodnocovat pomalejší timeframes VPA

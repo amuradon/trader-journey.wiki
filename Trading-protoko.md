@@ -1,0 +1,17 @@
+## Relace
+* 8 - 11 dopoledne
+* Zkontrolovat BTC, trend, sentiment
+* Zapnout momentum skener na Binance Futures, >= $1M volume 24h, >= 5% změna ceny
+* Při čekání na alert, vyhodnocovat pomalejší timeframes VPA
+
+## Alert
+* Otevřít TradingView symbolu s 4 grafy 1h, 15m, 5m, 1m (10s místo některé? WT?) s EMA9, EMA20, EMA200, VWAP, MACD, Volume
+* Načrtnout support a resistance 1h > 1m
+* Načrtnout trend 1h > 1m
+* Číst patterns
+  * chart - bull flag, double-bottom/-top, cup
+  * candlestick - shooting star, hammer, pivot, run up
+  * volume - genuine vs fake trend, manipulace, buyers X sellers fight
+* Po pullback první zelená svíce při překročení předešlé červené close vstup
+  * SL předešlá červená low
+  * TP  ~ 1,5x loss, ale aby odpovídalo resistance úrovni

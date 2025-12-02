@@ -5,7 +5,9 @@
   * Zjistit část dne s největší mírou úspěchu
 * Zkontrolovat BTC, trend, sentiment
 * Zapnout momentum skener na Binance Futures, >= $1M volume 24h, >= 5% změna ceny
-* Při čekání na alert, vyhodnocovat pomalejší timeframes VPA
+* Při čekání na alert
+  * Vyhodnocovat pomalejší timeframes VPA (5m, 15m, 1h, hlavně BTC)
+  * Vývoj menších věcí
 
 ## Alert
 * Otevřít TradingView symbolu s 4 grafy 1h, 15m, 5m, 1m (10s místo některé? WT?) s EMA9, EMA20, EMA200, VWAP, MACD, Volume

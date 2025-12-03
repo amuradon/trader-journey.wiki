@@ -3,6 +3,7 @@
   * Zkusit a měřit trading v různých časech dne
   * Při tradování odpoledne zjistit časy US ekonomických zpráv
   * Zjistit část dne s největší mírou úspěchu
+* Zopakovat si Guardrails
 * Zkontrolovat BTC, trend, sentiment
 * Zapnout momentum skener na Binance Futures, >= $1M volume 24h, >= 5% změna ceny
 * Při čekání na alert
@@ -20,3 +21,9 @@
 * Po pullback první zelená svíce při překročení předešlé červené close vstup
   * SL předešlá červená low
   * TP  ~ 1,5x loss, ale aby odpovídalo resistance úrovni
+
+## Guardrails
+* Kvalita nad kvantitou
+* Je to o pravděpodobnosti, jistota neexistuje
+* Ztráty jsou součástí hry, jsou nevyhnutelné.
+* Mýlit se je přirozené a v pořádku. Je potřeba včas a bez emocí si to přiznat (neříká to nic o mých kvalitách).

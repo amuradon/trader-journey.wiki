@@ -7,6 +7,7 @@
 * Zkontrolovat BTC, trend, sentiment
 * Zapnout momentum skener na Binance Futures, >= $1M volume 24h, >= 5% změna ceny
 * Při čekání na alert
+  * Zapsat žurnál předchozího tradu
   * Vyhodnocovat pomalejší timeframes VPA (5m, 15m, 1h, hlavně BTC)
   * Vývoj menších věcí
 
@@ -18,14 +19,15 @@
   * chart - bull flag, double-bottom/-top, cup
   * candlestick - shooting star, hammer, pivot, run up
   * volume - genuine vs fake trend, manipulace, buyers X sellers fight
+  * Knoty svíček - malé v trendu, velké trend má problémy
 * Čekat na jasný signál, jinak nevstupovat
   * MACD rozevřená MACD čára nad signál
   * Nad VWAP jak daleko
   * Runup větší volume než pullback - více bars, větší celkový volume
-  * 
 * Po pullback první zelená svíce při překročení předešlé červené close vstup
   * SL předešlá červená low
   * TP  ~ 1,5x loss, ale aby odpovídalo resistance úrovni
+* Zapsat do žurnálu
 
 ## Guardrails
 * Kvalita nad kvantitou

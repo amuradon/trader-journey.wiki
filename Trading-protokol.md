@@ -18,6 +18,7 @@
   * chart - bull flag, double-bottom/-top, cup
   * candlestick - shooting star, hammer, pivot, run up
   * volume - genuine vs fake trend, manipulace, buyers X sellers fight
+* Čekat na jasný signál, jinak nevstupovat
 * Po pullback první zelená svíce při překročení předešlé červené close vstup
   * SL předešlá červená low
   * TP  ~ 1,5x loss, ale aby odpovídalo resistance úrovni

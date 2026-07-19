@@ -9,6 +9,11 @@
 * AI-based aplikace pro zahradničení - kalendář s aktivitami, sledování počasí v lokalitě, čidla
 * AI-based trenér - cvičení, mobility, zdravá strava atd.
 * AI-based writer aplikace
+* Použít AI pro one-man business
+  * Analýza trhu - nejhledanější slova, trendy, studie, saturace trhu, nedostatky konkurence
+  * Provoz - marketing, newletters, kalendář, asistent, přípomínky
+  * Analýza feedback
+* AI-based aplikace pro one-man business pro analýzu trhu, provoz business
 
 # One-man-show development
 

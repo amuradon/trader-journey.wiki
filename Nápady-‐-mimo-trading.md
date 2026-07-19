@@ -3,6 +3,12 @@
 * Využití AI, kde to ještě není tak obvyklé
   * Viz zahradní architektura
 * AI wrappery pro testování, IaC, CaC, project management, personal development atd.
+* AI-based aplikace pro učení cizích jazyků
+* (AI-based) aplikace pro kontrolu času dětí u obrazovek
+* AI-based aplikace pro personal development
+* AI-based aplikace pro zahradničení - kalendář s aktivitami, sledování počasí v lokalitě, čidla
+* AI-based trenér - cvičení, mobility, zdravá strava atd.
+* AI-based writer aplikace
 
 # One-man-show development
 
